@@ -1,0 +1,3110 @@
+# Title: January 2005 Contiguous U.S. County Palmer Drought Severity Index (PDSI)
+# Note: Period of Record: 131 Years
+ID,Name,State,Value,Rank,Anomaly (1901-2000 base period),1901-2000 Mean
+AL-001,Autauga County,Alabama,0.74,86,0.73,0.01
+AL-003,Baldwin County,Alabama,1.43,100,1.41,0.02
+AL-005,Barbour County,Alabama,-0.77,51,-0.83,0.06
+AL-007,Bibb County,Alabama,-1.02,53,-0.89,-0.13
+AL-009,Blount County,Alabama,-0.97,52,-0.89,-0.08
+AL-011,Bullock County,Alabama,-1.05,41,-1.14,0.09
+AL-013,Butler County,Alabama,-0.86,52,-0.81,-0.05
+AL-015,Calhoun County,Alabama,2.17,117,2.3,-0.13
+AL-017,Chambers County,Alabama,0.81,92,1.04,-0.23
+AL-019,Cherokee County,Alabama,-0.97,51,-0.76,-0.21
+AL-021,Chilton County,Alabama,1.05,97,1.19,-0.14
+AL-023,Choctaw County,Alabama,1.23,93,1.19,0.04
+AL-025,Clarke County,Alabama,-1.01,46,-1.06,0.05
+AL-027,Clay County,Alabama,1.48,98,1.58,-0.1
+AL-029,Cleburne County,Alabama,2.08,110,2.19,-0.11
+AL-031,Coffee County,Alabama,1.96,105,1.9,0.06
+AL-033,Colbert County,Alabama,-0.43,67,-0.22,-0.21
+AL-035,Conecuh County,Alabama,2.19,118,2.31,-0.12
+AL-037,Coosa County,Alabama,-0.81,55,-0.68,-0.13
+AL-039,Covington County,Alabama,2.33,119,2.3,0.03
+AL-041,Crenshaw County,Alabama,1.38,102,1.36,0.02
+AL-043,Cullman County,Alabama,-0.79,57,-0.59,-0.2
+AL-045,Dale County,Alabama,1.56,99,1.48,0.08
+AL-047,Dallas County,Alabama,1.18,98,1.19,-0.01
+AL-049,DeKalb County,Alabama,-0.92,55,-0.6,-0.32
+AL-051,Elmore County,Alabama,-0.9,52,-0.83,-0.07
+AL-053,Escambia County,Alabama,3.32,127,3.3,0.02
+AL-055,Etowah County,Alabama,-1.13,46,-1.06,-0.07
+AL-057,Fayette County,Alabama,1.95,114,2.15,-0.2
+AL-059,Franklin County,Alabama,3.52,129,3.82,-0.3
+AL-061,Geneva County,Alabama,1.87,102,1.7,0.17
+AL-063,Greene County,Alabama,1.56,103,1.66,-0.1
+AL-065,Hale County,Alabama,1.09,98,1.19,-0.1
+AL-067,Henry County,Alabama,1.29,92,1.18,0.11
+AL-069,Houston County,Alabama,-0.52,58,-0.68,0.16
+AL-071,Jackson County,Alabama,-0.71,56,-0.38,-0.33
+AL-073,Jefferson County,Alabama,1.76,105,1.86,-0.1
+AL-075,Lamar County,Alabama,1.97,114,2.25,-0.28
+AL-077,Lauderdale County,Alabama,-0.39,70,-0.16,-0.23
+AL-079,Lawrence County,Alabama,3.23,126,3.42,-0.19
+AL-081,Lee County,Alabama,1.24,101,1.46,-0.22
+AL-083,Limestone County,Alabama,-0.51,68,-0.21,-0.3
+AL-085,Lowndes County,Alabama,0.64,80,0.58,0.06
+AL-087,Macon County,Alabama,0.83,87,0.87,-0.04
+AL-089,Madison County,Alabama,-0.63,63,-0.34,-0.29
+AL-091,Marengo County,Alabama,1.38,103,1.28,0.1
+AL-093,Marion County,Alabama,3.2,124,3.46,-0.26
+AL-095,Marshall County,Alabama,-0.84,55,-0.58,-0.26
+AL-097,Mobile County,Alabama,-0.8,45,-0.92,0.12
+AL-099,Monroe County,Alabama,-0.81,53,-0.76,-0.05
+AL-101,Montgomery County,Alabama,-0.97,49,-0.98,0.01
+AL-103,Morgan County,Alabama,-0.65,65,-0.39,-0.26
+AL-105,Perry County,Alabama,1.12,100,1.28,-0.16
+AL-107,Pickens County,Alabama,1.68,109,1.94,-0.26
+AL-109,Pike County,Alabama,1.39,97,1.29,0.1
+AL-111,Randolph County,Alabama,1.21,100,1.45,-0.24
+AL-113,Russell County,Alabama,1.45,104,1.57,-0.12
+AL-115,St. Clair County,Alabama,2.11,112,2.23,-0.12
+AL-117,Shelby County,Alabama,1.34,100,1.41,-0.07
+AL-119,Sumter County,Alabama,2.35,116,2.63,-0.28
+AL-121,Talladega County,Alabama,1.76,98,1.77,-0.01
+AL-123,Tallapoosa County,Alabama,1.35,107,1.61,-0.26
+AL-125,Tuscaloosa County,Alabama,1.53,104,1.66,-0.13
+AL-127,Walker County,Alabama,2.1,114,2.14,-0.04
+AL-129,Washington County,Alabama,1.36,96,1.25,0.11
+AL-131,Wilcox County,Alabama,1.1,99,1.08,0.02
+AL-133,Winston County,Alabama,3.13,125,3.3,-0.17
+AZ-001,Apache County,Arizona,1.12,99,1.1,0.02
+AZ-003,Cochise County,Arizona,0.75,90,0.65,0.1
+AZ-005,Coconino County,Arizona,4.62,124,4.56,0.06
+AZ-007,Gila County,Arizona,1.57,102,1.38,0.19
+AZ-009,Graham County,Arizona,0.91,92,0.91,0
+AZ-011,Greenlee County,Arizona,2.14,105,2.24,-0.1
+AZ-012,La Paz County,Arizona,4.73,129,4.88,-0.15
+AZ-013,Maricopa County,Arizona,2.73,116,2.52,0.21
+AZ-015,Mohave County,Arizona,5.18,130,5.3,-0.12
+AZ-017,Navajo County,Arizona,1.96,107,1.77,0.19
+AZ-019,Pima County,Arizona,0.93,95,0.96,-0.03
+AZ-021,Pinal County,Arizona,0.84,90,0.6,0.24
+AZ-023,Santa Cruz County,Arizona,-1.93,34,-2.09,0.16
+AZ-025,Yavapai County,Arizona,5.02,127,4.9,0.12
+AZ-027,Yuma County,Arizona,4.26,124,4.36,-0.1
+AR-001,Arkansas County,Arkansas,-0.31,71,-0.14,-0.17
+AR-003,Ashley County,Arkansas,-0.12,78,0.13,-0.25
+AR-005,Baxter County,Arkansas,2.6,113,2.55,0.05
+AR-007,Benton County,Arkansas,2.58,117,2.51,0.07
+AR-009,Boone County,Arkansas,1.91,107,1.85,0.06
+AR-011,Bradley County,Arkansas,3.56,124,3.76,-0.2
+AR-013,Calhoun County,Arkansas,3.17,125,3.26,-0.09
+AR-015,Carroll County,Arkansas,1.93,111,1.87,0.06
+AR-017,Chicot County,Arkansas,-0.23,75,-0.05,-0.18
+AR-019,Clark County,Arkansas,-0.18,70,-0.14,-0.05
+AR-021,Clay County,Arkansas,1.38,92,1.34,0.04
+AR-023,Cleburne County,Arkansas,-0.06,70,0.03,-0.09
+AR-025,Cleveland County,Arkansas,-0.03,73,0.06,-0.09
+AR-027,Columbia County,Arkansas,-0.22,65,-0.22,0
+AR-029,Conway County,Arkansas,-0.07,64,-0.13,0.06
+AR-031,Craighead County,Arkansas,0.1,65,0.07,0.03
+AR-033,Crawford County,Arkansas,2.68,112,2.59,0.09
+AR-035,Crittenden County,Arkansas,0.09,71,0.16,-0.07
+AR-037,Cross County,Arkansas,-0.16,77,-0.07,-0.09
+AR-039,Dallas County,Arkansas,-0.04,67,0.02,-0.06
+AR-041,Desha County,Arkansas,-0.04,76,0.26,-0.3
+AR-043,Drew County,Arkansas,2.46,118,2.73,-0.27
+AR-045,Faulkner County,Arkansas,0.23,75,0.32,-0.09
+AR-047,Franklin County,Arkansas,3.29,125,3.22,0.07
+AR-049,Fulton County,Arkansas,1.63,104,1.53,0.1
+AR-051,Garland County,Arkansas,-0.13,74,-0.06,-0.07
+AR-053,Grant County,Arkansas,-0.28,67,-0.26,-0.02
+AR-055,Greene County,Arkansas,2.56,111,2.51,0.05
+AR-057,Hempstead County,Arkansas,-0.18,68,0.01,-0.19
+AR-059,Hot Spring County,Arkansas,-0.2,66,-0.2,-0
+AR-061,Howard County,Arkansas,0.59,83,0.69,-0.1
+AR-063,Independence County,Arkansas,1.8,104,1.76,0.04
+AR-065,Izard County,Arkansas,2.09,106,2,0.09
+AR-067,Jackson County,Arkansas,1.59,105,1.59,0
+AR-069,Jefferson County,Arkansas,-0.42,66,-0.27,-0.15
+AR-071,Johnson County,Arkansas,3.18,119,3.03,0.15
+AR-073,Lafayette County,Arkansas,-0.19,68,-0.13,-0.06
+AR-075,Lawrence County,Arkansas,2.5,112,2.33,0.17
+AR-077,Lee County,Arkansas,-0.18,72,-0.16,-0.02
+AR-079,Lincoln County,Arkansas,-0.04,83,0.23,-0.27
+AR-081,Little River County,Arkansas,-0.23,68,-0.21,-0.02
+AR-083,Logan County,Arkansas,2.24,108,2.19,0.05
+AR-085,Lonoke County,Arkansas,-0.15,72,-0.04,-0.11
+AR-087,Madison County,Arkansas,2.09,110,2.06,0.03
+AR-089,Marion County,Arkansas,2.35,108,2.25,0.1
+AR-091,Miller County,Arkansas,-0.16,67,-0.18,0.02
+AR-093,Mississippi County,Arkansas,-0.13,61,-0.1,-0.03
+AR-095,Monroe County,Arkansas,-0.37,70,-0.23,-0.14
+AR-097,Montgomery County,Arkansas,0.42,75,0.42,0
+AR-099,Nevada County,Arkansas,-0.41,69,-0.21,-0.2
+AR-101,Newton County,Arkansas,2.91,122,2.85,0.06
+AR-103,Ouachita County,Arkansas,-0.14,71,0,-0.14
+AR-105,Perry County,Arkansas,-0.01,65,-0.09,0.08
+AR-107,Phillips County,Arkansas,-0.28,74,-0.11,-0.17
+AR-109,Pike County,Arkansas,-0.09,71,0.03,-0.12
+AR-111,Poinsett County,Arkansas,-0.13,65,-0.18,0.05
+AR-113,Polk County,Arkansas,0.64,75,0.69,-0.05
+AR-115,Pope County,Arkansas,1.96,104,1.93,0.03
+AR-117,Prairie County,Arkansas,-0.18,79,-0.06,-0.12
+AR-119,Pulaski County,Arkansas,-0.07,67,0.02,-0.09
+AR-121,Randolph County,Arkansas,1.59,99,1.55,0.04
+AR-123,St. Francis County,Arkansas,-0.08,76,-0.03,-0.05
+AR-125,Saline County,Arkansas,-0.07,73,-0.04,-0.03
+AR-127,Scott County,Arkansas,2.25,107,2.2,0.05
+AR-129,Searcy County,Arkansas,2.5,116,2.38,0.12
+AR-131,Sebastian County,Arkansas,2.51,108,2.39,0.12
+AR-133,Sevier County,Arkansas,0.75,82,0.72,0.03
+AR-135,Sharp County,Arkansas,1.88,103,1.79,0.09
+AR-137,Stone County,Arkansas,0.44,77,0.38,0.06
+AR-139,Union County,Arkansas,0.08,81,0.27,-0.19
+AR-141,Van Buren County,Arkansas,-0.03,71,-0.03,0
+AR-143,Washington County,Arkansas,2.23,113,2.22,0.01
+AR-145,White County,Arkansas,-0.12,72,0.05,-0.17
+AR-147,Woodruff County,Arkansas,-0.32,69,-0.21,-0.11
+AR-149,Yell County,Arkansas,0.4,74,0.37,0.03
+CA-001,Alameda County,California,1.75,95,1.6,0.15
+CA-003,Alpine County,California,1.18,97,1.4,-0.22
+CA-005,Amador County,California,1.5,99,1.6,-0.1
+CA-007,Butte County,California,-1.87,23,-1.88,0.01
+CA-009,Calaveras County,California,1.76,106,1.79,-0.03
+CA-011,Colusa County,California,2.49,110,2.53,-0.04
+CA-013,Contra Costa County,California,1.98,100,1.91,0.07
+CA-015,Del Norte County,California,-2.71,5,-2.71,0
+CA-017,El Dorado County,California,0.76,89,0.89,-0.13
+CA-019,Fresno County,California,3.54,123,3.62,-0.08
+CA-021,Glenn County,California,2.1,109,2.24,-0.14
+CA-023,Humboldt County,California,-2.47,10,-2.33,-0.14
+CA-025,Imperial County,California,3.71,121,3.41,0.3
+CA-027,Inyo County,California,4.36,130,4.6,-0.24
+CA-029,Kern County,California,3.07,121,3.35,-0.28
+CA-031,Kings County,California,2.9,116,2.99,-0.09
+CA-033,Lake County,California,0.66,86,0.69,-0.03
+CA-035,Lassen County,California,-0.34,73,-0.48,0.14
+CA-037,Los Angeles County,California,5.41,131,5.64,-0.23
+CA-039,Madera County,California,3.04,119,3.04,-0
+CA-041,Marin County,California,0.98,89,0.96,0.02
+CA-043,Mariposa County,California,2.24,112,2.26,-0.02
+CA-045,Mendocino County,California,-1.84,27,-1.79,-0.05
+CA-047,Merced County,California,3.11,120,3.26,-0.15
+CA-049,Modoc County,California,-0.61,57,-0.93,0.32
+CA-051,Mono County,California,3.55,124,3.79,-0.24
+CA-053,Monterey County,California,3.79,123,3.84,-0.05
+CA-055,Napa County,California,0.98,91,0.96,0.03
+CA-057,Nevada County,California,-0.74,66,-0.65,-0.09
+CA-059,Orange County,California,4.12,127,4.35,-0.23
+CA-061,Placer County,California,-0.49,77,-0.36,-0.13
+CA-063,Plumas County,California,-0.5,71,-0.47,-0.03
+CA-065,Riverside County,California,4.08,125,4.05,0.03
+CA-067,Sacramento County,California,1.74,98,1.83,-0.09
+CA-069,San Benito County,California,3.63,126,3.72,-0.09
+CA-071,San Bernardino County,California,4.42,128,4.52,-0.1
+CA-073,San Diego County,California,3.5,122,3.37,0.13
+CA-075,San Francisco County,California,1.36,85,1.16,0.2
+CA-077,San Joaquin County,California,2.18,103,2.31,-0.13
+CA-079,San Luis Obispo County,California,4.53,128,4.64,-0.11
+CA-081,San Mateo County,California,1.38,91,1.34,0.04
+CA-083,Santa Barbara County,California,5.44,130,5.39,0.05
+CA-085,Santa Clara County,California,2.09,100,1.99,0.1
+CA-087,Santa Cruz County,California,1.56,97,1.6,-0.04
+CA-089,Shasta County,California,-1.43,39,-1.29,-0.14
+CA-091,Sierra County,California,-1.9,28,-1.78,-0.12
+CA-093,Siskiyou County,California,-1.93,31,-1.93,-0
+CA-095,Solano County,California,1.67,98,1.69,-0.02
+CA-097,Sonoma County,California,0.47,82,0.41,0.06
+CA-099,Stanislaus County,California,2.04,107,2.17,-0.13
+CA-101,Sutter County,California,1.28,92,1.34,-0.06
+CA-103,Tehama County,California,-0.15,76,-0.05,-0.1
+CA-105,Trinity County,California,-2.34,13,-2.19,-0.15
+CA-107,Tulare County,California,2.71,119,2.98,-0.27
+CA-109,Tuolumne County,California,1.89,109,1.93,-0.04
+CA-111,Ventura County,California,6.1,131,6.07,0.03
+CA-113,Yolo County,California,1.64,99,1.75,-0.11
+CA-115,Yuba County,California,-0.58,70,-0.65,0.07
+CO-001,Adams County,Colorado,-1.11,31,-1.27,0.16
+CO-003,Alamosa County,Colorado,1.5,100,1.53,-0.03
+CO-005,Arapahoe County,Colorado,-0.02,69,-0.16,0.14
+CO-007,Archuleta County,Colorado,2.76,113,2.56,0.2
+CO-009,Baca County,Colorado,3.03,118,2.83,0.2
+CO-011,Bent County,Colorado,2.56,118,2.39,0.17
+CO-013,Boulder County,Colorado,3.69,120,3.39,0.3
+CO-014,Broomfield County,Colorado,-0.08,72,-0.08,-0
+CO-015,Chaffee County,Colorado,-1.86,33,-2.02,0.16
+CO-017,Cheyenne County,Colorado,-0.15,64,-0.47,0.32
+CO-019,Clear Creek County,Colorado,2.83,107,2.48,0.35
+CO-021,Conejos County,Colorado,1.73,89,1.46,0.27
+CO-023,Costilla County,Colorado,1.67,90,1.49,0.18
+CO-025,Crowley County,Colorado,-0.34,64,-0.38,0.04
+CO-027,Custer County,Colorado,1.19,95,1.24,-0.05
+CO-029,Delta County,Colorado,3.14,110,2.58,0.56
+CO-031,Denver County,Colorado,-0.91,49,-0.82,-0.09
+CO-033,Dolores County,Colorado,3.14,118,2.85,0.29
+CO-035,Douglas County,Colorado,2.5,107,2.51,-0.01
+CO-037,Eagle County,Colorado,-0.21,69,-0.17,-0.04
+CO-039,Elbert County,Colorado,0.21,72,0.01,0.2
+CO-041,El Paso County,Colorado,0.66,83,0.34,0.32
+CO-043,Fremont County,Colorado,1.25,100,1.31,-0.06
+CO-045,Garfield County,Colorado,2.74,108,2.36,0.38
+CO-047,Gilpin County,Colorado,3.37,115,3.1,0.27
+CO-049,Grand County,Colorado,2.78,111,2.51,0.27
+CO-051,Gunnison County,Colorado,1.35,86,1,0.35
+CO-053,Hinsdale County,Colorado,2.75,121,2.73,0.02
+CO-055,Huerfano County,Colorado,3.42,121,2.97,0.45
+CO-057,Jackson County,Colorado,3.44,116,3.11,0.33
+CO-059,Jefferson County,Colorado,2.31,106,2.3,0.01
+CO-061,Kiowa County,Colorado,2.81,117,2.51,0.3
+CO-063,Kit Carson County,Colorado,-1.48,23,-2.11,0.63
+CO-065,Lake County,Colorado,-1.52,33,-1.46,-0.06
+CO-067,La Plata County,Colorado,3.36,124,3.14,0.22
+CO-069,Larimer County,Colorado,3.74,118,3.49,0.25
+CO-071,Las Animas County,Colorado,2.56,115,2.37,0.19
+CO-073,Lincoln County,Colorado,-0.94,41,-1.21,0.27
+CO-075,Logan County,Colorado,-1.81,26,-2.27,0.46
+CO-077,Mesa County,Colorado,3.09,111,2.38,0.71
+CO-079,Mineral County,Colorado,3.19,126,3.26,-0.07
+CO-081,Moffat County,Colorado,0.95,85,0.77,0.18
+CO-083,Montezuma County,Colorado,1.9,102,1.74,0.16
+CO-085,Montrose County,Colorado,2.32,99,1.77,0.55
+CO-087,Morgan County,Colorado,-1.22,32,-1.71,0.49
+CO-089,Otero County,Colorado,1.54,103,1.5,0.04
+CO-091,Ouray County,Colorado,2.25,97,1.72,0.53
+CO-093,Park County,Colorado,1.38,89,1.31,0.07
+CO-095,Phillips County,Colorado,-1.13,34,-1.37,0.24
+CO-097,Pitkin County,Colorado,1.34,98,1.41,-0.07
+CO-099,Prowers County,Colorado,3.41,119,3.11,0.3
+CO-101,Pueblo County,Colorado,1.44,98,1.37,0.07
+CO-103,Rio Blanco County,Colorado,1.24,79,0.75,0.49
+CO-105,Rio Grande County,Colorado,1.83,94,1.65,0.18
+CO-107,Routt County,Colorado,1.65,96,1.48,0.17
+CO-109,Saguache County,Colorado,-1.47,50,-1.65,0.18
+CO-111,San Juan County,Colorado,2.86,118,2.8,0.06
+CO-113,San Miguel County,Colorado,2.2,101,1.92,0.28
+CO-115,Sedgwick County,Colorado,-1.96,20,-2.36,0.4
+CO-117,Summit County,Colorado,-0.88,49,-1.04,0.16
+CO-119,Teller County,Colorado,2.43,101,2.32,0.11
+CO-121,Washington County,Colorado,-1.73,26,-2.23,0.5
+CO-123,Weld County,Colorado,-0.12,66,-0.52,0.4
+CO-125,Yuma County,Colorado,-1.56,27,-1.89,0.33
+CT-001,Fairfield County,Connecticut,0.41,81,0.4,0.01
+CT-003,Hartford County,Connecticut,0.54,85,0.67,-0.13
+CT-005,Litchfield County,Connecticut,0.65,85,0.61,0.04
+CT-007,Middlesex County,Connecticut,1.33,102,1.43,-0.1
+CT-009,New Haven County,Connecticut,0.35,82,0.4,-0.05
+CT-011,New London County,Connecticut,1.35,101,1.41,-0.06
+CT-013,Tolland County,Connecticut,1.47,102,1.67,-0.2
+CT-015,Windham County,Connecticut,1.7,104,1.93,-0.23
+DE-001,Kent County,Delaware,-0.2,73,-0.05,-0.15
+DE-003,New Castle County,Delaware,4.14,129,4.23,-0.09
+DE-005,Sussex County,Delaware,0.47,87,0.73,-0.26
+FL-001,Alachua County,Florida,2.05,114,2,0.05
+FL-003,Baker County,Florida,1.71,109,1.82,-0.11
+FL-005,Bay County,Florida,-0.3,65,-0.45,0.15
+FL-007,Bradford County,Florida,1.67,109,1.66,0.01
+FL-009,Brevard County,Florida,1.17,90,0.98,0.19
+FL-011,Broward County,Florida,-2.27,16,-2.49,0.22
+FL-013,Calhoun County,Florida,-0.59,62,-0.66,0.07
+FL-015,Charlotte County,Florida,-0.66,55,-0.73,0.07
+FL-017,Citrus County,Florida,-0.97,41,-0.92,-0.05
+FL-019,Clay County,Florida,-1.02,42,-1.07,0.05
+FL-021,Collier County,Florida,-1.47,34,-1.6,0.13
+FL-023,Columbia County,Florida,2.24,118,2.34,-0.1
+FL-027,DeSoto County,Florida,1.54,98,1.55,-0.01
+FL-029,Dixie County,Florida,1.38,96,1.39,-0.01
+FL-031,Duval County,Florida,-0.9,43,-1.06,0.16
+FL-033,Escambia County,Florida,2.01,111,1.99,0.02
+FL-035,Flagler County,Florida,-1.43,38,-1.29,-0.14
+FL-037,Franklin County,Florida,-2.43,23,-2.35,-0.08
+FL-039,Gadsden County,Florida,-1.14,46,-1.36,0.22
+FL-041,Gilchrist County,Florida,1.74,107,1.8,-0.06
+FL-043,Glades County,Florida,0.61,79,0.42,0.19
+FL-045,Gulf County,Florida,-2.05,24,-2.16,0.11
+FL-047,Hamilton County,Florida,2.02,108,2.03,-0.01
+FL-049,Hardee County,Florida,1.46,100,1.4,0.06
+FL-051,Hendry County,Florida,-0.89,51,-1.1,0.21
+FL-053,Hernando County,Florida,-1.13,47,-1,-0.13
+FL-055,Highlands County,Florida,1.99,102,1.75,0.24
+FL-057,Hillsborough County,Florida,1.54,100,1.5,0.04
+FL-059,Holmes County,Florida,1.56,98,1.32,0.24
+FL-061,Indian River County,Florida,1.57,99,1.41,0.16
+FL-063,Jackson County,Florida,-0.42,61,-0.65,0.23
+FL-065,Jefferson County,Florida,0.85,83,0.74,0.11
+FL-067,Lafayette County,Florida,1.14,88,1.13,0.01
+FL-069,Lake County,Florida,-0.86,50,-0.95,0.09
+FL-071,Lee County,Florida,-1.28,40,-1.4,0.12
+FL-073,Leon County,Florida,-0.84,53,-0.93,0.09
+FL-075,Levy County,Florida,1.47,102,1.47,0
+FL-077,Liberty County,Florida,-1.63,35,-1.68,0.05
+FL-079,Madison County,Florida,1.69,100,1.64,0.05
+FL-081,Manatee County,Florida,1.54,96,1.46,0.08
+FL-083,Marion County,Florida,1.45,98,1.38,0.07
+FL-085,Martin County,Florida,-1.59,33,-1.82,0.23
+FL-086,Miami-Dade County,Florida,-2.04,21,-2.18,0.14
+FL-087,Monroe County,Florida,-3.82,4,-3.94,0.12
+FL-089,Nassau County,Florida,0.83,86,0.79,0.04
+FL-091,Okaloosa County,Florida,2.43,116,2.26,0.17
+FL-093,Okeechobee County,Florida,2.26,113,2.07,0.19
+FL-095,Orange County,Florida,-0.77,46,-0.91,0.14
+FL-097,Osceola County,Florida,1.3,93,1.15,0.15
+FL-099,Palm Beach County,Florida,-1.8,25,-1.91,0.11
+FL-101,Pasco County,Florida,-1.35,38,-1.28,-0.07
+FL-103,Pinellas County,Florida,-0.98,47,-1.01,0.03
+FL-105,Polk County,Florida,0.94,85,0.84,0.1
+FL-107,Putnam County,Florida,-1.28,39,-1.17,-0.11
+FL-109,St. Johns County,Florida,-1.45,34,-1.39,-0.06
+FL-111,St. Lucie County,Florida,1.35,94,1.12,0.23
+FL-113,Santa Rosa County,Florida,2.5,117,2.46,0.04
+FL-115,Sarasota County,Florida,0.41,76,0.24,0.17
+FL-117,Seminole County,Florida,1.23,90,1.04,0.19
+FL-119,Sumter County,Florida,-0.83,49,-0.78,-0.05
+FL-121,Suwannee County,Florida,1.65,102,1.68,-0.03
+FL-123,Taylor County,Florida,0.91,81,0.84,0.07
+FL-125,Union County,Florida,1.94,113,2.04,-0.1
+FL-127,Volusia County,Florida,1.61,104,1.66,-0.05
+FL-129,Wakulla County,Florida,-1.3,43,-1.3,0
+FL-131,Walton County,Florida,-0.72,55,-0.95,0.23
+FL-133,Washington County,Florida,-0.33,61,-0.55,0.22
+GA-001,Appling County,Georgia,1.46,93,1.23,0.23
+GA-003,Atkinson County,Georgia,1.74,99,1.4,0.34
+GA-005,Bacon County,Georgia,1.65,100,1.37,0.28
+GA-007,Baker County,Georgia,1.47,93,1.27,0.2
+GA-009,Baldwin County,Georgia,1.7,99,1.3,0.4
+GA-011,Banks County,Georgia,1.83,108,2.08,-0.25
+GA-013,Barrow County,Georgia,2.17,112,2.21,-0.04
+GA-015,Bartow County,Georgia,-0.83,63,-0.6,-0.23
+GA-017,Ben Hill County,Georgia,1.26,89,0.95,0.31
+GA-019,Berrien County,Georgia,1.61,96,1.23,0.38
+GA-021,Bibb County,Georgia,2.14,113,2.06,0.08
+GA-023,Bleckley County,Georgia,1.67,97,1.41,0.26
+GA-025,Brantley County,Georgia,1.76,102,1.68,0.08
+GA-027,Brooks County,Georgia,2.09,106,1.87,0.22
+GA-029,Bryan County,Georgia,-0.75,54,-0.88,0.13
+GA-031,Bulloch County,Georgia,-0.48,59,-0.75,0.27
+GA-033,Burke County,Georgia,-0.97,46,-1.19,0.22
+GA-035,Butts County,Georgia,1.9,108,1.78,0.12
+GA-037,Calhoun County,Georgia,1.47,92,1.29,0.18
+GA-039,Camden County,Georgia,-0.79,53,-0.71,-0.08
+GA-043,Candler County,Georgia,-0.49,60,-0.77,0.28
+GA-045,Carroll County,Georgia,0.9,85,0.99,-0.09
+GA-047,Catoosa County,Georgia,-0.87,58,-0.51,-0.36
+GA-049,Charlton County,Georgia,1.53,98,1.52,0.01
+GA-051,Chatham County,Georgia,-2.57,14,-2.67,0.1
+GA-053,Chattahoochee County,Georgia,2.35,115,2.48,-0.13
+GA-055,Chattooga County,Georgia,-0.92,53,-0.66,-0.26
+GA-057,Cherokee County,Georgia,1.5,103,1.68,-0.18
+GA-059,Clarke County,Georgia,1.7,101,1.68,0.02
+GA-061,Clay County,Georgia,1.45,96,1.41,0.04
+GA-063,Clayton County,Georgia,2.28,115,2.51,-0.23
+GA-065,Clinch County,Georgia,2.05,104,1.93,0.12
+GA-067,Cobb County,Georgia,2.11,112,2.28,-0.17
+GA-069,Coffee County,Georgia,1.52,96,1.19,0.33
+GA-071,Colquitt County,Georgia,1.76,97,1.44,0.32
+GA-073,Columbia County,Georgia,-1.09,41,-1.32,0.23
+GA-075,Cook County,Georgia,2.05,102,1.72,0.33
+GA-077,Coweta County,Georgia,1.2,96,1.37,-0.17
+GA-079,Crawford County,Georgia,1.86,107,1.73,0.13
+GA-081,Crisp County,Georgia,1.9,98,1.5,0.4
+GA-083,Dade County,Georgia,-0.88,54,-0.47,-0.41
+GA-085,Dawson County,Georgia,1.31,101,1.48,-0.17
+GA-087,Decatur County,Georgia,-1.02,44,-1.22,0.2
+GA-089,DeKalb County,Georgia,2.62,120,2.78,-0.16
+GA-091,Dodge County,Georgia,1.86,99,1.48,0.38
+GA-093,Dooly County,Georgia,1.65,96,1.43,0.22
+GA-095,Dougherty County,Georgia,1.88,96,1.57,0.31
+GA-097,Douglas County,Georgia,1.64,105,1.76,-0.12
+GA-099,Early County,Georgia,-0.77,54,-0.86,0.09
+GA-101,Echols County,Georgia,2.18,110,2.14,0.04
+GA-103,Effingham County,Georgia,-1.82,26,-2.03,0.21
+GA-105,Elbert County,Georgia,1.64,102,1.71,-0.07
+GA-107,Emanuel County,Georgia,0.68,78,0.39,0.29
+GA-109,Evans County,Georgia,-0.71,48,-1.01,0.3
+GA-111,Fannin County,Georgia,2.1,116,2.35,-0.25
+GA-113,Fayette County,Georgia,2.19,114,2.43,-0.24
+GA-115,Floyd County,Georgia,-0.92,52,-0.78,-0.14
+GA-117,Forsyth County,Georgia,1.6,103,1.87,-0.27
+GA-119,Franklin County,Georgia,1.69,104,1.75,-0.06
+GA-121,Fulton County,Georgia,2.36,116,2.56,-0.2
+GA-123,Gilmer County,Georgia,1.76,115,2,-0.24
+GA-125,Glascock County,Georgia,0.8,87,0.49,0.31
+GA-127,Glynn County,Georgia,0.1,78,0.19,-0.09
+GA-129,Gordon County,Georgia,-0.9,56,-0.63,-0.27
+GA-131,Grady County,Georgia,-0.78,54,-0.87,0.09
+GA-133,Greene County,Georgia,1.73,101,1.58,0.15
+GA-135,Gwinnett County,Georgia,2.41,116,2.5,-0.09
+GA-137,Habersham County,Georgia,1.94,114,2.17,-0.23
+GA-139,Hall County,Georgia,1.8,105,2.05,-0.25
+GA-141,Hancock County,Georgia,1.34,99,1.1,0.24
+GA-143,Haralson County,Georgia,1.23,95,1.45,-0.22
+GA-145,Harris County,Georgia,0.99,94,1.16,-0.17
+GA-147,Hart County,Georgia,1.82,104,1.88,-0.06
+GA-149,Heard County,Georgia,-0.92,54,-0.76,-0.16
+GA-151,Henry County,Georgia,1.96,109,2.03,-0.07
+GA-153,Houston County,Georgia,1.81,103,1.69,0.12
+GA-155,Irwin County,Georgia,1.33,90,1.03,0.3
+GA-157,Jackson County,Georgia,1.98,109,2.05,-0.07
+GA-159,Jasper County,Georgia,2.07,112,1.92,0.15
+GA-161,Jeff Davis County,Georgia,-0.6,59,-0.85,0.25
+GA-163,Jefferson County,Georgia,-1.11,42,-1.4,0.29
+GA-165,Jenkins County,Georgia,0.67,84,0.5,0.17
+GA-167,Johnson County,Georgia,0.68,78,0.35,0.33
+GA-169,Jones County,Georgia,1.93,106,1.78,0.15
+GA-171,Lamar County,Georgia,2.06,111,2.1,-0.04
+GA-173,Lanier County,Georgia,1.83,104,1.56,0.27
+GA-175,Laurens County,Georgia,1.5,94,1.11,0.39
+GA-177,Lee County,Georgia,2.4,111,2.13,0.27
+GA-179,Liberty County,Georgia,-0.73,55,-0.78,0.05
+GA-181,Lincoln County,Georgia,-1.14,48,-1.24,0.1
+GA-183,Long County,Georgia,1.37,96,1.32,0.05
+GA-185,Lowndes County,Georgia,2.15,104,1.94,0.21
+GA-187,Lumpkin County,Georgia,-0.88,50,-0.73,-0.15
+GA-189,McDuffie County,Georgia,-1.12,43,-1.34,0.22
+GA-191,McIntosh County,Georgia,-0.68,55,-0.64,-0.04
+GA-193,Macon County,Georgia,1.38,93,1.11,0.27
+GA-195,Madison County,Georgia,2,106,2.12,-0.12
+GA-197,Marion County,Georgia,3.2,120,3.01,0.19
+GA-199,Meriwether County,Georgia,1.45,104,1.59,-0.14
+GA-201,Miller County,Georgia,-0.81,49,-0.92,0.11
+GA-205,Mitchell County,Georgia,1.3,87,0.98,0.32
+GA-207,Monroe County,Georgia,1.84,106,1.92,-0.08
+GA-209,Montgomery County,Georgia,-0.62,55,-0.9,0.28
+GA-211,Morgan County,Georgia,2.3,114,2.15,0.15
+GA-213,Murray County,Georgia,2.4,117,2.64,-0.24
+GA-215,Muscogee County,Georgia,1.42,101,1.62,-0.2
+GA-217,Newton County,Georgia,2.34,114,2.24,0.1
+GA-219,Oconee County,Georgia,1.86,101,1.81,0.05
+GA-221,Oglethorpe County,Georgia,1.56,101,1.59,-0.03
+GA-223,Paulding County,Georgia,-0.85,61,-0.66,-0.19
+GA-225,Peach County,Georgia,1.94,105,1.77,0.17
+GA-227,Pickens County,Georgia,-0.87,56,-0.69,-0.18
+GA-229,Pierce County,Georgia,2.41,111,2.24,0.17
+GA-231,Pike County,Georgia,2.13,116,2.18,-0.05
+GA-233,Polk County,Georgia,1.73,110,2.03,-0.3
+GA-235,Pulaski County,Georgia,1.47,93,1.22,0.25
+GA-237,Putnam County,Georgia,2.03,110,1.75,0.28
+GA-239,Quitman County,Georgia,1.82,104,1.77,0.05
+GA-241,Rabun County,Georgia,2.26,117,2.43,-0.17
+GA-243,Randolph County,Georgia,1.81,103,1.68,0.13
+GA-245,Richmond County,Georgia,-1.08,45,-1.27,0.19
+GA-247,Rockdale County,Georgia,2.28,114,2.34,-0.06
+GA-249,Schley County,Georgia,2.86,117,2.59,0.27
+GA-251,Screven County,Georgia,-0.69,54,-0.88,0.19
+GA-253,Seminole County,Georgia,-0.9,47,-1.22,0.32
+GA-255,Spalding County,Georgia,1.97,112,2.06,-0.09
+GA-257,Stephens County,Georgia,1.8,109,2.05,-0.25
+GA-259,Stewart County,Georgia,2.79,119,2.64,0.15
+GA-261,Sumter County,Georgia,2.64,115,2.41,0.23
+GA-263,Talbot County,Georgia,1.64,105,1.71,-0.07
+GA-265,Taliaferro County,Georgia,1.16,91,1.02,0.14
+GA-267,Tattnall County,Georgia,-0.83,45,-1.11,0.28
+GA-269,Taylor County,Georgia,1.92,109,1.73,0.19
+GA-271,Telfair County,Georgia,1.6,97,1.29,0.31
+GA-273,Terrell County,Georgia,2.22,106,1.98,0.24
+GA-275,Thomas County,Georgia,1.56,98,1.43,0.13
+GA-277,Tift County,Georgia,1.53,94,1.24,0.29
+GA-279,Toombs County,Georgia,-0.64,54,-0.9,0.26
+GA-281,Towns County,Georgia,1.88,111,2.04,-0.16
+GA-283,Treutlen County,Georgia,1.18,88,0.81,0.37
+GA-285,Troup County,Georgia,-0.84,55,-0.66,-0.18
+GA-287,Turner County,Georgia,1.17,84,0.87,0.3
+GA-289,Twiggs County,Georgia,2.12,110,1.98,0.14
+GA-291,Union County,Georgia,1.81,111,2.02,-0.21
+GA-293,Upson County,Georgia,2.11,110,2.08,0.03
+GA-295,Walker County,Georgia,-0.89,49,-0.63,-0.26
+GA-297,Walton County,Georgia,2.44,116,2.4,0.04
+GA-299,Ware County,Georgia,2,104,1.88,0.12
+GA-301,Warren County,Georgia,0.69,85,0.51,0.18
+GA-303,Washington County,Georgia,0.91,84,0.55,0.36
+GA-305,Wayne County,Georgia,1.59,103,1.49,0.1
+GA-307,Webster County,Georgia,2.83,119,2.65,0.18
+GA-309,Wheeler County,Georgia,-0.61,58,-0.85,0.24
+GA-311,White County,Georgia,-0.94,55,-0.66,-0.28
+GA-313,Whitfield County,Georgia,-0.86,55,-0.58,-0.28
+GA-315,Wilcox County,Georgia,1.49,86,1.06,0.43
+GA-317,Wilkes County,Georgia,0.91,84,0.75,0.16
+GA-319,Wilkinson County,Georgia,1.73,100,1.49,0.24
+GA-321,Worth County,Georgia,1.78,97,1.38,0.4
+ID-001,Ada County,Idaho,-2.23,28,-2.17,-0.06
+ID-003,Adams County,Idaho,-2.78,16,-2.66,-0.12
+ID-005,Bannock County,Idaho,1.25,86,0.95,0.3
+ID-007,Bear Lake County,Idaho,3.47,118,3.44,0.03
+ID-009,Benewah County,Idaho,-1.3,46,-0.94,-0.36
+ID-011,Bingham County,Idaho,-0.51,67,-0.72,0.21
+ID-013,Blaine County,Idaho,-1.24,47,-1.45,0.21
+ID-015,Boise County,Idaho,-1.73,35,-1.57,-0.16
+ID-017,Bonner County,Idaho,-1.18,59,-0.7,-0.48
+ID-019,Bonneville County,Idaho,1.81,97,1.82,-0.01
+ID-021,Boundary County,Idaho,-1.02,59,-0.62,-0.4
+ID-023,Butte County,Idaho,-2.37,34,-2.44,0.07
+ID-025,Camas County,Idaho,-2.58,21,-2.55,-0.03
+ID-027,Canyon County,Idaho,-2.06,35,-1.95,-0.11
+ID-029,Caribou County,Idaho,2.55,106,2.46,0.09
+ID-031,Cassia County,Idaho,0.79,75,0.48,0.31
+ID-033,Clark County,Idaho,0.88,86,0.82,0.06
+ID-035,Clearwater County,Idaho,-1.63,41,-1.4,-0.23
+ID-037,Custer County,Idaho,-2.04,35,-2.25,0.21
+ID-039,Elmore County,Idaho,-2.65,19,-2.72,0.07
+ID-041,Franklin County,Idaho,3.38,114,3.12,0.26
+ID-043,Fremont County,Idaho,-0.31,76,0.13,-0.44
+ID-045,Gem County,Idaho,-1.54,38,-1.63,0.09
+ID-047,Gooding County,Idaho,-2.35,27,-2.5,0.15
+ID-049,Idaho County,Idaho,-1.5,43,-1.56,0.06
+ID-051,Jefferson County,Idaho,-0.9,58,-0.94,0.04
+ID-053,Jerome County,Idaho,-0.32,67,-0.75,0.43
+ID-055,Kootenai County,Idaho,-1.45,43,-1.14,-0.31
+ID-057,Latah County,Idaho,-1.85,33,-1.64,-0.21
+ID-059,Lemhi County,Idaho,-2,29,-2.51,0.51
+ID-061,Lewis County,Idaho,-2.36,25,-2.57,0.21
+ID-063,Lincoln County,Idaho,-1.54,46,-1.79,0.25
+ID-065,Madison County,Idaho,-1,58,-1.07,0.07
+ID-067,Minidoka County,Idaho,-1.31,42,-1.74,0.43
+ID-069,Nez Perce County,Idaho,-2.21,29,-2.4,0.19
+ID-071,Oneida County,Idaho,2.77,107,2.67,0.1
+ID-073,Owyhee County,Idaho,-1.36,46,-1.45,0.09
+ID-075,Payette County,Idaho,-1.77,35,-1.68,-0.09
+ID-077,Power County,Idaho,-0.25,61,-0.74,0.49
+ID-079,Shoshone County,Idaho,-1.34,48,-0.95,-0.39
+ID-081,Teton County,Idaho,-0.82,51,-0.94,0.12
+ID-083,Twin Falls County,Idaho,-1.89,37,-2.18,0.29
+ID-085,Valley County,Idaho,-1.71,37,-1.74,0.03
+ID-087,Washington County,Idaho,-1.79,30,-1.94,0.15
+IL-001,Adams County,Illinois,3.73,123,3.76,-0.03
+IL-003,Alexander County,Illinois,1.36,95,1.63,-0.27
+IL-005,Bond County,Illinois,3.68,120,3.57,0.11
+IL-007,Boone County,Illinois,0.88,78,0.84,0.04
+IL-009,Brown County,Illinois,3.22,118,3.21,0.01
+IL-011,Bureau County,Illinois,1.54,90,1.29,0.25
+IL-013,Calhoun County,Illinois,4.92,128,4.48,0.44
+IL-015,Carroll County,Illinois,0.92,77,0.73,0.19
+IL-017,Cass County,Illinois,2.83,113,2.8,0.03
+IL-019,Champaign County,Illinois,4.53,129,4.55,-0.02
+IL-021,Christian County,Illinois,4.32,125,4.1,0.22
+IL-023,Clark County,Illinois,4.4,128,4.38,0.02
+IL-025,Clay County,Illinois,4.18,126,4.14,0.04
+IL-027,Clinton County,Illinois,4.11,123,3.8,0.31
+IL-029,Coles County,Illinois,4.19,127,4.23,-0.04
+IL-031,Cook County,Illinois,1.88,87,1.72,0.16
+IL-033,Crawford County,Illinois,4.19,128,4.22,-0.03
+IL-035,Cumberland County,Illinois,4.25,126,4.22,0.03
+IL-037,DeKalb County,Illinois,0.7,73,0.65,0.05
+IL-039,De Witt County,Illinois,4.18,127,4.06,0.12
+IL-041,Douglas County,Illinois,3.13,122,3.09,0.04
+IL-043,DuPage County,Illinois,1.47,82,1.31,0.16
+IL-045,Edgar County,Illinois,3.54,125,3.53,0.01
+IL-047,Edwards County,Illinois,3.88,126,4,-0.12
+IL-049,Effingham County,Illinois,3.75,121,3.68,0.07
+IL-051,Fayette County,Illinois,4.33,123,4.18,0.15
+IL-053,Ford County,Illinois,5.08,130,5.05,0.03
+IL-055,Franklin County,Illinois,1.73,92,1.72,0.01
+IL-057,Fulton County,Illinois,2.68,110,2.79,-0.11
+IL-059,Gallatin County,Illinois,0.84,92,1.01,-0.17
+IL-061,Greene County,Illinois,4.72,126,4.43,0.29
+IL-063,Grundy County,Illinois,3.32,115,3.13,0.19
+IL-065,Hamilton County,Illinois,2.72,107,2.69,0.03
+IL-067,Hancock County,Illinois,3.84,120,3.78,0.06
+IL-069,Hardin County,Illinois,0.95,88,1.05,-0.1
+IL-071,Henderson County,Illinois,2.14,99,1.97,0.17
+IL-073,Henry County,Illinois,1.69,91,1.48,0.21
+IL-075,Iroquois County,Illinois,4.59,130,4.59,-0
+IL-077,Jackson County,Illinois,1.23,92,1.36,-0.13
+IL-079,Jasper County,Illinois,4.1,127,4.1,0
+IL-081,Jefferson County,Illinois,2.98,114,3.03,-0.05
+IL-083,Jersey County,Illinois,4.74,125,4.55,0.19
+IL-085,Jo Daviess County,Illinois,1.18,81,1.13,0.05
+IL-087,Johnson County,Illinois,1.24,95,1.43,-0.19
+IL-089,Kane County,Illinois,0.95,75,0.91,0.04
+IL-091,Kankakee County,Illinois,4.12,123,3.77,0.35
+IL-093,Kendall County,Illinois,2.4,104,2.2,0.2
+IL-095,Knox County,Illinois,2.85,110,2.77,0.08
+IL-097,Lake County,Illinois,1,77,1.02,-0.02
+IL-099,LaSalle County,Illinois,2.02,98,1.85,0.17
+IL-101,Lawrence County,Illinois,3.33,122,3.35,-0.02
+IL-103,Lee County,Illinois,0.48,67,0.31,0.17
+IL-105,Livingston County,Illinois,3.29,117,3.2,0.09
+IL-107,Logan County,Illinois,4.32,126,4.14,0.18
+IL-109,McDonough County,Illinois,3.04,114,3.06,-0.02
+IL-111,McHenry County,Illinois,0.9,77,0.92,-0.02
+IL-113,McLean County,Illinois,3.46,123,3.39,0.07
+IL-115,Macon County,Illinois,4.11,128,4.06,0.05
+IL-117,Macoupin County,Illinois,3.47,121,3.34,0.13
+IL-119,Madison County,Illinois,5.26,128,4.95,0.31
+IL-121,Marion County,Illinois,4.11,126,4.06,0.05
+IL-123,Marshall County,Illinois,2.47,110,2.25,0.22
+IL-125,Mason County,Illinois,3.54,116,3.45,0.09
+IL-127,Massac County,Illinois,1.21,93,1.42,-0.21
+IL-129,Menard County,Illinois,3.33,116,3.19,0.14
+IL-131,Mercer County,Illinois,1.97,97,1.83,0.14
+IL-133,Monroe County,Illinois,3.76,122,3.54,0.22
+IL-135,Montgomery County,Illinois,4.37,128,4.3,0.07
+IL-137,Morgan County,Illinois,3.04,114,2.9,0.14
+IL-139,Moultrie County,Illinois,3.22,120,3.22,0
+IL-141,Ogle County,Illinois,1.45,85,1.32,0.13
+IL-143,Peoria County,Illinois,2.67,112,2.58,0.09
+IL-145,Perry County,Illinois,3.14,116,3.06,0.08
+IL-147,Piatt County,Illinois,3.67,124,3.66,0.01
+IL-149,Pike County,Illinois,3.09,113,2.8,0.29
+IL-151,Pope County,Illinois,1.11,89,1.25,-0.14
+IL-153,Pulaski County,Illinois,1.55,97,1.79,-0.24
+IL-155,Putnam County,Illinois,2.33,103,2.09,0.24
+IL-157,Randolph County,Illinois,3.11,118,3.04,0.07
+IL-159,Richland County,Illinois,3.8,126,3.81,-0.01
+IL-161,Rock Island County,Illinois,1.1,81,1.02,0.08
+IL-163,St. Clair County,Illinois,4.28,127,3.95,0.33
+IL-165,Saline County,Illinois,1.35,96,1.31,0.04
+IL-167,Sangamon County,Illinois,3.59,117,3.44,0.15
+IL-169,Schuyler County,Illinois,3.03,115,3.12,-0.09
+IL-171,Scott County,Illinois,3.28,114,3.1,0.18
+IL-173,Shelby County,Illinois,3.81,125,3.69,0.12
+IL-175,Stark County,Illinois,2.33,102,2.02,0.31
+IL-177,Stephenson County,Illinois,1.8,87,1.68,0.12
+IL-179,Tazewell County,Illinois,2.79,112,2.7,0.09
+IL-181,Union County,Illinois,1.34,101,1.55,-0.21
+IL-183,Vermilion County,Illinois,5.11,129,5.11,0
+IL-185,Wabash County,Illinois,3.58,122,3.66,-0.08
+IL-187,Warren County,Illinois,3.11,112,3.04,0.07
+IL-189,Washington County,Illinois,3.36,120,3.18,0.18
+IL-191,Wayne County,Illinois,3.69,125,3.64,0.05
+IL-193,White County,Illinois,3.14,120,3.17,-0.03
+IL-195,Whiteside County,Illinois,1.01,82,0.79,0.22
+IL-197,Will County,Illinois,3.56,124,3.41,0.15
+IL-199,Williamson County,Illinois,1.53,97,1.55,-0.02
+IL-201,Winnebago County,Illinois,1.05,74,0.9,0.15
+IL-203,Woodford County,Illinois,2.52,110,2.44,0.08
+IN-001,Adams County,Indiana,5.58,131,5.34,0.24
+IN-003,Allen County,Indiana,4.55,126,4.31,0.24
+IN-005,Bartholomew County,Indiana,3.89,125,3.87,0.02
+IN-007,Benton County,Indiana,4.86,130,4.85,0.01
+IN-009,Blackford County,Indiana,4.38,126,4.15,0.23
+IN-011,Boone County,Indiana,3.8,122,3.83,-0.03
+IN-013,Brown County,Indiana,4.04,127,4.03,0.01
+IN-015,Carroll County,Indiana,5.29,131,5.1,0.19
+IN-017,Cass County,Indiana,5.27,131,5.19,0.08
+IN-019,Clark County,Indiana,3.78,122,3.84,-0.06
+IN-021,Clay County,Indiana,3.47,126,3.58,-0.11
+IN-023,Clinton County,Indiana,4.82,129,4.67,0.15
+IN-025,Crawford County,Indiana,2.56,110,2.82,-0.26
+IN-027,Daviess County,Indiana,2.71,113,2.79,-0.08
+IN-029,Dearborn County,Indiana,3.85,122,3.78,0.07
+IN-031,Decatur County,Indiana,2.68,108,2.7,-0.02
+IN-033,DeKalb County,Indiana,3.45,121,3.12,0.33
+IN-035,Delaware County,Indiana,3.52,124,3.41,0.11
+IN-037,Dubois County,Indiana,2.16,99,2.33,-0.17
+IN-039,Elkhart County,Indiana,3.9,124,3.93,-0.03
+IN-041,Fayette County,Indiana,3.02,113,3.02,0
+IN-043,Floyd County,Indiana,2.86,109,2.94,-0.08
+IN-045,Fountain County,Indiana,3.97,124,4.05,-0.08
+IN-047,Franklin County,Indiana,1.78,101,1.78,-0
+IN-049,Fulton County,Indiana,4.26,130,4.13,0.13
+IN-051,Gibson County,Indiana,3.73,126,3.81,-0.08
+IN-053,Grant County,Indiana,4.95,128,4.85,0.1
+IN-055,Greene County,Indiana,3.64,125,3.73,-0.09
+IN-057,Hamilton County,Indiana,4.48,126,4.45,0.03
+IN-059,Hancock County,Indiana,4.31,126,4.2,0.11
+IN-061,Harrison County,Indiana,2.48,106,2.69,-0.21
+IN-063,Hendricks County,Indiana,4.18,126,4.2,-0.02
+IN-065,Henry County,Indiana,3.71,122,3.69,0.02
+IN-067,Howard County,Indiana,6.06,131,5.96,0.1
+IN-069,Huntington County,Indiana,5.1,129,5.04,0.06
+IN-071,Jackson County,Indiana,3.36,116,3.36,-0
+IN-073,Jasper County,Indiana,4.46,129,4.41,0.05
+IN-075,Jay County,Indiana,4.29,128,4.21,0.08
+IN-077,Jefferson County,Indiana,4.48,129,4.54,-0.06
+IN-079,Jennings County,Indiana,4.37,129,4.45,-0.08
+IN-081,Johnson County,Indiana,3.22,121,3.3,-0.08
+IN-083,Knox County,Indiana,3.27,121,3.34,-0.07
+IN-085,Kosciusko County,Indiana,4.16,128,3.92,0.24
+IN-087,LaGrange County,Indiana,3.67,121,3.57,0.1
+IN-089,Lake County,Indiana,3.34,124,3.27,0.07
+IN-091,LaPorte County,Indiana,3.55,125,3.57,-0.02
+IN-093,Lawrence County,Indiana,3.35,123,3.53,-0.18
+IN-095,Madison County,Indiana,4.26,125,4.16,0.1
+IN-097,Marion County,Indiana,4.43,127,4.37,0.06
+IN-099,Marshall County,Indiana,4.01,129,3.88,0.13
+IN-101,Martin County,Indiana,3.54,125,3.74,-0.2
+IN-103,Miami County,Indiana,5.77,131,5.64,0.13
+IN-105,Monroe County,Indiana,3.79,125,3.9,-0.11
+IN-107,Montgomery County,Indiana,4.11,126,4.23,-0.12
+IN-109,Morgan County,Indiana,3.99,126,3.99,-0
+IN-111,Newton County,Indiana,4.42,130,4.52,-0.1
+IN-113,Noble County,Indiana,3.44,121,3.42,0.02
+IN-115,Ohio County,Indiana,4.95,126,4.87,0.08
+IN-117,Orange County,Indiana,3.08,120,3.37,-0.29
+IN-119,Owen County,Indiana,4.17,127,4.15,0.02
+IN-121,Parke County,Indiana,3.69,124,3.85,-0.16
+IN-123,Perry County,Indiana,3.11,119,3.39,-0.28
+IN-125,Pike County,Indiana,3.24,120,3.29,-0.05
+IN-127,Porter County,Indiana,3.68,128,3.73,-0.05
+IN-129,Posey County,Indiana,2.18,112,2.31,-0.13
+IN-131,Pulaski County,Indiana,4.15,131,4.08,0.07
+IN-133,Putnam County,Indiana,3.9,129,4.01,-0.11
+IN-135,Randolph County,Indiana,3.36,120,3.33,0.03
+IN-137,Ripley County,Indiana,4.05,126,4.05,-0
+IN-139,Rush County,Indiana,3.55,121,3.56,-0.01
+IN-141,St. Joseph County,Indiana,3.43,124,3.54,-0.11
+IN-143,Scott County,Indiana,3.84,126,3.92,-0.08
+IN-145,Shelby County,Indiana,3.26,116,3.3,-0.04
+IN-147,Spencer County,Indiana,2.39,108,2.57,-0.18
+IN-149,Starke County,Indiana,3.78,127,3.72,0.06
+IN-151,Steuben County,Indiana,3.61,116,3.26,0.35
+IN-153,Sullivan County,Indiana,4.13,128,4.18,-0.05
+IN-155,Switzerland County,Indiana,4.88,126,4.72,0.16
+IN-157,Tippecanoe County,Indiana,4.25,125,4.2,0.05
+IN-159,Tipton County,Indiana,5.58,131,5.49,0.09
+IN-161,Union County,Indiana,2.42,108,2.33,0.09
+IN-163,Vanderburgh County,Indiana,1.39,97,1.53,-0.14
+IN-165,Vermillion County,Indiana,3.75,125,3.88,-0.13
+IN-167,Vigo County,Indiana,3.76,125,3.88,-0.12
+IN-169,Wabash County,Indiana,5.88,131,5.83,0.05
+IN-171,Warren County,Indiana,4.8,129,4.78,0.02
+IN-173,Warrick County,Indiana,1.97,99,2.02,-0.05
+IN-175,Washington County,Indiana,1.92,98,2.09,-0.17
+IN-177,Wayne County,Indiana,3.25,116,3.26,-0.01
+IN-179,Wells County,Indiana,5.19,131,4.98,0.21
+IN-181,White County,Indiana,4.9,130,4.77,0.13
+IN-183,Whitley County,Indiana,4.09,127,3.99,0.1
+IA-001,Adair County,Iowa,0.26,71,0.23,0.03
+IA-003,Adams County,Iowa,0.31,72,0.19,0.12
+IA-005,Allamakee County,Iowa,2.75,103,2.24,0.51
+IA-007,Appanoose County,Iowa,1.97,93,1.8,0.17
+IA-009,Audubon County,Iowa,-0.91,49,-1.04,0.13
+IA-011,Benton County,Iowa,0.67,69,0.48,0.19
+IA-013,Black Hawk County,Iowa,-0.98,38,-1.22,0.24
+IA-015,Boone County,Iowa,0.16,59,-0.22,0.38
+IA-017,Bremer County,Iowa,1.72,91,1.47,0.25
+IA-019,Buchanan County,Iowa,-1,42,-1.12,0.12
+IA-021,Buena Vista County,Iowa,0.71,64,0.28,0.43
+IA-023,Butler County,Iowa,0.07,61,-0.2,0.27
+IA-025,Calhoun County,Iowa,1.02,69,0.54,0.48
+IA-027,Carroll County,Iowa,0.04,57,-0.35,0.39
+IA-029,Cass County,Iowa,0.14,64,-0.02,0.16
+IA-031,Cedar County,Iowa,1.99,102,2.03,-0.04
+IA-033,Cerro Gordo County,Iowa,2.49,102,2.09,0.4
+IA-035,Cherokee County,Iowa,1.57,83,1.18,0.39
+IA-037,Chickasaw County,Iowa,3.24,110,2.76,0.48
+IA-039,Clarke County,Iowa,0.24,64,0.09,0.15
+IA-041,Clay County,Iowa,2.91,108,2.51,0.4
+IA-043,Clayton County,Iowa,-0.31,46,-0.5,0.19
+IA-045,Clinton County,Iowa,1.29,84,1.1,0.19
+IA-047,Crawford County,Iowa,-0.44,50,-0.79,0.35
+IA-049,Dallas County,Iowa,0.18,63,-0.02,0.2
+IA-051,Davis County,Iowa,2.47,109,2.35,0.12
+IA-053,Decatur County,Iowa,-0.58,43,-0.8,0.22
+IA-055,Delaware County,Iowa,0.35,64,0.35,-0
+IA-057,Des Moines County,Iowa,1.82,96,1.69,0.13
+IA-059,Dickinson County,Iowa,3.01,109,2.59,0.42
+IA-061,Dubuque County,Iowa,0.67,70,0.6,0.07
+IA-063,Emmet County,Iowa,3.3,114,2.82,0.48
+IA-065,Fayette County,Iowa,2.43,105,2.06,0.37
+IA-067,Floyd County,Iowa,2.08,89,1.7,0.38
+IA-069,Franklin County,Iowa,0.07,58,-0.26,0.33
+IA-071,Fremont County,Iowa,-2.01,36,-2.03,0.02
+IA-073,Greene County,Iowa,0.47,62,0.12,0.35
+IA-075,Grundy County,Iowa,0.05,64,-0.12,0.17
+IA-077,Guthrie County,Iowa,0.21,66,0.07,0.14
+IA-079,Hamilton County,Iowa,2.07,96,1.61,0.46
+IA-081,Hancock County,Iowa,2.06,97,1.74,0.32
+IA-083,Hardin County,Iowa,-0.03,59,-0.3,0.27
+IA-085,Harrison County,Iowa,0.15,57,-0.26,0.41
+IA-087,Henry County,Iowa,1.45,93,1.49,-0.04
+IA-089,Howard County,Iowa,3.01,113,2.63,0.38
+IA-091,Humboldt County,Iowa,-1.09,38,-1.64,0.55
+IA-093,Ida County,Iowa,1.09,76,0.73,0.36
+IA-095,Iowa County,Iowa,0.58,69,0.43,0.15
+IA-097,Jackson County,Iowa,2.01,97,1.89,0.12
+IA-099,Jasper County,Iowa,0.01,60,-0.04,0.05
+IA-101,Jefferson County,Iowa,1.39,92,1.37,0.02
+IA-103,Johnson County,Iowa,2.15,103,2.18,-0.03
+IA-105,Jones County,Iowa,2.05,100,2.1,-0.05
+IA-107,Keokuk County,Iowa,0.69,71,0.49,0.2
+IA-109,Kossuth County,Iowa,2.31,94,1.75,0.56
+IA-111,Lee County,Iowa,2.48,109,2.51,-0.03
+IA-113,Linn County,Iowa,0.38,69,0.47,-0.09
+IA-115,Louisa County,Iowa,1.53,87,1.43,0.1
+IA-117,Lucas County,Iowa,-0.45,50,-0.44,-0.01
+IA-119,Lyon County,Iowa,2,86,1.45,0.55
+IA-121,Madison County,Iowa,0.16,65,0.09,0.07
+IA-123,Mahaska County,Iowa,-0.27,57,-0.34,0.07
+IA-125,Marion County,Iowa,-0.59,53,-0.63,0.04
+IA-127,Marshall County,Iowa,-0.62,50,-0.89,0.27
+IA-129,Mills County,Iowa,-0.04,64,-0.11,0.07
+IA-131,Mitchell County,Iowa,3.12,112,2.75,0.37
+IA-133,Monona County,Iowa,-0.49,45,-1.26,0.77
+IA-135,Monroe County,Iowa,0.47,71,0.44,0.03
+IA-137,Montgomery County,Iowa,0.14,67,0.09,0.05
+IA-139,Muscatine County,Iowa,1,79,0.96,0.04
+IA-141,O&#039;Brien County,Iowa,2.42,93,1.85,0.57
+IA-143,Osceola County,Iowa,2.33,90,1.86,0.47
+IA-145,Page County,Iowa,0.07,63,0.01,0.06
+IA-147,Palo Alto County,Iowa,2.08,89,1.52,0.56
+IA-149,Plymouth County,Iowa,2.75,101,2.16,0.59
+IA-151,Pocahontas County,Iowa,-0.57,48,-1.05,0.48
+IA-153,Polk County,Iowa,1.34,81,1.1,0.24
+IA-155,Pottawattamie County,Iowa,0.04,64,-0.07,0.11
+IA-157,Poweshiek County,Iowa,-0.43,50,-0.51,0.08
+IA-159,Ringgold County,Iowa,0.35,65,0.07,0.28
+IA-161,Sac County,Iowa,0.96,72,0.53,0.43
+IA-163,Scott County,Iowa,0.98,85,0.99,-0.01
+IA-165,Shelby County,Iowa,0.07,60,-0.19,0.26
+IA-167,Sioux County,Iowa,2.27,91,1.74,0.53
+IA-169,Story County,Iowa,1.38,81,1.12,0.26
+IA-171,Tama County,Iowa,-0.57,45,-0.88,0.31
+IA-173,Taylor County,Iowa,0.13,61,-0.1,0.23
+IA-175,Union County,Iowa,0.11,65,-0.05,0.16
+IA-177,Van Buren County,Iowa,1.74,96,1.85,-0.11
+IA-179,Wapello County,Iowa,1.72,94,1.64,0.08
+IA-181,Warren County,Iowa,0.11,58,-0.06,0.17
+IA-183,Washington County,Iowa,1.31,83,1.1,0.21
+IA-185,Wayne County,Iowa,-0.34,51,-0.46,0.12
+IA-187,Webster County,Iowa,1.26,76,0.79,0.47
+IA-189,Winnebago County,Iowa,2.85,110,2.61,0.24
+IA-191,Winneshiek County,Iowa,3.23,116,2.76,0.47
+IA-193,Woodbury County,Iowa,-0.37,46,-1.11,0.74
+IA-195,Worth County,Iowa,3.23,119,2.72,0.51
+IA-197,Wright County,Iowa,-0.8,39,-1.28,0.48
+KS-001,Allen County,Kansas,3.03,117,2.95,0.08
+KS-003,Anderson County,Kansas,2.72,118,2.82,-0.1
+KS-005,Atchison County,Kansas,0.34,67,0.14,0.2
+KS-007,Barber County,Kansas,2.23,100,2.1,0.13
+KS-009,Barton County,Kansas,0.22,60,-0.22,0.44
+KS-011,Bourbon County,Kansas,3.03,115,2.97,0.06
+KS-013,Brown County,Kansas,-2.49,21,-2.5,0.01
+KS-015,Butler County,Kansas,3.85,126,3.73,0.12
+KS-017,Chase County,Kansas,2.55,108,2.49,0.06
+KS-019,Chautauqua County,Kansas,3.38,120,3.27,0.11
+KS-021,Cherokee County,Kansas,2.62,108,2.52,0.1
+KS-023,Cheyenne County,Kansas,-1.57,27,-1.82,0.25
+KS-025,Clark County,Kansas,1.97,99,1.79,0.18
+KS-027,Clay County,Kansas,0.13,71,0.07,0.06
+KS-029,Cloud County,Kansas,0.13,72,0.14,-0.01
+KS-031,Coffey County,Kansas,2.65,116,2.68,-0.03
+KS-033,Comanche County,Kansas,2.18,109,2.27,-0.09
+KS-035,Cowley County,Kansas,4.02,125,3.74,0.28
+KS-037,Crawford County,Kansas,2.67,114,2.5,0.17
+KS-039,Decatur County,Kansas,0.84,86,0.72,0.12
+KS-041,Dickinson County,Kansas,0.33,72,0.18,0.15
+KS-043,Doniphan County,Kansas,0.13,64,0.07,0.06
+KS-045,Douglas County,Kansas,3.04,118,3.01,0.03
+KS-047,Edwards County,Kansas,1.3,84,0.99,0.31
+KS-049,Elk County,Kansas,3.5,123,3.27,0.23
+KS-051,Ellis County,Kansas,0.35,74,0.1,0.25
+KS-053,Ellsworth County,Kansas,0.38,69,0.11,0.27
+KS-055,Finney County,Kansas,2.01,109,2,0.01
+KS-057,Ford County,Kansas,1.99,102,1.99,0
+KS-059,Franklin County,Kansas,2.95,120,3.07,-0.12
+KS-061,Geary County,Kansas,0.32,75,0.25,0.07
+KS-063,Gove County,Kansas,0.24,77,0.18,0.06
+KS-065,Graham County,Kansas,-2.67,21,-2.85,0.18
+KS-067,Grant County,Kansas,2.45,116,2.44,0.01
+KS-069,Gray County,Kansas,1.76,102,1.82,-0.06
+KS-071,Greeley County,Kansas,3.53,122,3.22,0.31
+KS-073,Greenwood County,Kansas,3.11,118,2.99,0.12
+KS-075,Hamilton County,Kansas,2.36,108,2.16,0.2
+KS-077,Harper County,Kansas,2.5,103,2.35,0.15
+KS-079,Harvey County,Kansas,3.17,123,3.18,-0.01
+KS-081,Haskell County,Kansas,2.04,110,2.11,-0.07
+KS-083,Hodgeman County,Kansas,1.74,94,1.64,0.1
+KS-085,Jackson County,Kansas,0.4,72,0.19,0.21
+KS-087,Jefferson County,Kansas,2.41,109,2.24,0.17
+KS-089,Jewell County,Kansas,0.27,76,0.24,0.03
+KS-091,Johnson County,Kansas,3.2,119,3.13,0.07
+KS-093,Kearny County,Kansas,3,116,2.88,0.12
+KS-095,Kingman County,Kansas,3.33,116,3.2,0.13
+KS-097,Kiowa County,Kansas,1.42,88,1.3,0.12
+KS-099,Labette County,Kansas,2.67,112,2.6,0.07
+KS-101,Lane County,Kansas,0.81,98,0.86,-0.05
+KS-103,Leavenworth County,Kansas,2.67,110,2.48,0.19
+KS-105,Lincoln County,Kansas,0.41,76,0.27,0.14
+KS-107,Linn County,Kansas,3.11,119,3.17,-0.06
+KS-109,Logan County,Kansas,0.9,85,0.8,0.1
+KS-111,Lyon County,Kansas,2.05,107,2.12,-0.07
+KS-113,McPherson County,Kansas,1.55,86,1.29,0.26
+KS-115,Marion County,Kansas,1.83,95,1.69,0.14
+KS-117,Marshall County,Kansas,0.16,64,-0.13,0.29
+KS-119,Meade County,Kansas,2.37,109,2.26,0.11
+KS-121,Miami County,Kansas,3.19,121,3.26,-0.07
+KS-123,Mitchell County,Kansas,0.26,74,0.21,0.05
+KS-125,Montgomery County,Kansas,3.52,121,3.46,0.06
+KS-127,Morris County,Kansas,1.64,99,1.57,0.07
+KS-129,Morton County,Kansas,4.28,129,4.33,-0.05
+KS-131,Nemaha County,Kansas,0.04,63,-0.23,0.27
+KS-133,Neosho County,Kansas,2.87,117,2.74,0.13
+KS-135,Ness County,Kansas,0.6,82,0.37,0.23
+KS-137,Norton County,Kansas,0.25,73,-0.02,0.27
+KS-139,Osage County,Kansas,2.6,113,2.58,0.02
+KS-141,Osborne County,Kansas,0.26,76,0.32,-0.06
+KS-143,Ottawa County,Kansas,0.38,74,0.2,0.18
+KS-145,Pawnee County,Kansas,1.35,90,0.98,0.37
+KS-147,Phillips County,Kansas,0.16,67,-0.28,0.44
+KS-149,Pottawatomie County,Kansas,0.21,67,-0.06,0.27
+KS-151,Pratt County,Kansas,2.52,108,2.45,0.07
+KS-153,Rawlins County,Kansas,-0.31,62,-0.61,0.3
+KS-155,Reno County,Kansas,3.28,119,3.31,-0.03
+KS-157,Republic County,Kansas,0.12,72,0.03,0.09
+KS-159,Rice County,Kansas,1.07,74,0.74,0.33
+KS-161,Riley County,Kansas,0.25,69,0.02,0.23
+KS-163,Rooks County,Kansas,-1.58,38,-1.77,0.19
+KS-165,Rush County,Kansas,1.23,82,0.9,0.33
+KS-167,Russell County,Kansas,0.2,74,0.04,0.16
+KS-169,Saline County,Kansas,0.55,78,0.44,0.11
+KS-171,Scott County,Kansas,0.12,83,0.13,-0.01
+KS-173,Sedgwick County,Kansas,3.82,127,3.81,0.01
+KS-175,Seward County,Kansas,3.61,121,3.54,0.07
+KS-177,Shawnee County,Kansas,2.7,110,2.58,0.12
+KS-179,Sheridan County,Kansas,0,76,-0.1,0.1
+KS-181,Sherman County,Kansas,-0.47,49,-0.85,0.38
+KS-183,Smith County,Kansas,0.26,69,0.13,0.13
+KS-185,Stafford County,Kansas,2.4,104,2.14,0.26
+KS-187,Stanton County,Kansas,3.33,123,3.14,0.19
+KS-189,Stevens County,Kansas,3.12,119,3.19,-0.07
+KS-191,Sumner County,Kansas,4.23,127,4.12,0.11
+KS-193,Thomas County,Kansas,0.55,85,0.36,0.19
+KS-195,Trego County,Kansas,-1.64,31,-1.84,0.2
+KS-197,Wabaunsee County,Kansas,2.41,105,2.12,0.29
+KS-199,Wallace County,Kansas,-0.26,64,-0.48,0.22
+KS-201,Washington County,Kansas,0.15,69,-0.05,0.2
+KS-203,Wichita County,Kansas,2.8,111,2.49,0.31
+KS-205,Wilson County,Kansas,3.28,118,3.13,0.15
+KS-207,Woodson County,Kansas,2.94,118,2.86,0.08
+KS-209,Wyandotte County,Kansas,3.18,119,3,0.18
+KY-001,Adair County,Kentucky,2.62,116,2.81,-0.19
+KY-003,Allen County,Kentucky,-0.01,80,0.19,-0.2
+KY-005,Anderson County,Kentucky,4.52,126,4.63,-0.11
+KY-007,Ballard County,Kentucky,1.6,99,2.01,-0.41
+KY-009,Barren County,Kentucky,-0.04,77,0.18,-0.22
+KY-011,Bath County,Kentucky,5.76,129,5.8,-0.04
+KY-013,Bell County,Kentucky,-0.15,59,-0.25,0.1
+KY-015,Boone County,Kentucky,4.51,125,4.45,0.06
+KY-017,Bourbon County,Kentucky,5.39,130,5.39,0
+KY-019,Boyd County,Kentucky,5.03,130,5.02,0.01
+KY-021,Boyle County,Kentucky,-0.03,78,0.28,-0.31
+KY-023,Bracken County,Kentucky,3.9,126,3.98,-0.08
+KY-025,Breathitt County,Kentucky,4.6,130,4.41,0.19
+KY-027,Breckinridge County,Kentucky,2.77,111,2.98,-0.21
+KY-029,Bullitt County,Kentucky,2.68,109,2.85,-0.17
+KY-031,Butler County,Kentucky,0.04,71,0.27,-0.23
+KY-033,Caldwell County,Kentucky,1.68,95,1.83,-0.15
+KY-035,Calloway County,Kentucky,2.45,110,2.63,-0.18
+KY-037,Campbell County,Kentucky,4.06,124,3.82,0.24
+KY-039,Carlisle County,Kentucky,1.8,101,2.16,-0.36
+KY-041,Carroll County,Kentucky,4.59,125,4.46,0.13
+KY-043,Carter County,Kentucky,5.26,130,5.27,-0.01
+KY-045,Casey County,Kentucky,0.01,72,0.18,-0.17
+KY-047,Christian County,Kentucky,2.53,111,2.6,-0.07
+KY-049,Clark County,Kentucky,5.53,130,5.63,-0.1
+KY-051,Clay County,Kentucky,4.79,131,4.65,0.14
+KY-053,Clinton County,Kentucky,0.01,73,0.03,-0.02
+KY-055,Crittenden County,Kentucky,0.95,81,1,-0.05
+KY-057,Cumberland County,Kentucky,-0.04,77,0.06,-0.1
+KY-059,Daviess County,Kentucky,2.07,103,2.25,-0.18
+KY-061,Edmonson County,Kentucky,0.04,73,0.24,-0.2
+KY-063,Elliott County,Kentucky,5.13,129,5.14,-0.01
+KY-065,Estill County,Kentucky,5.62,129,5.73,-0.11
+KY-067,Fayette County,Kentucky,5.13,130,5.44,-0.31
+KY-069,Fleming County,Kentucky,5.71,130,5.68,0.03
+KY-071,Floyd County,Kentucky,3.73,125,3.8,-0.07
+KY-073,Franklin County,Kentucky,4.66,126,4.7,-0.04
+KY-075,Fulton County,Kentucky,2.39,107,2.6,-0.21
+KY-077,Gallatin County,Kentucky,4.6,126,4.6,0
+KY-079,Garrard County,Kentucky,3.54,124,3.83,-0.29
+KY-081,Grant County,Kentucky,4.65,129,4.74,-0.09
+KY-083,Graves County,Kentucky,1.23,92,1.54,-0.31
+KY-085,Grayson County,Kentucky,0.05,74,0.28,-0.23
+KY-087,Green County,Kentucky,0.02,72,0.11,-0.09
+KY-089,Greenup County,Kentucky,3.81,126,4.04,-0.23
+KY-091,Hancock County,Kentucky,2.77,113,3,-0.23
+KY-093,Hardin County,Kentucky,0.04,71,0.22,-0.18
+KY-095,Harlan County,Kentucky,-0.18,69,-0.11,-0.07
+KY-097,Harrison County,Kentucky,5.54,130,5.7,-0.16
+KY-099,Hart County,Kentucky,-0.03,70,0.1,-0.13
+KY-101,Henderson County,Kentucky,0.62,88,0.82,-0.2
+KY-103,Henry County,Kentucky,4.79,129,4.91,-0.12
+KY-105,Hickman County,Kentucky,1.76,101,2.11,-0.35
+KY-107,Hopkins County,Kentucky,1.83,102,2.03,-0.2
+KY-109,Jackson County,Kentucky,4.64,130,4.7,-0.06
+KY-111,Jefferson County,Kentucky,3.8,121,3.96,-0.16
+KY-113,Jessamine County,Kentucky,3.9,124,4.28,-0.38
+KY-115,Johnson County,Kentucky,0.02,71,0.16,-0.14
+KY-117,Kenton County,Kentucky,4.35,124,4.2,0.15
+KY-119,Knott County,Kentucky,-0.05,67,0.09,-0.14
+KY-121,Knox County,Kentucky,-0.07,58,-0.3,0.23
+KY-123,Larue County,Kentucky,-0.08,77,0.13,-0.21
+KY-125,Laurel County,Kentucky,5.04,131,4.9,0.14
+KY-127,Lawrence County,Kentucky,5.15,129,5.19,-0.04
+KY-129,Lee County,Kentucky,5.16,130,5,0.16
+KY-131,Leslie County,Kentucky,4.04,130,3.96,0.08
+KY-133,Letcher County,Kentucky,-0.14,69,-0.01,-0.13
+KY-135,Lewis County,Kentucky,4.08,127,4.18,-0.1
+KY-137,Lincoln County,Kentucky,3.34,125,3.6,-0.26
+KY-139,Livingston County,Kentucky,1.04,88,1.27,-0.23
+KY-141,Logan County,Kentucky,0,80,0.38,-0.38
+KY-143,Lyon County,Kentucky,1.12,89,1.32,-0.2
+KY-145,McCracken County,Kentucky,1.16,95,1.41,-0.25
+KY-147,McCreary County,Kentucky,4.28,130,4.32,-0.04
+KY-149,McLean County,Kentucky,1.73,101,2.05,-0.32
+KY-151,Madison County,Kentucky,5.11,130,5.37,-0.26
+KY-153,Magoffin County,Kentucky,4.65,130,4.59,0.06
+KY-155,Marion County,Kentucky,-0.05,76,0.1,-0.15
+KY-157,Marshall County,Kentucky,1.09,89,1.25,-0.16
+KY-159,Martin County,Kentucky,3.93,129,3.95,-0.02
+KY-161,Mason County,Kentucky,4.28,128,4.37,-0.09
+KY-163,Meade County,Kentucky,2.76,108,3.04,-0.28
+KY-165,Menifee County,Kentucky,5.49,129,5.58,-0.09
+KY-167,Mercer County,Kentucky,0.06,77,0.39,-0.33
+KY-169,Metcalfe County,Kentucky,-0.05,74,0.11,-0.16
+KY-171,Monroe County,Kentucky,-0.05,78,0.09,-0.14
+KY-173,Montgomery County,Kentucky,5.61,130,5.83,-0.22
+KY-175,Morgan County,Kentucky,4.71,130,4.69,0.02
+KY-177,Muhlenberg County,Kentucky,0.02,72,0.28,-0.26
+KY-179,Nelson County,Kentucky,0.03,71,0.12,-0.09
+KY-181,Nicholas County,Kentucky,6.19,130,6.13,0.06
+KY-183,Ohio County,Kentucky,0.05,74,0.3,-0.25
+KY-185,Oldham County,Kentucky,4.98,130,5.15,-0.17
+KY-187,Owen County,Kentucky,4.65,128,4.77,-0.12
+KY-189,Owsley County,Kentucky,5.16,131,5.04,0.12
+KY-191,Pendleton County,Kentucky,4.19,128,4.36,-0.17
+KY-193,Perry County,Kentucky,0.05,66,0.02,0.03
+KY-195,Pike County,Kentucky,3.73,126,3.76,-0.03
+KY-197,Powell County,Kentucky,6.01,129,6.11,-0.1
+KY-199,Pulaski County,Kentucky,3.3,122,3.42,-0.12
+KY-201,Robertson County,Kentucky,5.73,129,5.76,-0.03
+KY-203,Rockcastle County,Kentucky,3.76,128,3.93,-0.17
+KY-205,Rowan County,Kentucky,4.88,129,4.93,-0.05
+KY-207,Russell County,Kentucky,3.23,121,3.33,-0.1
+KY-209,Scott County,Kentucky,5.53,130,5.67,-0.14
+KY-211,Shelby County,Kentucky,4.36,125,4.52,-0.16
+KY-213,Simpson County,Kentucky,0.05,78,0.32,-0.27
+KY-215,Spencer County,Kentucky,3.52,120,3.63,-0.11
+KY-217,Taylor County,Kentucky,-0.01,71,0.11,-0.12
+KY-219,Todd County,Kentucky,3.21,122,3.38,-0.17
+KY-221,Trigg County,Kentucky,0.02,67,0.15,-0.13
+KY-223,Trimble County,Kentucky,4.62,127,4.65,-0.03
+KY-225,Union County,Kentucky,0,71,0.16,-0.16
+KY-227,Warren County,Kentucky,0.04,73,0.22,-0.18
+KY-229,Washington County,Kentucky,0.04,74,0.2,-0.16
+KY-231,Wayne County,Kentucky,3.43,126,3.44,-0.01
+KY-233,Webster County,Kentucky,-0.07,70,0.16,-0.23
+KY-235,Whitley County,Kentucky,-0.02,62,-0.12,0.1
+KY-237,Wolfe County,Kentucky,5.35,130,5.23,0.12
+KY-239,Woodford County,Kentucky,4.71,130,4.93,-0.22
+LA-001,Acadia Parish,Louisiana,-1.23,35,-1.13,-0.1
+LA-003,Allen Parish,Louisiana,-0.66,60,-0.49,-0.17
+LA-005,Ascension Parish,Louisiana,-1.04,44,-0.94,-0.1
+LA-007,Assumption Parish,Louisiana,-1.16,44,-0.9,-0.26
+LA-009,Avoyelles Parish,Louisiana,0.37,81,0.56,-0.19
+LA-011,Beauregard Parish,Louisiana,-0.77,54,-0.55,-0.22
+LA-013,Bienville Parish,Louisiana,-0.2,73,0.01,-0.21
+LA-015,Bossier Parish,Louisiana,-0.19,73,-0.21,0.02
+LA-017,Caddo Parish,Louisiana,-0.24,66,-0.46,0.22
+LA-019,Calcasieu Parish,Louisiana,0.34,74,0.48,-0.14
+LA-021,Caldwell Parish,Louisiana,-0.69,61,-0.59,-0.1
+LA-023,Cameron Parish,Louisiana,-0.96,44,-0.84,-0.12
+LA-025,Catahoula Parish,Louisiana,-0.43,69,-0.22,-0.21
+LA-027,Claiborne Parish,Louisiana,0,75,0.16,-0.16
+LA-029,Concordia Parish,Louisiana,-0.46,69,-0.23,-0.23
+LA-031,De Soto Parish,Louisiana,-0.43,57,-0.45,0.02
+LA-033,East Baton Rouge Parish,Louisiana,-1,42,-1.05,0.05
+LA-035,East Carroll Parish,Louisiana,-0.41,75,-0.22,-0.19
+LA-037,East Feliciana Parish,Louisiana,-1.46,33,-1.37,-0.09
+LA-039,Evangeline Parish,Louisiana,-0.86,50,-0.67,-0.19
+LA-041,Franklin Parish,Louisiana,-0.61,64,-0.38,-0.23
+LA-043,Grant Parish,Louisiana,-0.58,57,-0.34,-0.24
+LA-045,Iberia Parish,Louisiana,-1,48,-0.92,-0.08
+LA-047,Iberville Parish,Louisiana,-1.03,45,-0.95,-0.08
+LA-049,Jackson Parish,Louisiana,-0.65,62,-0.41,-0.24
+LA-051,Jefferson Parish,Louisiana,0.25,91,0.45,-0.2
+LA-053,Jefferson Davis Parish,Louisiana,-1.53,33,-1.32,-0.21
+LA-055,Lafayette Parish,Louisiana,-0.89,46,-0.94,0.05
+LA-057,Lafourche Parish,Louisiana,-0.63,68,-0.41,-0.22
+LA-059,La Salle Parish,Louisiana,-0.43,64,-0.25,-0.18
+LA-061,Lincoln Parish,Louisiana,-0.25,75,0.06,-0.31
+LA-063,Livingston Parish,Louisiana,-0.94,49,-0.91,-0.03
+LA-065,Madison Parish,Louisiana,-0.32,75,-0.05,-0.27
+LA-067,Morehouse Parish,Louisiana,-0.36,75,-0.12,-0.24
+LA-069,Natchitoches Parish,Louisiana,-0.72,54,-0.54,-0.18
+LA-071,Orleans Parish,Louisiana,-0.74,56,-0.6,-0.14
+LA-073,Ouachita Parish,Louisiana,-0.7,67,-0.42,-0.28
+LA-075,Plaquemines Parish,Louisiana,-1.55,37,-1.4,-0.15
+LA-077,Pointe Coupee Parish,Louisiana,-1.06,48,-0.89,-0.17
+LA-079,Rapides Parish,Louisiana,-0.6,65,-0.36,-0.24
+LA-081,Red River Parish,Louisiana,-0.48,59,-0.47,-0.01
+LA-083,Richland Parish,Louisiana,-0.65,65,-0.41,-0.24
+LA-085,Sabine Parish,Louisiana,-0.83,46,-0.69,-0.14
+LA-087,St. Bernard Parish,Louisiana,-1.61,32,-1.48,-0.13
+LA-089,St. Charles Parish,Louisiana,0.31,90,0.55,-0.24
+LA-091,St. Helena Parish,Louisiana,-1.39,33,-1.47,0.08
+LA-093,St. James Parish,Louisiana,-1.13,47,-1.05,-0.08
+LA-095,St. John the Baptist Parish,Louisiana,-0.89,59,-0.72,-0.17
+LA-097,St. Landry Parish,Louisiana,-0.97,44,-0.87,-0.1
+LA-099,St. Martin Parish,Louisiana,-0.93,49,-0.77,-0.16
+LA-101,St. Mary Parish,Louisiana,-0.97,56,-0.67,-0.3
+LA-103,St. Tammany Parish,Louisiana,-0.91,48,-0.87,-0.04
+LA-105,Tangipahoa Parish,Louisiana,-1.16,42,-1.14,-0.02
+LA-107,Tensas Parish,Louisiana,-0.41,66,-0.15,-0.26
+LA-109,Terrebonne Parish,Louisiana,0.63,104,1,-0.37
+LA-111,Union Parish,Louisiana,-0.27,72,-0.06,-0.21
+LA-113,Vermilion Parish,Louisiana,-1.22,36,-1.25,0.03
+LA-115,Vernon Parish,Louisiana,-0.84,50,-0.58,-0.26
+LA-117,Washington Parish,Louisiana,-1.2,48,-1,-0.2
+LA-119,Webster Parish,Louisiana,-0.03,75,-0.01,-0.02
+LA-121,West Baton Rouge Parish,Louisiana,-1.03,42,-1.06,0.03
+LA-123,West Carroll Parish,Louisiana,-0.41,70,-0.25,-0.16
+LA-125,West Feliciana Parish,Louisiana,-1.22,41,-0.95,-0.27
+LA-127,Winn Parish,Louisiana,-0.65,58,-0.38,-0.27
+ME-001,Androscoggin County,Maine,-0.84,59,-0.55,-0.29
+ME-003,Aroostook County,Maine,1.17,96,1.45,-0.28
+ME-005,Cumberland County,Maine,0.65,86,0.87,-0.22
+ME-007,Franklin County,Maine,0.21,74,0.36,-0.15
+ME-009,Hancock County,Maine,-1.31,36,-1.13,-0.18
+ME-011,Kennebec County,Maine,-0.67,55,-0.44,-0.23
+ME-013,Knox County,Maine,-1.16,41,-0.92,-0.24
+ME-015,Lincoln County,Maine,-0.77,52,-0.54,-0.23
+ME-017,Oxford County,Maine,0.16,74,0.35,-0.19
+ME-019,Penobscot County,Maine,-0.54,54,-0.51,-0.03
+ME-021,Piscataquis County,Maine,1.13,90,1.22,-0.09
+ME-023,Sagadahoc County,Maine,-0.52,60,-0.31,-0.21
+ME-025,Somerset County,Maine,-0.55,58,-0.51,-0.04
+ME-027,Waldo County,Maine,-0.97,45,-0.74,-0.23
+ME-029,Washington County,Maine,-1.06,47,-0.75,-0.31
+ME-031,York County,Maine,1.24,101,1.65,-0.41
+MD-001,Allegany County,Maryland,4.63,128,4.73,-0.1
+MD-003,Anne Arundel County,Maryland,2.83,119,2.77,0.06
+MD-005,Baltimore County,Maryland,2.8,123,2.96,-0.16
+MD-009,Calvert County,Maryland,2.62,124,3.07,-0.45
+MD-011,Caroline County,Maryland,0.49,86,0.66,-0.17
+MD-013,Carroll County,Maryland,3.02,124,3.21,-0.19
+MD-015,Cecil County,Maryland,3.66,125,3.8,-0.14
+MD-017,Charles County,Maryland,1.16,108,1.33,-0.17
+MD-019,Dorchester County,Maryland,1.03,105,1.41,-0.38
+MD-021,Frederick County,Maryland,2.93,124,2.98,-0.05
+MD-023,Garrett County,Maryland,3.59,127,3.64,-0.05
+MD-025,Harford County,Maryland,3.32,124,3.51,-0.19
+MD-027,Howard County,Maryland,2.07,115,2.22,-0.15
+MD-029,Kent County,Maryland,-0.17,81,-0.02,-0.15
+MD-031,Montgomery County,Maryland,-0.08,74,0.09,-0.17
+MD-033,Prince George&#039;s County,Maryland,2.31,119,2.51,-0.2
+MD-035,Queen Anne&#039;s County,Maryland,-0.45,69,-0.31,-0.14
+MD-037,St. Mary&#039;s County,Maryland,-0.18,81,0.31,-0.49
+MD-039,Somerset County,Maryland,2.68,122,3.05,-0.37
+MD-041,Talbot County,Maryland,0.37,87,0.64,-0.27
+MD-043,Washington County,Maryland,2.93,123,2.94,-0.01
+MD-045,Wicomico County,Maryland,1.07,105,1.43,-0.36
+MD-047,Worcester County,Maryland,1.97,117,2.39,-0.42
+MD-510,Baltimore City,Maryland,2.12,111,2.29,-0.17
+MD-511,Washington,District of Columbia,1,97,1.12,-0.12
+MA-001,Barnstable County,Massachusetts,1.17,97,1.25,-0.08
+MA-003,Berkshire County,Massachusetts,0.72,92,0.86,-0.14
+MA-005,Bristol County,Massachusetts,1.95,108,1.98,-0.03
+MA-007,Dukes County,Massachusetts,1.36,104,1.41,-0.05
+MA-009,Essex County,Massachusetts,2.88,121,3.13,-0.25
+MA-011,Franklin County,Massachusetts,0.45,83,0.78,-0.33
+MA-013,Hampden County,Massachusetts,0.63,87,0.79,-0.16
+MA-015,Hampshire County,Massachusetts,0.56,83,0.72,-0.16
+MA-017,Middlesex County,Massachusetts,2.3,115,2.62,-0.32
+MA-019,Nantucket County,Massachusetts,1.63,110,1.81,-0.18
+MA-021,Norfolk County,Massachusetts,2.14,115,2.28,-0.14
+MA-023,Plymouth County,Massachusetts,1.79,110,1.84,-0.05
+MA-025,Suffolk County,Massachusetts,2.16,116,2.36,-0.2
+MA-027,Worcester County,Massachusetts,1.75,109,2.15,-0.4
+MI-001,Alcona County,Michigan,1.09,83,0.98,0.11
+MI-003,Alger County,Michigan,-0.37,58,-0.12,-0.25
+MI-005,Allegan County,Michigan,1.78,99,1.85,-0.07
+MI-007,Alpena County,Michigan,-1.23,36,-1.07,-0.16
+MI-009,Antrim County,Michigan,1.4,92,1.83,-0.43
+MI-011,Arenac County,Michigan,1.09,87,1.21,-0.12
+MI-013,Baraga County,Michigan,-1.39,39,-1.16,-0.23
+MI-015,Barry County,Michigan,3.25,121,3.03,0.22
+MI-017,Bay County,Michigan,0.95,78,0.77,0.18
+MI-019,Benzie County,Michigan,1.16,91,1.27,-0.11
+MI-021,Berrien County,Michigan,3.15,123,3.24,-0.09
+MI-023,Branch County,Michigan,3.47,119,3.38,0.09
+MI-025,Calhoun County,Michigan,3.23,125,3.37,-0.14
+MI-027,Cass County,Michigan,2.95,121,3.03,-0.08
+MI-029,Charlevoix County,Michigan,2.35,116,2.78,-0.43
+MI-031,Cheboygan County,Michigan,1.35,93,1.61,-0.26
+MI-033,Chippewa County,Michigan,-0.36,59,-0.23,-0.13
+MI-035,Clare County,Michigan,1.93,109,2.19,-0.26
+MI-037,Clinton County,Michigan,2.45,109,2.35,0.1
+MI-039,Crawford County,Michigan,1.46,98,1.84,-0.38
+MI-041,Delta County,Michigan,-0.17,66,-0.1,-0.07
+MI-043,Dickinson County,Michigan,-0.01,76,-0,-0.01
+MI-045,Eaton County,Michigan,3.22,119,3.14,0.08
+MI-047,Emmet County,Michigan,-0.14,69,0.3,-0.44
+MI-049,Genesee County,Michigan,2.48,101,2.14,0.34
+MI-051,Gladwin County,Michigan,1.28,95,1.47,-0.19
+MI-053,Gogebic County,Michigan,-0.69,55,-0.36,-0.33
+MI-055,Grand Traverse County,Michigan,1.17,95,1.33,-0.16
+MI-057,Gratiot County,Michigan,2.4,100,2.05,0.35
+MI-059,Hillsdale County,Michigan,2.81,116,2.88,-0.07
+MI-061,Houghton County,Michigan,-2.18,35,-1.72,-0.46
+MI-063,Huron County,Michigan,1.44,95,1.57,-0.13
+MI-065,Ingham County,Michigan,3.09,116,3.09,-0
+MI-067,Ionia County,Michigan,3.09,119,2.88,0.21
+MI-069,Iosco County,Michigan,1.18,84,1.12,0.06
+MI-071,Iron County,Michigan,-0.72,49,-0.65,-0.07
+MI-073,Isabella County,Michigan,1.48,97,1.55,-0.07
+MI-075,Jackson County,Michigan,3.46,124,3.46,0
+MI-077,Kalamazoo County,Michigan,3.24,126,3.39,-0.15
+MI-079,Kalkaska County,Michigan,1.88,114,2.09,-0.21
+MI-081,Kent County,Michigan,3.05,121,2.83,0.22
+MI-083,Keweenaw County,Michigan,0.93,93,1.39,-0.46
+MI-085,Lake County,Michigan,3.49,128,3.78,-0.29
+MI-087,Lapeer County,Michigan,3.95,119,3.47,0.48
+MI-089,Leelanau County,Michigan,0.91,86,1.26,-0.35
+MI-091,Lenawee County,Michigan,2.6,110,2.53,0.07
+MI-093,Livingston County,Michigan,3.13,116,3.24,-0.11
+MI-095,Luce County,Michigan,-0.4,66,0.24,-0.64
+MI-097,Mackinac County,Michigan,-0.39,64,0.01,-0.4
+MI-099,Macomb County,Michigan,2.46,97,2.33,0.13
+MI-101,Manistee County,Michigan,3.56,126,3.77,-0.21
+MI-103,Marquette County,Michigan,-0.05,72,0.25,-0.3
+MI-105,Mason County,Michigan,3.6,128,3.91,-0.31
+MI-107,Mecosta County,Michigan,3.1,122,3.11,-0.01
+MI-109,Menominee County,Michigan,-0.06,79,0.07,-0.13
+MI-111,Midland County,Michigan,1.06,90,1.11,-0.05
+MI-113,Missaukee County,Michigan,2.61,118,2.79,-0.18
+MI-115,Monroe County,Michigan,2.7,114,2.79,-0.09
+MI-117,Montcalm County,Michigan,2.66,116,2.6,0.06
+MI-119,Montmorency County,Michigan,0.83,96,1.39,-0.56
+MI-121,Muskegon County,Michigan,2.18,110,2.43,-0.25
+MI-123,Newaygo County,Michigan,2.96,123,3.1,-0.14
+MI-125,Oakland County,Michigan,3.09,114,3.23,-0.14
+MI-127,Oceana County,Michigan,1.18,90,1.55,-0.37
+MI-129,Ogemaw County,Michigan,1.33,89,1.42,-0.09
+MI-131,Ontonagon County,Michigan,-1.1,37,-0.97,-0.13
+MI-133,Osceola County,Michigan,3.19,126,3.29,-0.1
+MI-135,Oscoda County,Michigan,1.23,94,1.54,-0.31
+MI-137,Otsego County,Michigan,1.22,92,1.66,-0.44
+MI-139,Ottawa County,Michigan,1.31,90,1.42,-0.11
+MI-141,Presque Isle County,Michigan,1.06,88,1.26,-0.2
+MI-143,Roscommon County,Michigan,1.67,104,1.94,-0.27
+MI-145,Saginaw County,Michigan,1.34,78,1.02,0.32
+MI-147,St. Clair County,Michigan,3.8,121,3.63,0.17
+MI-149,St. Joseph County,Michigan,3.44,122,3.36,0.08
+MI-151,Sanilac County,Michigan,2.77,112,2.72,0.05
+MI-153,Schoolcraft County,Michigan,-0.43,65,0.15,-0.58
+MI-155,Shiawassee County,Michigan,2.96,112,2.9,0.06
+MI-157,Tuscola County,Michigan,2.11,95,1.71,0.4
+MI-159,Van Buren County,Michigan,2.41,118,2.68,-0.27
+MI-161,Washtenaw County,Michigan,2.35,97,2.22,0.13
+MI-163,Wayne County,Michigan,2.62,109,2.7,-0.08
+MI-165,Wexford County,Michigan,3.08,126,3.26,-0.18
+MN-001,Aitkin County,Minnesota,1.76,100,1.83,-0.07
+MN-003,Anoka County,Minnesota,1.85,92,1.47,0.38
+MN-005,Becker County,Minnesota,3.98,124,3.71,0.27
+MN-007,Beltrami County,Minnesota,3.53,117,3.14,0.39
+MN-009,Benton County,Minnesota,2.33,104,2.44,-0.11
+MN-011,Big Stone County,Minnesota,3.49,107,2.92,0.57
+MN-013,Blue Earth County,Minnesota,2.8,94,2.2,0.6
+MN-015,Brown County,Minnesota,2.37,86,1.43,0.94
+MN-017,Carlton County,Minnesota,1.65,96,1.72,-0.07
+MN-019,Carver County,Minnesota,2.12,84,1.45,0.67
+MN-021,Cass County,Minnesota,2.63,114,2.6,0.03
+MN-023,Chippewa County,Minnesota,2.51,102,2.28,0.23
+MN-025,Chisago County,Minnesota,1.06,77,0.86,0.2
+MN-027,Clay County,Minnesota,4.73,121,4.08,0.65
+MN-029,Clearwater County,Minnesota,3.59,118,3.41,0.18
+MN-031,Cook County,Minnesota,1.56,104,1.88,-0.32
+MN-033,Cottonwood County,Minnesota,2.34,89,1.52,0.82
+MN-035,Crow Wing County,Minnesota,1.8,92,1.81,-0.01
+MN-037,Dakota County,Minnesota,0.86,73,0.46,0.4
+MN-039,Dodge County,Minnesota,3.39,116,2.99,0.4
+MN-041,Douglas County,Minnesota,1.49,91,1.38,0.11
+MN-043,Faribault County,Minnesota,3.45,118,3.03,0.42
+MN-045,Fillmore County,Minnesota,3.47,121,2.94,0.53
+MN-047,Freeborn County,Minnesota,3.67,120,3.24,0.43
+MN-049,Goodhue County,Minnesota,2.44,98,1.99,0.45
+MN-051,Grant County,Minnesota,4.56,123,3.95,0.61
+MN-053,Hennepin County,Minnesota,1.41,80,0.88,0.53
+MN-055,Houston County,Minnesota,3.31,119,2.92,0.39
+MN-057,Hubbard County,Minnesota,2.84,116,2.72,0.12
+MN-059,Isanti County,Minnesota,2.14,99,1.94,0.2
+MN-061,Itasca County,Minnesota,2.9,117,2.95,-0.05
+MN-063,Jackson County,Minnesota,2.61,93,1.98,0.63
+MN-065,Kanabec County,Minnesota,1.8,96,1.83,-0.03
+MN-067,Kandiyohi County,Minnesota,2.72,103,2.64,0.08
+MN-069,Kittson County,Minnesota,3.94,118,3.52,0.42
+MN-071,Koochiching County,Minnesota,3.18,122,3.24,-0.06
+MN-073,Lac qui Parle County,Minnesota,1.96,90,1.7,0.26
+MN-075,Lake County,Minnesota,2.01,107,2.37,-0.36
+MN-077,Lake of the Woods County,Minnesota,4.71,127,4.28,0.43
+MN-079,Le Sueur County,Minnesota,2.05,87,1.56,0.49
+MN-081,Lincoln County,Minnesota,2.16,92,1.63,0.54
+MN-083,Lyon County,Minnesota,2.08,85,1.5,0.58
+MN-085,McLeod County,Minnesota,2.97,108,2.42,0.55
+MN-087,Mahnomen County,Minnesota,3.8,119,3.58,0.22
+MN-089,Marshall County,Minnesota,2.91,104,2.47,0.44
+MN-091,Martin County,Minnesota,3.13,108,2.47,0.66
+MN-093,Meeker County,Minnesota,2.96,112,2.82,0.14
+MN-095,Mille Lacs County,Minnesota,1.84,99,1.94,-0.1
+MN-097,Morrison County,Minnesota,2,93,2.19,-0.19
+MN-099,Mower County,Minnesota,3.65,121,3.27,0.38
+MN-101,Murray County,Minnesota,1.98,82,1.47,0.51
+MN-103,Nicollet County,Minnesota,1.84,83,1.18,0.66
+MN-105,Nobles County,Minnesota,2.05,89,1.73,0.32
+MN-107,Norman County,Minnesota,4.08,117,3.7,0.38
+MN-109,Olmsted County,Minnesota,2.89,110,2.52,0.37
+MN-111,Otter Tail County,Minnesota,4.32,124,3.92,0.4
+MN-113,Pennington County,Minnesota,2.85,99,2.47,0.38
+MN-115,Pine County,Minnesota,1.84,99,2.05,-0.21
+MN-117,Pipestone County,Minnesota,1.9,88,1.39,0.51
+MN-119,Polk County,Minnesota,3.89,117,3.53,0.36
+MN-121,Pope County,Minnesota,2.26,96,2.11,0.15
+MN-123,Ramsey County,Minnesota,0.8,70,0.28,0.52
+MN-125,Red Lake County,Minnesota,3.34,108,2.94,0.4
+MN-127,Redwood County,Minnesota,2.46,91,1.72,0.74
+MN-129,Renville County,Minnesota,2.85,106,2.49,0.36
+MN-131,Rice County,Minnesota,2.53,97,2.22,0.31
+MN-133,Rock County,Minnesota,1.71,89,1.42,0.29
+MN-135,Roseau County,Minnesota,4.39,121,3.85,0.54
+MN-137,St. Louis County,Minnesota,1.13,89,1.38,-0.25
+MN-139,Scott County,Minnesota,1.98,84,1.38,0.6
+MN-141,Sherburne County,Minnesota,2.84,108,2.6,0.24
+MN-143,Sibley County,Minnesota,2.34,92,1.75,0.59
+MN-145,Stearns County,Minnesota,2.79,108,2.94,-0.15
+MN-147,Steele County,Minnesota,3.55,113,3.04,0.51
+MN-149,Stevens County,Minnesota,3.51,111,2.97,0.54
+MN-151,Swift County,Minnesota,2.34,97,2.07,0.27
+MN-153,Todd County,Minnesota,2.03,94,2.1,-0.07
+MN-155,Traverse County,Minnesota,5.13,122,4.28,0.85
+MN-157,Wabasha County,Minnesota,2.78,105,2.34,0.44
+MN-159,Wadena County,Minnesota,2.41,107,2.54,-0.13
+MN-161,Waseca County,Minnesota,3.53,109,2.94,0.6
+MN-163,Washington County,Minnesota,0.38,63,-0.09,0.47
+MN-165,Watonwan County,Minnesota,2.46,90,1.5,0.96
+MN-167,Wilkin County,Minnesota,5.19,124,4.48,0.71
+MN-169,Winona County,Minnesota,3.48,117,3.12,0.36
+MN-171,Wright County,Minnesota,2.09,97,1.74,0.35
+MN-173,Yellow Medicine County,Minnesota,2.42,98,2.03,0.39
+MS-001,Adams County,Mississippi,-0.55,70,-0.3,-0.25
+MS-003,Alcorn County,Mississippi,4.04,130,4.23,-0.19
+MS-005,Amite County,Mississippi,-0.92,54,-0.75,-0.17
+MS-007,Attala County,Mississippi,1.98,111,2.28,-0.3
+MS-009,Benton County,Mississippi,-0.26,75,0.04,-0.3
+MS-011,Bolivar County,Mississippi,-0.2,76,0.09,-0.29
+MS-013,Calhoun County,Mississippi,-0.41,76,-0.14,-0.27
+MS-015,Carroll County,Mississippi,-0.48,78,0,-0.48
+MS-017,Chickasaw County,Mississippi,-0.33,78,0.2,-0.53
+MS-019,Choctaw County,Mississippi,2.27,116,2.56,-0.29
+MS-021,Claiborne County,Mississippi,-0.39,69,-0.22,-0.17
+MS-023,Clarke County,Mississippi,1.49,98,1.48,0.01
+MS-025,Clay County,Mississippi,2.77,118,3.09,-0.32
+MS-027,Coahoma County,Mississippi,-0.26,71,-0.08,-0.18
+MS-029,Copiah County,Mississippi,-0.47,69,-0.29,-0.18
+MS-031,Covington County,Mississippi,0.78,89,0.91,-0.13
+MS-033,DeSoto County,Mississippi,-0.03,75,0.23,-0.26
+MS-035,Forrest County,Mississippi,-1.32,37,-1.24,-0.08
+MS-037,Franklin County,Mississippi,-0.75,59,-0.56,-0.19
+MS-039,George County,Mississippi,-0.97,47,-0.99,0.02
+MS-041,Greene County,Mississippi,-0.84,51,-0.92,0.08
+MS-043,Grenada County,Mississippi,-0.44,78,-0.04,-0.4
+MS-045,Hancock County,Mississippi,-1.01,43,-1,-0.01
+MS-047,Harrison County,Mississippi,-1.16,42,-1.21,0.05
+MS-049,Hinds County,Mississippi,-0.56,58,-0.39,-0.17
+MS-051,Holmes County,Mississippi,-0.59,67,-0.3,-0.29
+MS-053,Humphreys County,Mississippi,-0.67,70,-0.39,-0.28
+MS-055,Issaquena County,Mississippi,-0.5,74,-0.29,-0.21
+MS-057,Itawamba County,Mississippi,3.67,128,4.06,-0.39
+MS-059,Jackson County,Mississippi,-1.19,39,-1.37,0.18
+MS-061,Jasper County,Mississippi,1,98,1.13,-0.13
+MS-063,Jefferson County,Mississippi,-0.43,69,-0.19,-0.24
+MS-065,Jefferson Davis County,Mississippi,-0.55,63,-0.43,-0.12
+MS-067,Jones County,Mississippi,0.7,86,0.77,-0.07
+MS-069,Kemper County,Mississippi,2.14,116,2.35,-0.21
+MS-071,Lafayette County,Mississippi,-0.36,70,-0.16,-0.2
+MS-073,Lamar County,Mississippi,-1.3,38,-1.12,-0.18
+MS-075,Lauderdale County,Mississippi,2.71,120,2.79,-0.08
+MS-077,Lawrence County,Mississippi,1.48,105,1.52,-0.04
+MS-079,Leake County,Mississippi,2.41,117,2.7,-0.29
+MS-081,Lee County,Mississippi,3.51,129,3.94,-0.43
+MS-083,Leflore County,Mississippi,-0.33,82,0.03,-0.36
+MS-085,Lincoln County,Mississippi,1.65,108,1.8,-0.15
+MS-087,Lowndes County,Mississippi,2.31,115,2.68,-0.37
+MS-089,Madison County,Mississippi,1.86,107,2.19,-0.33
+MS-091,Marion County,Mississippi,-1.21,48,-1,-0.21
+MS-093,Marshall County,Mississippi,-0.23,76,0.03,-0.26
+MS-095,Monroe County,Mississippi,2.26,116,2.68,-0.42
+MS-097,Montgomery County,Mississippi,-0.52,69,-0.07,-0.46
+MS-099,Neshoba County,Mississippi,2.23,114,2.37,-0.14
+MS-101,Newton County,Mississippi,2.03,110,2.02,0.01
+MS-103,Noxubee County,Mississippi,2.57,118,2.89,-0.32
+MS-105,Oktibbeha County,Mississippi,3.03,120,3.3,-0.27
+MS-107,Panola County,Mississippi,-0.35,71,-0.11,-0.24
+MS-109,Pearl River County,Mississippi,-1.13,46,-0.99,-0.14
+MS-111,Perry County,Mississippi,-1.19,37,-1.19,-0
+MS-113,Pike County,Mississippi,-1.09,45,-0.95,-0.14
+MS-115,Pontotoc County,Mississippi,3.63,129,4.07,-0.44
+MS-117,Prentiss County,Mississippi,3.69,129,3.87,-0.18
+MS-119,Quitman County,Mississippi,-0.23,71,-0.02,-0.21
+MS-121,Rankin County,Mississippi,2.34,109,2.51,-0.17
+MS-123,Scott County,Mississippi,2.21,109,2.3,-0.09
+MS-125,Sharkey County,Mississippi,-0.67,66,-0.44,-0.23
+MS-127,Simpson County,Mississippi,2.14,110,2.32,-0.18
+MS-129,Smith County,Mississippi,1.89,109,2.02,-0.13
+MS-131,Stone County,Mississippi,-1.17,38,-1.17,-0
+MS-133,Sunflower County,Mississippi,-0.27,78,0.03,-0.3
+MS-135,Tallahatchie County,Mississippi,-0.39,73,-0.1,-0.29
+MS-137,Tate County,Mississippi,-0.08,72,0.09,-0.17
+MS-139,Tippah County,Mississippi,-0.24,73,0.01,-0.25
+MS-141,Tishomingo County,Mississippi,4.01,130,4.16,-0.15
+MS-143,Tunica County,Mississippi,-0.11,75,0.03,-0.14
+MS-145,Union County,Mississippi,3.69,129,4.04,-0.35
+MS-147,Walthall County,Mississippi,-1.16,48,-0.97,-0.19
+MS-149,Warren County,Mississippi,-0.3,70,-0.18,-0.12
+MS-151,Washington County,Mississippi,-0.3,70,-0.17,-0.13
+MS-153,Wayne County,Mississippi,-0.98,48,-1.01,0.03
+MS-155,Webster County,Mississippi,2.36,117,2.66,-0.3
+MS-157,Wilkinson County,Mississippi,0.31,86,0.44,-0.13
+MS-159,Winston County,Mississippi,2.9,122,3.22,-0.32
+MS-161,Yalobusha County,Mississippi,-0.41,70,-0.23,-0.18
+MS-163,Yazoo County,Mississippi,-0.72,57,-0.46,-0.26
+MO-001,Adair County,Missouri,2.29,102,2.07,0.22
+MO-003,Andrew County,Missouri,0.22,66,0.16,0.06
+MO-005,Atchison County,Missouri,-2.13,30,-2.21,0.08
+MO-007,Audrain County,Missouri,4.73,127,4.55,0.18
+MO-009,Barry County,Missouri,2.41,114,2.28,0.13
+MO-011,Barton County,Missouri,3.92,121,3.76,0.16
+MO-013,Bates County,Missouri,3.84,123,3.85,-0.01
+MO-015,Benton County,Missouri,4.37,130,3.99,0.38
+MO-017,Bollinger County,Missouri,1.16,90,1.19,-0.03
+MO-019,Boone County,Missouri,4.84,129,4.53,0.31
+MO-021,Buchanan County,Missouri,0.52,74,0.42,0.1
+MO-023,Butler County,Missouri,1.13,87,1.06,0.07
+MO-025,Caldwell County,Missouri,2.78,113,2.63,0.15
+MO-027,Callaway County,Missouri,4.98,128,4.75,0.23
+MO-029,Camden County,Missouri,3.3,120,3.04,0.26
+MO-031,Cape Girardeau County,Missouri,1,91,1.04,-0.04
+MO-033,Carroll County,Missouri,2.71,110,2.39,0.32
+MO-035,Carter County,Missouri,1.33,93,1.1,0.23
+MO-037,Cass County,Missouri,3.75,123,3.65,0.1
+MO-039,Cedar County,Missouri,3.87,123,3.62,0.25
+MO-041,Chariton County,Missouri,3.35,118,3.15,0.2
+MO-043,Christian County,Missouri,2.62,113,2.49,0.13
+MO-045,Clark County,Missouri,2.52,109,2.77,-0.25
+MO-047,Clay County,Missouri,2.85,115,2.85,0
+MO-049,Clinton County,Missouri,2.15,107,2.09,0.06
+MO-051,Cole County,Missouri,5.66,129,5.58,0.08
+MO-053,Cooper County,Missouri,3.97,123,3.75,0.22
+MO-055,Crawford County,Missouri,4.55,127,4.51,0.04
+MO-057,Dade County,Missouri,3.97,124,3.67,0.3
+MO-059,Dallas County,Missouri,3.04,116,2.89,0.15
+MO-061,Daviess County,Missouri,2.23,102,2.1,0.13
+MO-063,DeKalb County,Missouri,2.33,104,2.21,0.12
+MO-065,Dent County,Missouri,2.61,108,2.54,0.07
+MO-067,Douglas County,Missouri,2.29,109,2.17,0.12
+MO-069,Dunklin County,Missouri,1.83,100,1.81,0.02
+MO-071,Franklin County,Missouri,5.44,130,5.18,0.26
+MO-073,Gasconade County,Missouri,5.7,129,5.48,0.22
+MO-075,Gentry County,Missouri,1.67,94,1.55,0.12
+MO-077,Greene County,Missouri,2.78,111,2.6,0.18
+MO-079,Grundy County,Missouri,2.79,108,2.39,0.4
+MO-081,Harrison County,Missouri,0.53,74,0.35,0.18
+MO-083,Henry County,Missouri,4.4,127,4.2,0.2
+MO-085,Hickory County,Missouri,3.74,126,3.5,0.24
+MO-087,Holt County,Missouri,-2.33,23,-2.34,0.01
+MO-089,Howard County,Missouri,4.4,125,4.13,0.27
+MO-091,Howell County,Missouri,1.72,102,1.7,0.02
+MO-093,Iron County,Missouri,1.62,95,1.52,0.1
+MO-095,Jackson County,Missouri,3.73,123,3.6,0.13
+MO-097,Jasper County,Missouri,3.61,121,3.5,0.11
+MO-099,Jefferson County,Missouri,4.49,125,4.22,0.27
+MO-101,Johnson County,Missouri,3,118,2.84,0.16
+MO-103,Knox County,Missouri,2.32,103,2.21,0.11
+MO-105,Laclede County,Missouri,2.52,107,2.31,0.21
+MO-107,Lafayette County,Missouri,3,119,2.82,0.18
+MO-109,Lawrence County,Missouri,3.98,126,3.74,0.24
+MO-111,Lewis County,Missouri,3.01,113,3.09,-0.08
+MO-113,Lincoln County,Missouri,5.16,127,4.79,0.37
+MO-115,Linn County,Missouri,3.1,113,2.78,0.32
+MO-117,Livingston County,Missouri,3.26,113,2.82,0.44
+MO-119,McDonald County,Missouri,2.67,115,2.53,0.14
+MO-121,Macon County,Missouri,3.26,114,3.15,0.11
+MO-123,Madison County,Missouri,1.45,98,1.38,0.07
+MO-125,Maries County,Missouri,4.92,130,4.76,0.16
+MO-127,Marion County,Missouri,4.29,124,4.28,0.01
+MO-129,Mercer County,Missouri,1.73,99,1.64,0.09
+MO-131,Miller County,Missouri,3.76,126,3.66,0.1
+MO-133,Mississippi County,Missouri,1.51,100,1.85,-0.34
+MO-135,Moniteau County,Missouri,5.22,129,5.06,0.16
+MO-137,Monroe County,Missouri,4.04,123,3.88,0.16
+MO-139,Montgomery County,Missouri,4.79,127,4.65,0.14
+MO-141,Morgan County,Missouri,4.02,127,3.81,0.21
+MO-143,New Madrid County,Missouri,2.12,100,2.21,-0.09
+MO-145,Newton County,Missouri,3.36,118,3.15,0.21
+MO-147,Nodaway County,Missouri,-0.04,61,-0.27,0.23
+MO-149,Oregon County,Missouri,1.51,100,1.51,-0
+MO-151,Osage County,Missouri,6.04,130,5.81,0.23
+MO-153,Ozark County,Missouri,2.2,102,2.08,0.12
+MO-155,Pemiscot County,Missouri,2.88,116,2.91,-0.03
+MO-157,Perry County,Missouri,1.38,96,1.48,-0.1
+MO-159,Pettis County,Missouri,4.35,128,3.98,0.37
+MO-161,Phelps County,Missouri,4.02,126,3.86,0.16
+MO-163,Pike County,Missouri,3.4,115,3.02,0.38
+MO-165,Platte County,Missouri,2.17,104,2.1,0.07
+MO-167,Polk County,Missouri,3.16,117,2.96,0.2
+MO-169,Pulaski County,Missouri,3.19,121,3.04,0.15
+MO-171,Putnam County,Missouri,2.26,104,2.04,0.22
+MO-173,Ralls County,Missouri,4.06,122,3.95,0.11
+MO-175,Randolph County,Missouri,4.13,124,3.89,0.24
+MO-177,Ray County,Missouri,3.14,115,2.86,0.28
+MO-179,Reynolds County,Missouri,1.26,87,1.07,0.19
+MO-181,Ripley County,Missouri,1.48,96,1.39,0.09
+MO-183,St. Charles County,Missouri,5.98,128,5.62,0.36
+MO-185,St. Clair County,Missouri,4.23,127,3.98,0.25
+MO-186,Ste. Genevieve County,Missouri,2.68,113,2.58,0.1
+MO-187,St. Francois County,Missouri,2.19,105,2.13,0.06
+MO-189,St. Louis County,Missouri,5.6,128,5.18,0.42
+MO-195,Saline County,Missouri,4.13,124,3.66,0.47
+MO-197,Schuyler County,Missouri,2.4,105,2.33,0.07
+MO-199,Scotland County,Missouri,1.85,102,2.05,-0.2
+MO-201,Scott County,Missouri,0.91,91,1.09,-0.18
+MO-203,Shannon County,Missouri,1.47,96,1.37,0.1
+MO-205,Shelby County,Missouri,3.51,120,3.48,0.03
+MO-207,Stoddard County,Missouri,1.35,91,1.36,-0.01
+MO-209,Stone County,Missouri,2.03,110,1.9,0.13
+MO-211,Sullivan County,Missouri,2.46,106,2.19,0.27
+MO-213,Taney County,Missouri,2.05,107,1.88,0.17
+MO-215,Texas County,Missouri,2.32,105,2.16,0.16
+MO-217,Vernon County,Missouri,3.69,120,3.56,0.13
+MO-219,Warren County,Missouri,4.77,125,4.62,0.15
+MO-221,Washington County,Missouri,3.28,115,3.2,0.08
+MO-223,Wayne County,Missouri,1.12,94,1.06,0.06
+MO-225,Webster County,Missouri,2.78,113,2.58,0.2
+MO-227,Worth County,Missouri,0.91,83,0.75,0.16
+MO-229,Wright County,Missouri,2.22,101,2.02,0.2
+MO-510,St. Louis City,Missouri,5.19,127,4.8,0.39
+MT-001,Beaverhead County,Montana,-2.97,23,-3.92,0.95
+MT-003,Big Horn County,Montana,-4.42,11,-4.38,-0.04
+MT-005,Blaine County,Montana,-0.76,43,-0.8,0.04
+MT-007,Broadwater County,Montana,-2.55,32,-2.75,0.2
+MT-009,Carbon County,Montana,-5.58,4,-5.57,-0.01
+MT-011,Carter County,Montana,-2.41,21,-2.83,0.42
+MT-013,Cascade County,Montana,-2.14,24,-2.79,0.65
+MT-015,Chouteau County,Montana,-2.04,23,-2.23,0.19
+MT-017,Custer County,Montana,-2.92,7,-3.42,0.5
+MT-019,Daniels County,Montana,2.12,99,1.68,0.44
+MT-021,Dawson County,Montana,-0.76,36,-1.13,0.37
+MT-023,Deer Lodge County,Montana,-1.62,39,-2.21,0.59
+MT-025,Fallon County,Montana,-0.6,45,-0.95,0.35
+MT-027,Fergus County,Montana,-3.41,9,-3.44,0.03
+MT-029,Flathead County,Montana,-1.47,43,-1.19,-0.28
+MT-031,Gallatin County,Montana,-0.35,57,-0.56,0.21
+MT-033,Garfield County,Montana,-2.12,11,-2.42,0.3
+MT-035,Glacier County,Montana,-2.51,32,-2.61,0.1
+MT-037,Golden Valley County,Montana,-3.07,7,-3.5,0.43
+MT-039,Granite County,Montana,-1.51,45,-2.03,0.52
+MT-041,Hill County,Montana,-0.84,42,-1.03,0.19
+MT-043,Jefferson County,Montana,-1.94,29,-2.82,0.88
+MT-045,Judith Basin County,Montana,-3.62,13,-3.81,0.19
+MT-047,Lake County,Montana,-1.01,53,-1.02,0.01
+MT-049,Lewis and Clark County,Montana,-2.1,28,-2.7,0.6
+MT-051,Liberty County,Montana,-1.6,26,-1.83,0.23
+MT-053,Lincoln County,Montana,-1.06,60,-0.64,-0.42
+MT-055,McCone County,Montana,-1.97,16,-2.1,0.13
+MT-057,Madison County,Montana,-0.77,48,-1.5,0.73
+MT-059,Meagher County,Montana,-3.04,24,-3.17,0.13
+MT-061,Mineral County,Montana,-1.6,36,-1.31,-0.29
+MT-063,Missoula County,Montana,-1.33,42,-1.3,-0.03
+MT-065,Musselshell County,Montana,-2.47,11,-2.78,0.31
+MT-067,Park County,Montana,-0.35,46,-0.76,0.41
+MT-069,Petroleum County,Montana,-2.48,10,-2.41,-0.07
+MT-071,Phillips County,Montana,-0.51,48,-0.75,0.24
+MT-073,Pondera County,Montana,-3.61,12,-3.95,0.34
+MT-075,Powder River County,Montana,-4.1,8,-4.39,0.29
+MT-077,Powell County,Montana,-1.2,43,-1.57,0.37
+MT-079,Prairie County,Montana,-1.65,14,-2.06,0.41
+MT-081,Ravalli County,Montana,-1.89,37,-1.98,0.09
+MT-083,Richland County,Montana,-0.31,53,-0.51,0.2
+MT-085,Roosevelt County,Montana,-0.57,45,-0.63,0.06
+MT-087,Rosebud County,Montana,-3.07,7,-3.45,0.38
+MT-089,Sanders County,Montana,-1.51,43,-1.07,-0.44
+MT-091,Sheridan County,Montana,-0.85,44,-1.14,0.29
+MT-093,Silver Bow County,Montana,-4.05,11,-5.02,0.97
+MT-095,Stillwater County,Montana,-3.88,13,-4.4,0.52
+MT-097,Sweet Grass County,Montana,-3.03,16,-3.83,0.8
+MT-099,Teton County,Montana,-3.33,10,-3.98,0.65
+MT-101,Toole County,Montana,-1.84,20,-2.04,0.2
+MT-103,Treasure County,Montana,-2.34,12,-2.83,0.49
+MT-105,Valley County,Montana,-0.58,39,-1.13,0.55
+MT-107,Wheatland County,Montana,-3.88,8,-4.3,0.42
+MT-109,Wibaux County,Montana,-1.11,21,-1.75,0.64
+MT-111,Yellowstone County,Montana,-3.17,9,-3.24,0.07
+NE-001,Adams County,Nebraska,0.48,74,0.1,0.38
+NE-003,Antelope County,Nebraska,1.08,72,0.35,0.73
+NE-005,Arthur County,Nebraska,-0.34,53,-0.8,0.46
+NE-007,Banner County,Nebraska,1.28,84,0.27,1.01
+NE-009,Blaine County,Nebraska,-0.59,49,-1.16,0.57
+NE-011,Boone County,Nebraska,2.35,95,1.71,0.64
+NE-013,Box Butte County,Nebraska,1.03,66,0.09,0.94
+NE-015,Boyd County,Nebraska,0.69,71,0.16,0.53
+NE-017,Brown County,Nebraska,-1.73,27,-2.52,0.79
+NE-019,Buffalo County,Nebraska,0.81,74,0.49,0.32
+NE-021,Burt County,Nebraska,0.12,56,-0.61,0.73
+NE-023,Butler County,Nebraska,0.42,63,-0.15,0.57
+NE-025,Cass County,Nebraska,-1.41,44,-1.48,0.07
+NE-027,Cedar County,Nebraska,1.81,77,0.9,0.91
+NE-029,Chase County,Nebraska,-1.54,25,-2.05,0.51
+NE-031,Cherry County,Nebraska,-2.44,17,-3.09,0.65
+NE-033,Cheyenne County,Nebraska,-0.53,46,-1.08,0.55
+NE-035,Clay County,Nebraska,0.25,72,-0.17,0.42
+NE-037,Colfax County,Nebraska,0.24,64,-0.33,0.57
+NE-039,Cuming County,Nebraska,-0.51,43,-1.39,0.88
+NE-041,Custer County,Nebraska,0.31,66,-0.24,0.55
+NE-043,Dakota County,Nebraska,1.27,70,0.54,0.73
+NE-045,Dawes County,Nebraska,1.48,76,0.23,1.25
+NE-047,Dawson County,Nebraska,0.62,76,0.28,0.34
+NE-049,Deuel County,Nebraska,-1.72,27,-2.12,0.4
+NE-051,Dixon County,Nebraska,1.79,75,0.96,0.83
+NE-053,Dodge County,Nebraska,-0.66,47,-1.21,0.55
+NE-055,Douglas County,Nebraska,1.07,77,0.77,0.3
+NE-057,Dundy County,Nebraska,-0.33,60,-0.74,0.41
+NE-059,Fillmore County,Nebraska,-0.65,45,-1.08,0.43
+NE-061,Franklin County,Nebraska,0.49,74,0.2,0.29
+NE-063,Frontier County,Nebraska,-0.28,56,-0.65,0.37
+NE-065,Furnas County,Nebraska,0.11,70,-0.08,0.19
+NE-067,Gage County,Nebraska,-1.66,36,-1.83,0.17
+NE-069,Garden County,Nebraska,-0.49,43,-1.31,0.82
+NE-071,Garfield County,Nebraska,0.9,75,0.34,0.56
+NE-073,Gosper County,Nebraska,0.64,78,0.38,0.26
+NE-075,Grant County,Nebraska,-0.39,52,-0.9,0.51
+NE-077,Greeley County,Nebraska,1.21,74,0.5,0.71
+NE-079,Hall County,Nebraska,0.72,72,0.22,0.5
+NE-081,Hamilton County,Nebraska,0.85,69,0,0.85
+NE-083,Harlan County,Nebraska,0.72,77,0.3,0.42
+NE-085,Hayes County,Nebraska,-0.33,60,-0.95,0.62
+NE-087,Hitchcock County,Nebraska,-0.3,66,-0.49,0.19
+NE-089,Holt County,Nebraska,-0.42,53,-1.03,0.61
+NE-091,Hooker County,Nebraska,-0.38,57,-0.4,0.02
+NE-093,Howard County,Nebraska,1.26,73,0.57,0.69
+NE-095,Jefferson County,Nebraska,0.11,67,-0.09,0.2
+NE-097,Johnson County,Nebraska,-2.25,29,-2.34,0.09
+NE-099,Kearney County,Nebraska,-1.4,35,-1.7,0.3
+NE-101,Keith County,Nebraska,-0.4,53,-0.75,0.35
+NE-103,Keya Paha County,Nebraska,-2.09,21,-2.71,0.62
+NE-105,Kimball County,Nebraska,-0.33,53,-0.99,0.66
+NE-107,Knox County,Nebraska,0.93,71,0.31,0.62
+NE-109,Lancaster County,Nebraska,0.12,64,-0.32,0.44
+NE-111,Lincoln County,Nebraska,0.49,74,0.12,0.37
+NE-113,Logan County,Nebraska,-2.01,27,-2.32,0.31
+NE-115,Loup County,Nebraska,0.6,66,-0.13,0.73
+NE-117,McPherson County,Nebraska,-1.56,32,-1.61,0.05
+NE-119,Madison County,Nebraska,-0.45,52,-1.27,0.82
+NE-121,Merrick County,Nebraska,0.39,61,-0.45,0.84
+NE-123,Morrill County,Nebraska,1.41,80,0.45,0.96
+NE-125,Nance County,Nebraska,0.26,62,-0.53,0.79
+NE-127,Nemaha County,Nebraska,-2.22,28,-2.27,0.05
+NE-129,Nuckolls County,Nebraska,0.21,69,0.01,0.2
+NE-131,Otoe County,Nebraska,-1.56,39,-1.73,0.17
+NE-133,Pawnee County,Nebraska,-2.03,28,-2.19,0.16
+NE-135,Perkins County,Nebraska,-1.24,35,-1.68,0.44
+NE-137,Phelps County,Nebraska,-1.28,34,-1.61,0.33
+NE-139,Pierce County,Nebraska,0.94,71,0.09,0.85
+NE-141,Platte County,Nebraska,0.27,65,-0.43,0.7
+NE-143,Polk County,Nebraska,0.34,69,-0.22,0.56
+NE-145,Red Willow County,Nebraska,1.86,101,1.79,0.07
+NE-147,Richardson County,Nebraska,-2.99,15,-3.07,0.08
+NE-149,Rock County,Nebraska,0.35,64,-0.33,0.68
+NE-151,Saline County,Nebraska,-1.23,33,-1.66,0.43
+NE-153,Sarpy County,Nebraska,0.16,65,0,0.16
+NE-155,Saunders County,Nebraska,0.21,66,-0.11,0.32
+NE-157,Scotts Bluff County,Nebraska,1.22,84,0.34,0.88
+NE-159,Seward County,Nebraska,0.2,61,-0.5,0.7
+NE-161,Sheridan County,Nebraska,-0.47,48,-1.42,0.95
+NE-163,Sherman County,Nebraska,1.47,75,0.71,0.76
+NE-165,Sioux County,Nebraska,-0.48,43,-1.32,0.84
+NE-167,Stanton County,Nebraska,-0.43,48,-1.23,0.8
+NE-169,Thayer County,Nebraska,0.06,71,-0.15,0.21
+NE-171,Thomas County,Nebraska,0.8,74,0.52,0.28
+NE-173,Thurston County,Nebraska,-0.66,41,-1.46,0.8
+NE-175,Valley County,Nebraska,0.78,70,-0,0.78
+NE-177,Washington County,Nebraska,0.81,68,0.35,0.46
+NE-179,Wayne County,Nebraska,1.58,75,0.71,0.87
+NE-181,Webster County,Nebraska,0.12,67,-0.16,0.28
+NE-183,Wheeler County,Nebraska,1.65,84,1.07,0.58
+NE-185,York County,Nebraska,0.27,62,-0.44,0.71
+NV-001,Churchill County,Nevada,2.47,124,2.86,-0.39
+NV-003,Clark County,Nevada,5.18,130,5.41,-0.23
+NV-005,Douglas County,Nevada,1.73,100,1.95,-0.22
+NV-007,Elko County,Nevada,1.73,103,1.87,-0.14
+NV-009,Esmeralda County,Nevada,3.62,125,3.78,-0.16
+NV-011,Eureka County,Nevada,2.59,116,2.67,-0.08
+NV-013,Humboldt County,Nevada,0.92,91,0.87,0.05
+NV-015,Lander County,Nevada,2.09,113,2.25,-0.16
+NV-017,Lincoln County,Nevada,4.93,129,5.16,-0.23
+NV-019,Lyon County,Nevada,1.68,104,1.98,-0.3
+NV-021,Mineral County,Nevada,2.97,124,3.39,-0.42
+NV-023,Nye County,Nevada,3.32,123,3.34,-0.02
+NV-027,Pershing County,Nevada,2.14,113,2.37,-0.23
+NV-029,Storey County,Nevada,2.01,102,2.11,-0.1
+NV-031,Washoe County,Nevada,1.65,92,1.5,0.15
+NV-033,White Pine County,Nevada,3.13,115,2.8,0.33
+NV-510,Carson City,Nevada,1.52,96,1.81,-0.29
+NH-001,Belknap County,New Hampshire,1.2,92,1.52,-0.32
+NH-003,Carroll County,New Hampshire,0.08,81,0.4,-0.32
+NH-005,Cheshire County,New Hampshire,1.93,110,2.28,-0.35
+NH-007,Coos County,New Hampshire,-0.54,57,-0.23,-0.31
+NH-009,Grafton County,New Hampshire,-0.37,69,0.07,-0.44
+NH-011,Hillsborough County,New Hampshire,1.74,109,2.11,-0.37
+NH-013,Merrimack County,New Hampshire,1.85,108,2.18,-0.33
+NH-015,Rockingham County,New Hampshire,2.24,115,2.7,-0.46
+NH-017,Strafford County,New Hampshire,1.53,105,1.97,-0.44
+NH-019,Sullivan County,New Hampshire,1.87,107,2.12,-0.25
+NJ-001,Atlantic County,New Jersey,-0.12,68,-0.11,-0.01
+NJ-003,Bergen County,New Jersey,0.59,83,0.73,-0.14
+NJ-005,Burlington County,New Jersey,2.37,114,2.33,0.04
+NJ-007,Camden County,New Jersey,2.78,119,2.77,0.01
+NJ-009,Cape May County,New Jersey,-1.12,35,-1.03,-0.09
+NJ-011,Cumberland County,New Jersey,-0.64,53,-0.52,-0.12
+NJ-013,Essex County,New Jersey,0.5,87,0.55,-0.05
+NJ-015,Gloucester County,New Jersey,2.75,119,2.82,-0.07
+NJ-017,Hudson County,New Jersey,0.51,81,0.52,-0.01
+NJ-019,Hunterdon County,New Jersey,2.9,121,2.91,-0.01
+NJ-021,Mercer County,New Jersey,2.11,106,1.98,0.13
+NJ-023,Middlesex County,New Jersey,2.37,113,2.29,0.08
+NJ-025,Monmouth County,New Jersey,1.73,102,1.73,0
+NJ-027,Morris County,New Jersey,2.36,114,2.38,-0.02
+NJ-029,Ocean County,New Jersey,0,65,-0.09,0.09
+NJ-031,Passaic County,New Jersey,2.55,116,2.75,-0.2
+NJ-033,Salem County,New Jersey,3.28,122,3.33,-0.05
+NJ-035,Somerset County,New Jersey,2.5,115,2.46,0.04
+NJ-037,Sussex County,New Jersey,2.87,120,3.03,-0.16
+NJ-039,Union County,New Jersey,2.55,114,2.47,0.08
+NJ-041,Warren County,New Jersey,3.04,121,3.12,-0.08
+NM-001,Bernalillo County,New Mexico,1.43,98,1.32,0.11
+NM-003,Catron County,New Mexico,1.81,101,1.67,0.14
+NM-005,Chaves County,New Mexico,3.35,120,3.24,0.11
+NM-006,Cibola County,New Mexico,0.97,93,0.77,0.2
+NM-007,Colfax County,New Mexico,3.99,126,3.75,0.24
+NM-009,Curry County,New Mexico,5.42,127,5.32,0.1
+NM-011,De Baca County,New Mexico,3.12,116,2.91,0.21
+NM-013,Dona Ana County,New Mexico,2.04,113,2.28,-0.24
+NM-015,Eddy County,New Mexico,3.6,120,3.74,-0.14
+NM-017,Grant County,New Mexico,1.98,101,1.91,0.07
+NM-019,Guadalupe County,New Mexico,3.7,121,3.62,0.08
+NM-021,Harding County,New Mexico,3.65,127,3.55,0.1
+NM-023,Hidalgo County,New Mexico,1.8,108,1.97,-0.17
+NM-025,Lea County,New Mexico,6.34,130,6.4,-0.06
+NM-027,Lincoln County,New Mexico,1.66,106,1.58,0.08
+NM-028,Los Alamos County,New Mexico,1.98,100,1.78,0.2
+NM-029,Luna County,New Mexico,1.25,106,1.49,-0.24
+NM-031,McKinley County,New Mexico,0.34,83,0.26,0.08
+NM-033,Mora County,New Mexico,2.87,114,2.58,0.29
+NM-035,Otero County,New Mexico,1.87,110,1.94,-0.07
+NM-037,Quay County,New Mexico,3.34,121,3.09,0.25
+NM-039,Rio Arriba County,New Mexico,1.03,87,0.76,0.27
+NM-041,Roosevelt County,New Mexico,5.67,130,5.53,0.14
+NM-043,Sandoval County,New Mexico,0.7,87,0.73,-0.03
+NM-045,San Juan County,New Mexico,1.25,107,1.45,-0.2
+NM-047,San Miguel County,New Mexico,2.81,115,2.68,0.13
+NM-049,Santa Fe County,New Mexico,2.18,101,1.98,0.2
+NM-051,Sierra County,New Mexico,1.68,99,1.67,0.01
+NM-053,Socorro County,New Mexico,1.82,97,1.56,0.26
+NM-055,Taos County,New Mexico,1.75,93,1.34,0.41
+NM-057,Torrance County,New Mexico,1.13,95,0.91,0.22
+NM-059,Union County,New Mexico,3.79,127,3.7,0.09
+NM-061,Valencia County,New Mexico,1.11,92,0.78,0.33
+NY-001,Albany County,New York,4.32,128,4.52,-0.2
+NY-003,Allegany County,New York,5.29,128,5.04,0.25
+NY-005,Bronx County,New York,0.54,82,0.61,-0.07
+NY-007,Broome County,New York,5.13,128,5.45,-0.32
+NY-009,Cattaraugus County,New York,3.4,124,3.43,-0.03
+NY-011,Cayuga County,New York,4.3,127,4.39,-0.09
+NY-013,Chautauqua County,New York,3.01,123,3.09,-0.08
+NY-015,Chemung County,New York,5.89,129,6.07,-0.18
+NY-017,Chenango County,New York,4.44,127,4.7,-0.26
+NY-019,Clinton County,New York,2.78,115,2.79,-0.01
+NY-021,Columbia County,New York,3.37,120,3.43,-0.06
+NY-023,Cortland County,New York,4.34,129,4.62,-0.28
+NY-025,Delaware County,New York,4.32,129,4.51,-0.19
+NY-027,Dutchess County,New York,2.42,115,2.29,0.13
+NY-029,Erie County,New York,3.39,125,3.58,-0.19
+NY-031,Essex County,New York,-0.13,67,0.1,-0.23
+NY-033,Franklin County,New York,0.73,78,0.69,0.04
+NY-035,Fulton County,New York,2.77,118,2.77,-0
+NY-037,Genesee County,New York,2.95,123,3.03,-0.08
+NY-039,Greene County,New York,3.2,120,3.31,-0.11
+NY-041,Hamilton County,New York,-0.12,67,-0.05,-0.07
+NY-043,Herkimer County,New York,-0.6,53,-0.52,-0.08
+NY-045,Jefferson County,New York,-0.16,60,-0.16,0
+NY-047,Kings County,New York,2.79,119,2.8,-0.01
+NY-049,Lewis County,New York,-0.14,62,-0.06,-0.08
+NY-051,Livingston County,New York,4.71,128,4.79,-0.08
+NY-053,Madison County,New York,4.62,129,4.67,-0.05
+NY-055,Monroe County,New York,4.09,124,3.87,0.22
+NY-057,Montgomery County,New York,3.67,123,3.53,0.14
+NY-059,Nassau County,New York,0.34,82,0.35,-0.01
+NY-061,New York County,New York,0.53,83,0.57,-0.04
+NY-063,Niagara County,New York,2.82,117,2.94,-0.12
+NY-065,Oneida County,New York,0.61,79,0.65,-0.04
+NY-067,Onondaga County,New York,4.22,125,4.2,0.02
+NY-069,Ontario County,New York,4.88,130,4.99,-0.11
+NY-071,Orange County,New York,3.13,122,3.34,-0.21
+NY-073,Orleans County,New York,3.38,121,3.04,0.34
+NY-075,Oswego County,New York,2.99,119,2.92,0.07
+NY-077,Otsego County,New York,3.81,125,3.73,0.08
+NY-079,Putnam County,New York,2.04,111,2.05,-0.01
+NY-081,Queens County,New York,0.44,82,0.54,-0.1
+NY-083,Rensselaer County,New York,3.84,127,4.19,-0.35
+NY-085,Richmond County,New York,2.53,116,2.45,0.09
+NY-087,Rockland County,New York,2.29,115,2.48,-0.19
+NY-089,St. Lawrence County,New York,-0.08,65,-0.01,-0.07
+NY-091,Saratoga County,New York,2.54,115,2.67,-0.13
+NY-093,Schenectady County,New York,3.79,124,3.82,-0.03
+NY-095,Schoharie County,New York,4.27,129,4.28,-0.01
+NY-097,Schuyler County,New York,5.45,130,5.46,-0.01
+NY-099,Seneca County,New York,4.44,128,4.56,-0.12
+NY-101,Steuben County,New York,5.28,129,5.25,0.03
+NY-103,Suffolk County,New York,0.4,82,0.31,0.09
+NY-105,Sullivan County,New York,4.11,129,4.39,-0.28
+NY-107,Tioga County,New York,5.78,129,6.03,-0.25
+NY-109,Tompkins County,New York,5.33,130,5.57,-0.24
+NY-111,Ulster County,New York,3.46,125,3.46,-0
+NY-113,Warren County,New York,1.91,110,2.11,-0.2
+NY-115,Washington County,New York,0.63,90,0.96,-0.33
+NY-117,Wayne County,New York,3.61,127,3.8,-0.19
+NY-119,Westchester County,New York,0.51,83,0.57,-0.06
+NY-121,Wyoming County,New York,3.66,125,3.79,-0.13
+NY-123,Yates County,New York,5.13,130,5.21,-0.08
+NC-001,Alamance County,North Carolina,-0.5,58,-0.35,-0.15
+NC-003,Alexander County,North Carolina,-0.37,61,-0.38,0.01
+NC-005,Alleghany County,North Carolina,2.47,116,2.37,0.1
+NC-007,Anson County,North Carolina,-1.07,45,-1.05,-0.02
+NC-009,Ashe County,North Carolina,-0.16,69,-0.15,-0.01
+NC-011,Avery County,North Carolina,-0.51,60,-0.45,-0.06
+NC-013,Beaufort County,North Carolina,-1.06,41,-1.08,0.02
+NC-015,Bertie County,North Carolina,-0.76,44,-0.75,-0.01
+NC-017,Bladen County,North Carolina,-0.75,46,-0.99,0.24
+NC-019,Brunswick County,North Carolina,-1.07,38,-1.19,0.12
+NC-021,Buncombe County,North Carolina,2.57,115,2.69,-0.12
+NC-023,Burke County,North Carolina,-0.52,56,-0.55,0.03
+NC-025,Cabarrus County,North Carolina,-1.21,39,-1.39,0.18
+NC-027,Caldwell County,North Carolina,-0.43,62,-0.42,-0.01
+NC-029,Camden County,North Carolina,0.71,85,0.73,-0.02
+NC-031,Carteret County,North Carolina,-1.79,20,-1.91,0.12
+NC-033,Caswell County,North Carolina,-0.34,69,-0.09,-0.25
+NC-035,Catawba County,North Carolina,-0.49,53,-0.56,0.07
+NC-037,Chatham County,North Carolina,-0.86,55,-0.6,-0.26
+NC-039,Cherokee County,North Carolina,-0.8,58,-0.71,-0.09
+NC-041,Chowan County,North Carolina,-0.94,43,-0.92,-0.02
+NC-043,Clay County,North Carolina,-0.78,55,-0.66,-0.12
+NC-045,Cleveland County,North Carolina,-0.52,57,-0.57,0.05
+NC-047,Columbus County,North Carolina,-0.94,43,-1.1,0.16
+NC-049,Craven County,North Carolina,-0.93,46,-0.94,0.01
+NC-051,Cumberland County,North Carolina,-1.06,47,-1.23,0.17
+NC-053,Currituck County,North Carolina,1.17,101,1.26,-0.09
+NC-055,Dare County,North Carolina,1.18,100,1.13,0.05
+NC-057,Davidson County,North Carolina,-0.85,48,-0.8,-0.05
+NC-059,Davie County,North Carolina,-0.74,51,-0.84,0.1
+NC-061,Duplin County,North Carolina,-0.88,45,-0.95,0.07
+NC-063,Durham County,North Carolina,-0.37,65,-0.18,-0.19
+NC-065,Edgecombe County,North Carolina,-0.66,57,-0.57,-0.09
+NC-067,Forsyth County,North Carolina,-0.48,59,-0.48,0
+NC-069,Franklin County,North Carolina,-0.72,58,-0.55,-0.17
+NC-071,Gaston County,North Carolina,-0.92,50,-0.92,-0
+NC-073,Gates County,North Carolina,-0.53,60,-0.48,-0.05
+NC-075,Graham County,North Carolina,-0.82,59,-0.77,-0.05
+NC-077,Granville County,North Carolina,-0.59,60,-0.28,-0.31
+NC-079,Greene County,North Carolina,-0.88,47,-0.84,-0.04
+NC-081,Guilford County,North Carolina,-0.49,58,-0.47,-0.02
+NC-083,Halifax County,North Carolina,-0.42,61,-0.39,-0.03
+NC-085,Harnett County,North Carolina,-1.11,51,-0.94,-0.17
+NC-087,Haywood County,North Carolina,2.38,116,2.56,-0.18
+NC-089,Henderson County,North Carolina,-0.65,59,-0.61,-0.04
+NC-091,Hertford County,North Carolina,-0.63,50,-0.53,-0.1
+NC-093,Hoke County,North Carolina,-1.12,47,-1.12,-0
+NC-095,Hyde County,North Carolina,-0.79,40,-0.85,0.06
+NC-097,Iredell County,North Carolina,-0.46,60,-0.54,0.08
+NC-099,Jackson County,North Carolina,1.99,111,2.15,-0.16
+NC-101,Johnston County,North Carolina,-1.18,45,-1.06,-0.12
+NC-103,Jones County,North Carolina,-0.85,48,-0.84,-0.01
+NC-105,Lee County,North Carolina,-1.32,47,-1.05,-0.27
+NC-107,Lenoir County,North Carolina,-0.76,51,-0.73,-0.03
+NC-109,Lincoln County,North Carolina,-0.61,52,-0.69,0.08
+NC-111,McDowell County,North Carolina,-0.4,63,-0.44,0.04
+NC-113,Macon County,North Carolina,2.04,110,2.1,-0.06
+NC-115,Madison County,North Carolina,2.51,113,2.56,-0.05
+NC-117,Martin County,North Carolina,-0.73,46,-0.82,0.09
+NC-119,Mecklenburg County,North Carolina,-1.18,49,-1.18,0
+NC-121,Mitchell County,North Carolina,2.18,109,2.18,-0
+NC-123,Montgomery County,North Carolina,-1.13,45,-1.16,0.03
+NC-125,Moore County,North Carolina,-1.13,51,-0.96,-0.17
+NC-127,Nash County,North Carolina,-0.66,58,-0.54,-0.12
+NC-129,New Hanover County,North Carolina,-1.08,36,-1.23,0.15
+NC-131,Northampton County,North Carolina,-0.54,57,-0.42,-0.12
+NC-133,Onslow County,North Carolina,-1.2,34,-1.23,0.03
+NC-135,Orange County,North Carolina,-0.31,67,-0.16,-0.15
+NC-137,Pamlico County,North Carolina,-0.88,45,-0.94,0.06
+NC-139,Pasquotank County,North Carolina,-0.67,57,-0.63,-0.04
+NC-141,Pender County,North Carolina,-0.99,37,-1.1,0.11
+NC-143,Perquimans County,North Carolina,-0.81,45,-0.73,-0.08
+NC-145,Person County,North Carolina,-0.28,67,-0.15,-0.13
+NC-147,Pitt County,North Carolina,-0.9,45,-0.96,0.06
+NC-149,Polk County,North Carolina,-0.63,60,-0.62,-0.01
+NC-151,Randolph County,North Carolina,-0.58,59,-0.55,-0.03
+NC-153,Richmond County,North Carolina,-1.39,38,-1.33,-0.06
+NC-155,Robeson County,North Carolina,-0.68,56,-0.88,0.2
+NC-157,Rockingham County,North Carolina,-0.34,64,-0.36,0.02
+NC-159,Rowan County,North Carolina,-0.94,47,-0.99,0.05
+NC-161,Rutherford County,North Carolina,2.08,108,2.02,0.06
+NC-163,Sampson County,North Carolina,-0.84,47,-1.02,0.18
+NC-165,Scotland County,North Carolina,-1.4,43,-1.29,-0.11
+NC-167,Stanly County,North Carolina,-1.01,46,-1.15,0.14
+NC-169,Stokes County,North Carolina,-0.47,54,-0.58,0.11
+NC-171,Surry County,North Carolina,-0.14,62,-0.21,0.07
+NC-173,Swain County,North Carolina,-0.74,57,-0.6,-0.14
+NC-175,Transylvania County,North Carolina,-0.64,61,-0.47,-0.17
+NC-177,Tyrrell County,North Carolina,-0.77,51,-0.69,-0.08
+NC-179,Union County,North Carolina,-0.96,51,-1.02,0.06
+NC-181,Vance County,North Carolina,-0.6,56,-0.38,-0.22
+NC-183,Wake County,North Carolina,-0.68,56,-0.5,-0.18
+NC-185,Warren County,North Carolina,-0.41,64,-0.27,-0.14
+NC-187,Washington County,North Carolina,-0.91,45,-0.9,-0.01
+NC-189,Watauga County,North Carolina,-0.19,65,-0.24,0.05
+NC-191,Wayne County,North Carolina,-0.89,51,-0.82,-0.07
+NC-193,Wilkes County,North Carolina,-0.21,69,-0.24,0.03
+NC-195,Wilson County,North Carolina,-0.76,54,-0.73,-0.03
+NC-197,Yadkin County,North Carolina,-0.4,58,-0.49,0.09
+NC-199,Yancey County,North Carolina,1.99,103,1.93,0.06
+ND-001,Adams County,North Dakota,-2.39,22,-2.75,0.36
+ND-003,Barnes County,North Dakota,3.54,110,2.7,0.84
+ND-005,Benson County,North Dakota,3.1,111,2.6,0.5
+ND-007,Billings County,North Dakota,-1.73,30,-1.8,0.07
+ND-009,Bottineau County,North Dakota,2.61,110,2.6,0.01
+ND-011,Bowman County,North Dakota,-0.61,52,-1,0.39
+ND-013,Burke County,North Dakota,2.17,91,1.57,0.6
+ND-015,Burleigh County,North Dakota,-0.78,47,-0.95,0.17
+ND-017,Cass County,North Dakota,3.66,110,3,0.66
+ND-019,Cavalier County,North Dakota,3.07,105,2.6,0.47
+ND-021,Dickey County,North Dakota,2.57,88,1.52,1.05
+ND-023,Divide County,North Dakota,-0.17,54,-0.73,0.56
+ND-025,Dunn County,North Dakota,-0.41,55,-0.59,0.18
+ND-027,Eddy County,North Dakota,3.6,112,2.82,0.78
+ND-029,Emmons County,North Dakota,-0.65,48,-0.96,0.31
+ND-031,Foster County,North Dakota,3.48,111,2.67,0.81
+ND-033,Golden Valley County,North Dakota,-1.38,22,-1.81,0.43
+ND-035,Grand Forks County,North Dakota,3.13,112,2.61,0.52
+ND-037,Grant County,North Dakota,-2.84,12,-3.31,0.47
+ND-039,Griggs County,North Dakota,4.38,120,3.74,0.64
+ND-041,Hettinger County,North Dakota,-2.52,21,-2.81,0.29
+ND-043,Kidder County,North Dakota,-0.34,54,-0.75,0.41
+ND-045,LaMoure County,North Dakota,3.01,99,2.06,0.95
+ND-047,Logan County,North Dakota,2.63,98,2.03,0.6
+ND-049,McHenry County,North Dakota,2.38,102,2.15,0.23
+ND-051,McIntosh County,North Dakota,2.5,92,1.66,0.84
+ND-053,McKenzie County,North Dakota,-1.11,33,-1.6,0.49
+ND-055,McLean County,North Dakota,-0.84,42,-0.99,0.15
+ND-057,Mercer County,North Dakota,-1.23,44,-1.31,0.08
+ND-059,Morton County,North Dakota,-1.76,21,-2.09,0.33
+ND-061,Mountrail County,North Dakota,0.7,69,0.17,0.53
+ND-063,Nelson County,North Dakota,3.37,112,2.76,0.61
+ND-065,Oliver County,North Dakota,-1.47,38,-1.59,0.12
+ND-067,Pembina County,North Dakota,4.15,125,3.92,0.23
+ND-069,Pierce County,North Dakota,3.38,108,2.87,0.51
+ND-071,Ramsey County,North Dakota,3.39,109,2.6,0.79
+ND-073,Ransom County,North Dakota,3.19,101,2.04,1.15
+ND-075,Renville County,North Dakota,-0.15,76,-0.15,0
+ND-077,Richland County,North Dakota,5.14,120,4.11,1.04
+ND-079,Rolette County,North Dakota,2.51,106,2.18,0.33
+ND-081,Sargent County,North Dakota,3.79,105,2.6,1.19
+ND-083,Sheridan County,North Dakota,-0.44,52,-0.62,0.18
+ND-085,Sioux County,North Dakota,-2.19,18,-2.74,0.55
+ND-087,Slope County,North Dakota,-0.53,57,-0.72,0.19
+ND-089,Stark County,North Dakota,-2.19,29,-2.22,0.03
+ND-091,Steele County,North Dakota,4.84,126,4.3,0.54
+ND-093,Stutsman County,North Dakota,3.6,110,2.8,0.8
+ND-095,Towner County,North Dakota,1.96,90,1.37,0.59
+ND-097,Traill County,North Dakota,4.16,116,3.71,0.45
+ND-099,Walsh County,North Dakota,3.55,114,3.15,0.4
+ND-101,Ward County,North Dakota,-0.36,67,-0.42,0.06
+ND-103,Wells County,North Dakota,2.87,110,2.66,0.21
+ND-105,Williams County,North Dakota,-0.23,50,-0.81,0.58
+OH-001,Adams County,Ohio,3.45,117,3.39,0.06
+OH-003,Allen County,Ohio,5.96,131,5.76,0.2
+OH-005,Ashland County,Ohio,5.2,131,5.04,0.16
+OH-007,Ashtabula County,Ohio,4.45,127,4.45,-0
+OH-009,Athens County,Ohio,5.51,130,5.43,0.08
+OH-011,Auglaize County,Ohio,5.39,130,5.19,0.2
+OH-013,Belmont County,Ohio,7.15,131,6.87,0.28
+OH-015,Brown County,Ohio,3.33,122,3.33,0
+OH-017,Butler County,Ohio,1.36,87,1.31,0.05
+OH-019,Carroll County,Ohio,7.28,131,7.21,0.07
+OH-021,Champaign County,Ohio,4.28,126,4.17,0.11
+OH-023,Clark County,Ohio,3.89,123,3.89,0
+OH-025,Clermont County,Ohio,3.84,123,3.68,0.16
+OH-027,Clinton County,Ohio,3.26,121,3.3,-0.04
+OH-029,Columbiana County,Ohio,7.27,131,7.25,0.02
+OH-031,Coshocton County,Ohio,7.19,131,7.25,-0.06
+OH-033,Crawford County,Ohio,4.84,129,4.59,0.25
+OH-035,Cuyahoga County,Ohio,3.36,111,3.38,-0.02
+OH-037,Darke County,Ohio,3.63,125,3.55,0.08
+OH-039,Defiance County,Ohio,3.69,117,3.35,0.34
+OH-041,Delaware County,Ohio,5.94,131,5.72,0.22
+OH-043,Erie County,Ohio,3.57,121,3.58,-0.01
+OH-045,Fairfield County,Ohio,6.2,131,5.93,0.27
+OH-047,Fayette County,Ohio,4.6,126,4.39,0.21
+OH-049,Franklin County,Ohio,6.13,131,5.86,0.27
+OH-051,Fulton County,Ohio,2.48,102,2.27,0.21
+OH-053,Gallia County,Ohio,4.77,131,4.81,-0.04
+OH-055,Geauga County,Ohio,4.69,127,4.68,0.01
+OH-057,Greene County,Ohio,3.97,124,3.83,0.14
+OH-059,Guernsey County,Ohio,7.81,131,7.79,0.02
+OH-061,Hamilton County,Ohio,3.5,120,3.29,0.21
+OH-063,Hancock County,Ohio,3.41,120,3.22,0.19
+OH-065,Hardin County,Ohio,4.9,129,4.73,0.17
+OH-067,Harrison County,Ohio,7.22,131,7.08,0.14
+OH-069,Henry County,Ohio,3.6,116,3.42,0.18
+OH-071,Highland County,Ohio,3.36,123,3.34,0.02
+OH-073,Hocking County,Ohio,6.3,131,6.11,0.19
+OH-075,Holmes County,Ohio,6.47,131,6.48,-0.01
+OH-077,Huron County,Ohio,4.69,128,4.47,0.22
+OH-079,Jackson County,Ohio,4.31,127,4.26,0.05
+OH-081,Jefferson County,Ohio,7.47,131,7.35,0.12
+OH-083,Knox County,Ohio,5.91,131,5.69,0.22
+OH-085,Lake County,Ohio,3,115,3,-0
+OH-087,Lawrence County,Ohio,4.51,130,4.6,-0.09
+OH-089,Licking County,Ohio,5.85,131,5.72,0.13
+OH-091,Logan County,Ohio,5.92,130,5.66,0.26
+OH-093,Lorain County,Ohio,5.91,130,5.74,0.17
+OH-095,Lucas County,Ohio,1.13,81,0.96,0.17
+OH-097,Madison County,Ohio,5.15,130,5.04,0.11
+OH-099,Mahoning County,Ohio,6.77,131,6.72,0.05
+OH-101,Marion County,Ohio,4.43,128,4.16,0.27
+OH-103,Medina County,Ohio,5.61,130,5.56,0.05
+OH-105,Meigs County,Ohio,4.87,129,4.77,0.1
+OH-107,Mercer County,Ohio,4.7,128,4.51,0.19
+OH-109,Miami County,Ohio,3.87,122,3.71,0.16
+OH-111,Monroe County,Ohio,6.47,130,6.27,0.2
+OH-113,Montgomery County,Ohio,2.5,109,2.28,0.22
+OH-115,Morgan County,Ohio,7.16,131,7.02,0.14
+OH-117,Morrow County,Ohio,5.47,131,5.18,0.29
+OH-119,Muskingum County,Ohio,7.41,131,7.43,-0.02
+OH-121,Noble County,Ohio,7.08,131,7.03,0.05
+OH-123,Ottawa County,Ohio,1.1,78,0.95,0.15
+OH-125,Paulding County,Ohio,4.84,127,4.69,0.15
+OH-127,Perry County,Ohio,7.16,131,6.99,0.17
+OH-129,Pickaway County,Ohio,5.47,129,5.2,0.27
+OH-131,Pike County,Ohio,3.51,118,3.26,0.25
+OH-133,Portage County,Ohio,6.01,130,6,0.01
+OH-135,Preble County,Ohio,2.75,115,2.76,-0.01
+OH-137,Putnam County,Ohio,5.16,129,4.88,0.28
+OH-139,Richland County,Ohio,4.86,130,4.55,0.31
+OH-141,Ross County,Ohio,3.86,123,3.64,0.22
+OH-143,Sandusky County,Ohio,2.35,98,2.2,0.15
+OH-145,Scioto County,Ohio,3.46,122,3.6,-0.14
+OH-147,Seneca County,Ohio,3.32,119,3.11,0.21
+OH-149,Shelby County,Ohio,4.44,127,4.21,0.23
+OH-151,Stark County,Ohio,6.61,131,6.58,0.03
+OH-153,Summit County,Ohio,5.14,130,5.29,-0.15
+OH-155,Trumbull County,Ohio,6.63,131,6.52,0.11
+OH-157,Tuscarawas County,Ohio,7.49,131,7.46,0.03
+OH-159,Union County,Ohio,5.31,129,5.22,0.09
+OH-161,Van Wert County,Ohio,5.64,131,5.45,0.19
+OH-163,Vinton County,Ohio,4.89,130,4.76,0.13
+OH-165,Warren County,Ohio,2.07,101,1.97,0.1
+OH-167,Washington County,Ohio,5.4,128,5.25,0.15
+OH-169,Wayne County,Ohio,6.47,131,6.35,0.12
+OH-171,Williams County,Ohio,3.32,114,2.85,0.47
+OH-173,Wood County,Ohio,2.88,108,2.58,0.3
+OH-175,Wyandot County,Ohio,4.43,125,4.08,0.35
+OK-001,Adair County,Oklahoma,3.62,126,3.53,0.09
+OK-003,Alfalfa County,Oklahoma,3.97,121,3.65,0.32
+OK-005,Atoka County,Oklahoma,2.86,113,2.79,0.07
+OK-007,Beaver County,Oklahoma,3.86,125,3.82,0.04
+OK-009,Beckham County,Oklahoma,3.53,120,3.26,0.27
+OK-011,Blaine County,Oklahoma,4,121,3.79,0.21
+OK-013,Bryan County,Oklahoma,3.07,117,3.07,0
+OK-015,Caddo County,Oklahoma,2.84,115,2.66,0.18
+OK-017,Canadian County,Oklahoma,3.39,117,3.35,0.04
+OK-019,Carter County,Oklahoma,4.06,126,3.92,0.14
+OK-021,Cherokee County,Oklahoma,3.65,126,3.64,0.01
+OK-023,Choctaw County,Oklahoma,2.8,114,2.82,-0.02
+OK-025,Cimarron County,Oklahoma,2.73,114,2.52,0.21
+OK-027,Cleveland County,Oklahoma,2.95,114,3.08,-0.13
+OK-029,Coal County,Oklahoma,3.03,115,3.01,0.02
+OK-031,Comanche County,Oklahoma,2.65,109,2.4,0.25
+OK-033,Cotton County,Oklahoma,3.51,122,3.47,0.04
+OK-035,Craig County,Oklahoma,1.69,106,1.75,-0.06
+OK-037,Creek County,Oklahoma,2.21,106,2.33,-0.12
+OK-039,Custer County,Oklahoma,4.11,122,3.71,0.4
+OK-041,Delaware County,Oklahoma,2.49,111,2.41,0.08
+OK-043,Dewey County,Oklahoma,3.65,120,3.36,0.29
+OK-045,Ellis County,Oklahoma,3.76,124,3.51,0.25
+OK-047,Garfield County,Oklahoma,3.48,119,3.29,0.19
+OK-049,Garvin County,Oklahoma,3.92,125,4.02,-0.1
+OK-051,Grady County,Oklahoma,2.75,112,2.76,-0.01
+OK-053,Grant County,Oklahoma,4.16,120,3.87,0.29
+OK-055,Greer County,Oklahoma,4.22,122,3.85,0.37
+OK-057,Harmon County,Oklahoma,3.98,119,3.6,0.38
+OK-059,Harper County,Oklahoma,2.88,118,2.98,-0.1
+OK-061,Haskell County,Oklahoma,2.88,121,2.95,-0.07
+OK-063,Hughes County,Oklahoma,2.79,121,2.88,-0.09
+OK-065,Jackson County,Oklahoma,3.77,120,3.4,0.37
+OK-067,Jefferson County,Oklahoma,5.77,130,5.55,0.22
+OK-069,Johnston County,Oklahoma,3.06,118,3.02,0.04
+OK-071,Kay County,Oklahoma,3.06,111,2.73,0.33
+OK-073,Kingfisher County,Oklahoma,3.78,123,3.59,0.19
+OK-075,Kiowa County,Oklahoma,3.65,120,3.31,0.34
+OK-077,Latimer County,Oklahoma,2.32,111,2.32,-0
+OK-079,Le Flore County,Oklahoma,2.17,105,2.22,-0.05
+OK-081,Lincoln County,Oklahoma,2.42,109,2.53,-0.11
+OK-083,Logan County,Oklahoma,3.66,122,3.52,0.14
+OK-085,Love County,Oklahoma,3.75,125,3.6,0.15
+OK-087,McClain County,Oklahoma,3.54,122,3.67,-0.13
+OK-089,McCurtain County,Oklahoma,0.8,85,0.89,-0.09
+OK-091,McIntosh County,Oklahoma,3.24,126,3.22,0.02
+OK-093,Major County,Oklahoma,3.68,119,3.5,0.18
+OK-095,Marshall County,Oklahoma,0.33,75,0.29,0.04
+OK-097,Mayes County,Oklahoma,3.07,120,3,0.07
+OK-099,Murray County,Oklahoma,4.22,127,4.16,0.06
+OK-101,Muskogee County,Oklahoma,3.05,123,3.12,-0.07
+OK-103,Noble County,Oklahoma,2.84,110,2.53,0.31
+OK-105,Nowata County,Oklahoma,2.62,114,2.63,-0.01
+OK-107,Okfuskee County,Oklahoma,2.64,109,2.56,0.08
+OK-109,Oklahoma County,Oklahoma,3.61,123,3.62,-0.01
+OK-111,Okmulgee County,Oklahoma,2.4,115,2.48,-0.08
+OK-113,Osage County,Oklahoma,3.96,126,3.92,0.04
+OK-115,Ottawa County,Oklahoma,2.28,109,2.29,-0.01
+OK-117,Pawnee County,Oklahoma,3.83,123,3.61,0.22
+OK-119,Payne County,Oklahoma,2.78,115,2.64,0.14
+OK-121,Pittsburg County,Oklahoma,1.91,109,1.97,-0.06
+OK-123,Pontotoc County,Oklahoma,3.97,124,4.02,-0.05
+OK-125,Pottawatomie County,Oklahoma,3.36,119,3.41,-0.05
+OK-127,Pushmataha County,Oklahoma,2.32,108,2.34,-0.02
+OK-129,Roger Mills County,Oklahoma,3.74,121,3.46,0.28
+OK-131,Rogers County,Oklahoma,3.3,121,3.24,0.06
+OK-133,Seminole County,Oklahoma,3.49,122,3.57,-0.08
+OK-135,Sequoyah County,Oklahoma,3.26,124,3.23,0.03
+OK-137,Stephens County,Oklahoma,4.41,127,4.18,0.23
+OK-139,Texas County,Oklahoma,2.89,120,2.91,-0.02
+OK-141,Tillman County,Oklahoma,3.01,117,2.94,0.07
+OK-143,Tulsa County,Oklahoma,3.55,125,3.59,-0.04
+OK-145,Wagoner County,Oklahoma,2.83,120,2.91,-0.08
+OK-147,Washington County,Oklahoma,3.45,123,3.49,-0.04
+OK-149,Washita County,Oklahoma,3.77,117,3.43,0.34
+OK-151,Woods County,Oklahoma,3.91,125,3.68,0.23
+OK-153,Woodward County,Oklahoma,3.77,122,3.46,0.31
+OR-001,Baker County,Oregon,-1.81,35,-1.93,0.12
+OR-003,Benton County,Oregon,-2.23,16,-2.15,-0.08
+OR-005,Clackamas County,Oregon,-2.11,18,-1.95,-0.16
+OR-007,Clatsop County,Oregon,-1.9,23,-1.72,-0.18
+OR-009,Columbia County,Oregon,-3.12,9,-2.97,-0.15
+OR-011,Coos County,Oregon,-2.31,17,-2.15,-0.16
+OR-013,Crook County,Oregon,-1.25,50,-1.21,-0.04
+OR-015,Curry County,Oregon,-3.02,3,-2.86,-0.16
+OR-017,Deschutes County,Oregon,-2.35,25,-2.37,0.02
+OR-019,Douglas County,Oregon,-2.45,10,-2.34,-0.11
+OR-021,Gilliam County,Oregon,-2.33,26,-2.36,0.03
+OR-023,Grant County,Oregon,-1.58,41,-1.76,0.18
+OR-025,Harney County,Oregon,-1.3,47,-1.59,0.29
+OR-027,Hood River County,Oregon,-2.28,12,-2.08,-0.2
+OR-029,Jackson County,Oregon,-1.95,30,-1.99,0.04
+OR-031,Jefferson County,Oregon,-2.84,22,-2.87,0.03
+OR-033,Josephine County,Oregon,-2.41,11,-2.35,-0.06
+OR-035,Klamath County,Oregon,-2.24,24,-2.23,-0.01
+OR-037,Lake County,Oregon,-0.89,58,-1.03,0.14
+OR-039,Lane County,Oregon,-2.13,16,-2.01,-0.12
+OR-041,Lincoln County,Oregon,-1.75,21,-1.68,-0.07
+OR-043,Linn County,Oregon,-2.21,13,-2.12,-0.09
+OR-045,Malheur County,Oregon,-0.76,59,-0.94,0.18
+OR-047,Marion County,Oregon,-2.28,16,-2.18,-0.1
+OR-049,Morrow County,Oregon,-2.33,31,-2.29,-0.04
+OR-051,Multnomah County,Oregon,-2.2,19,-1.99,-0.21
+OR-053,Polk County,Oregon,-2.15,16,-2.07,-0.08
+OR-055,Sherman County,Oregon,-2.41,20,-2.67,0.26
+OR-057,Tillamook County,Oregon,-1.69,24,-1.6,-0.09
+OR-059,Umatilla County,Oregon,-2.69,17,-2.98,0.29
+OR-061,Union County,Oregon,-1.86,24,-2.04,0.18
+OR-063,Wallowa County,Oregon,-2.58,16,-2.94,0.36
+OR-065,Wasco County,Oregon,-3.15,10,-3.35,0.2
+OR-067,Washington County,Oregon,-2.96,11,-2.94,-0.02
+OR-069,Wheeler County,Oregon,-1.6,44,-1.73,0.13
+OR-071,Yamhill County,Oregon,-2.85,13,-2.74,-0.11
+PA-001,Adams County,Pennsylvania,3.53,128,3.62,-0.09
+PA-003,Allegheny County,Pennsylvania,7.39,130,7.27,0.12
+PA-005,Armstrong County,Pennsylvania,6.79,130,6.7,0.09
+PA-007,Beaver County,Pennsylvania,7.68,131,7.53,0.15
+PA-009,Bedford County,Pennsylvania,5.56,129,5.63,-0.07
+PA-011,Berks County,Pennsylvania,4.36,130,4.38,-0.02
+PA-013,Blair County,Pennsylvania,6.24,130,6.57,-0.33
+PA-015,Bradford County,Pennsylvania,5.8,130,5.9,-0.1
+PA-017,Bucks County,Pennsylvania,3,121,2.85,0.15
+PA-019,Butler County,Pennsylvania,6.75,131,6.56,0.19
+PA-021,Cambria County,Pennsylvania,5.37,130,5.62,-0.25
+PA-023,Cameron County,Pennsylvania,6.36,131,6.36,-0
+PA-025,Carbon County,Pennsylvania,4.04,128,4.16,-0.12
+PA-027,Centre County,Pennsylvania,7.01,130,6.91,0.1
+PA-029,Chester County,Pennsylvania,4.04,129,4.1,-0.06
+PA-031,Clarion County,Pennsylvania,5.5,131,5.52,-0.02
+PA-033,Clearfield County,Pennsylvania,5.78,130,5.88,-0.1
+PA-035,Clinton County,Pennsylvania,6.77,130,6.74,0.03
+PA-037,Columbia County,Pennsylvania,4.73,130,4.79,-0.06
+PA-039,Crawford County,Pennsylvania,4.19,127,4.22,-0.03
+PA-041,Cumberland County,Pennsylvania,4.95,129,4.89,0.06
+PA-043,Dauphin County,Pennsylvania,4.58,130,4.73,-0.15
+PA-045,Delaware County,Pennsylvania,4.13,127,4.17,-0.04
+PA-047,Elk County,Pennsylvania,5.01,131,5.03,-0.02
+PA-049,Erie County,Pennsylvania,3.98,128,4.08,-0.1
+PA-051,Fayette County,Pennsylvania,5.2,130,5.28,-0.08
+PA-053,Forest County,Pennsylvania,4.64,130,4.92,-0.28
+PA-055,Franklin County,Pennsylvania,4.43,128,4.5,-0.07
+PA-057,Fulton County,Pennsylvania,5.11,129,5.21,-0.1
+PA-059,Greene County,Pennsylvania,6.82,131,6.9,-0.08
+PA-061,Huntingdon County,Pennsylvania,6.13,130,6.2,-0.07
+PA-063,Indiana County,Pennsylvania,6.06,130,6.14,-0.08
+PA-065,Jefferson County,Pennsylvania,5.51,131,5.63,-0.12
+PA-067,Juniata County,Pennsylvania,5.07,130,4.99,0.08
+PA-069,Lackawanna County,Pennsylvania,4.86,130,5.23,-0.37
+PA-071,Lancaster County,Pennsylvania,4.25,130,4.41,-0.16
+PA-073,Lawrence County,Pennsylvania,7.08,131,7.03,0.05
+PA-075,Lebanon County,Pennsylvania,4.68,130,4.81,-0.13
+PA-077,Lehigh County,Pennsylvania,3.97,128,4.06,-0.09
+PA-079,Luzerne County,Pennsylvania,4.49,130,4.65,-0.16
+PA-081,Lycoming County,Pennsylvania,6.19,130,6.14,0.05
+PA-083,McKean County,Pennsylvania,4.38,129,4.38,-0
+PA-085,Mercer County,Pennsylvania,5.45,131,5.41,0.04
+PA-087,Mifflin County,Pennsylvania,5.78,130,5.7,0.08
+PA-089,Monroe County,Pennsylvania,4.01,125,4.22,-0.21
+PA-091,Montgomery County,Pennsylvania,3.7,127,3.55,0.15
+PA-093,Montour County,Pennsylvania,4.86,129,4.85,0.01
+PA-095,Northampton County,Pennsylvania,3.73,127,3.75,-0.02
+PA-097,Northumberland County,Pennsylvania,5.01,129,5,0.01
+PA-099,Perry County,Pennsylvania,4.46,129,4.49,-0.03
+PA-101,Philadelphia County,Pennsylvania,3.17,122,3.17,-0
+PA-103,Pike County,Pennsylvania,3.96,128,4.31,-0.35
+PA-105,Potter County,Pennsylvania,6.22,129,6.06,0.16
+PA-107,Schuylkill County,Pennsylvania,4.55,129,4.51,0.04
+PA-109,Snyder County,Pennsylvania,5.32,129,5.2,0.12
+PA-111,Somerset County,Pennsylvania,4.87,130,4.97,-0.1
+PA-113,Sullivan County,Pennsylvania,5.17,130,5.4,-0.23
+PA-115,Susquehanna County,Pennsylvania,5.9,128,6.05,-0.15
+PA-117,Tioga County,Pennsylvania,7.23,130,7.07,0.16
+PA-119,Union County,Pennsylvania,5.67,129,5.64,0.03
+PA-121,Venango County,Pennsylvania,5.42,131,5.31,0.11
+PA-123,Warren County,Pennsylvania,4.42,129,4.56,-0.14
+PA-125,Washington County,Pennsylvania,7.08,130,7.17,-0.09
+PA-127,Wayne County,Pennsylvania,4.8,129,5.09,-0.29
+PA-129,Westmoreland County,Pennsylvania,6.06,130,6.29,-0.23
+PA-131,Wyoming County,Pennsylvania,5.39,130,5.65,-0.26
+PA-133,York County,Pennsylvania,4.11,130,4.2,-0.09
+RI-001,Bristol County,Rhode Island,1.97,112,2.11,-0.14
+RI-003,Kent County,Rhode Island,1.51,102,1.5,0.01
+RI-005,Newport County,Rhode Island,2.71,118,2.68,0.03
+RI-007,Providence County,Rhode Island,1.48,105,1.58,-0.1
+RI-009,Washington County,Rhode Island,1.54,102,1.51,0.03
+SC-001,Abbeville County,South Carolina,-1.28,47,-1.45,0.17
+SC-003,Aiken County,South Carolina,-0.94,47,-1.09,0.15
+SC-005,Allendale County,South Carolina,-0.88,46,-1.06,0.18
+SC-007,Anderson County,South Carolina,0.73,82,0.73,0
+SC-009,Bamberg County,South Carolina,-1.36,36,-1.56,0.2
+SC-011,Barnwell County,South Carolina,-1.09,45,-1.2,0.11
+SC-013,Beaufort County,South Carolina,-2.55,11,-2.73,0.18
+SC-015,Berkeley County,South Carolina,-1.2,35,-1.35,0.15
+SC-017,Calhoun County,South Carolina,-0.99,40,-1.23,0.24
+SC-019,Charleston County,South Carolina,-1.26,38,-1.27,0.01
+SC-021,Cherokee County,South Carolina,-1.3,46,-1.24,-0.06
+SC-023,Chester County,South Carolina,-1.57,37,-1.6,0.03
+SC-025,Chesterfield County,South Carolina,-1.01,45,-1.06,0.05
+SC-027,Clarendon County,South Carolina,-0.8,49,-1.01,0.21
+SC-029,Colleton County,South Carolina,-2.96,10,-3.15,0.19
+SC-031,Darlington County,South Carolina,1.96,103,1.68,0.28
+SC-033,Dillon County,South Carolina,-0.5,56,-0.79,0.29
+SC-035,Dorchester County,South Carolina,-2.61,15,-2.74,0.13
+SC-037,Edgefield County,South Carolina,0.72,88,0.66,0.06
+SC-039,Fairfield County,South Carolina,-1.21,50,-1.11,-0.1
+SC-041,Florence County,South Carolina,-0.68,52,-1.06,0.38
+SC-043,Georgetown County,South Carolina,-1.08,32,-1.36,0.28
+SC-045,Greenville County,South Carolina,1.44,99,1.45,-0.01
+SC-047,Greenwood County,South Carolina,-1.16,44,-1.27,0.11
+SC-049,Hampton County,South Carolina,-1.11,39,-1.32,0.21
+SC-051,Horry County,South Carolina,-1.08,34,-1.35,0.27
+SC-053,Jasper County,South Carolina,-2.45,13,-2.66,0.21
+SC-055,Kershaw County,South Carolina,-0.96,55,-0.89,-0.07
+SC-057,Lancaster County,South Carolina,-1.43,43,-1.41,-0.02
+SC-059,Laurens County,South Carolina,-1.39,45,-1.47,0.08
+SC-061,Lee County,South Carolina,-0.61,55,-0.82,0.21
+SC-063,Lexington County,South Carolina,-1.12,44,-1.22,0.1
+SC-065,McCormick County,South Carolina,-1.15,47,-1.28,0.13
+SC-067,Marion County,South Carolina,-0.6,49,-0.97,0.37
+SC-069,Marlboro County,South Carolina,-1,50,-0.91,-0.09
+SC-071,Newberry County,South Carolina,-1.1,51,-1.08,-0.02
+SC-073,Oconee County,South Carolina,1.95,114,2.22,-0.27
+SC-075,Orangeburg County,South Carolina,-1.36,36,-1.55,0.19
+SC-077,Pickens County,South Carolina,2.28,115,2.39,-0.11
+SC-079,Richland County,South Carolina,-0.99,54,-0.99,-0
+SC-081,Saluda County,South Carolina,-0.98,50,-1.04,0.06
+SC-083,Spartanburg County,South Carolina,1.43,98,1.44,-0.01
+SC-085,Sumter County,South Carolina,-0.69,56,-0.79,0.1
+SC-087,Union County,South Carolina,-1.49,42,-1.5,0.01
+SC-089,Williamsburg County,South Carolina,-1.09,38,-1.26,0.17
+SC-091,York County,South Carolina,-1.49,40,-1.52,0.03
+SD-003,Aurora County,South Dakota,1.88,90,1.5,0.38
+SD-005,Beadle County,South Dakota,3.52,104,2.63,0.89
+SD-007,Bennett County,South Dakota,1.31,74,0.19,1.12
+SD-009,Bon Homme County,South Dakota,1.71,78,1.18,0.53
+SD-011,Brookings County,South Dakota,2.83,97,2.39,0.44
+SD-013,Brown County,South Dakota,2.98,99,1.68,1.3
+SD-015,Brule County,South Dakota,1.3,86,0.95,0.35
+SD-017,Buffalo County,South Dakota,3,102,2.29,0.71
+SD-019,Butte County,South Dakota,-2.5,16,-3.24,0.74
+SD-021,Campbell County,South Dakota,-0.52,50,-1.12,0.6
+SD-023,Charles Mix County,South Dakota,-0.39,53,-0.8,0.41
+SD-025,Clark County,South Dakota,3.81,103,2.59,1.22
+SD-027,Clay County,South Dakota,1.77,77,1.01,0.76
+SD-029,Codington County,South Dakota,3.79,109,2.95,0.84
+SD-031,Corson County,South Dakota,-1.64,27,-2.14,0.5
+SD-033,Custer County,South Dakota,-2.68,14,-4.22,1.54
+SD-035,Davison County,South Dakota,3.01,103,2.47,0.54
+SD-037,Day County,South Dakota,3.73,105,2.51,1.22
+SD-039,Deuel County,South Dakota,3.33,105,2.78,0.55
+SD-041,Dewey County,South Dakota,-0.57,49,-1.07,0.5
+SD-043,Douglas County,South Dakota,-0.43,54,-0.87,0.44
+SD-045,Edmunds County,South Dakota,-0.5,41,-1.54,1.04
+SD-047,Fall River County,South Dakota,-0.47,40,-2.01,1.54
+SD-049,Faulk County,South Dakota,-0.47,43,-1.39,0.92
+SD-051,Grant County,South Dakota,3.44,104,2.62,0.82
+SD-053,Gregory County,South Dakota,-0.53,53,-0.83,0.3
+SD-055,Haakon County,South Dakota,-0.66,46,-1.36,0.7
+SD-057,Hamlin County,South Dakota,3.39,104,2.71,0.68
+SD-059,Hand County,South Dakota,-0.55,48,-1.18,0.63
+SD-061,Hanson County,South Dakota,3.19,105,2.6,0.59
+SD-063,Harding County,South Dakota,-1.54,32,-2.01,0.47
+SD-065,Hughes County,South Dakota,-0.39,54,-0.82,0.43
+SD-067,Hutchinson County,South Dakota,2.06,78,1.42,0.64
+SD-069,Hyde County,South Dakota,-0.44,54,-0.95,0.51
+SD-071,Jackson County,South Dakota,1.22,78,0.24,0.98
+SD-073,Jerauld County,South Dakota,3.16,105,2.59,0.57
+SD-075,Jones County,South Dakota,1.88,92,1.21,0.67
+SD-077,Kingsbury County,South Dakota,3.62,107,2.96,0.66
+SD-079,Lake County,South Dakota,2.97,103,2.55,0.42
+SD-081,Lawrence County,South Dakota,-3.34,9,-4.27,0.93
+SD-083,Lincoln County,South Dakota,1.39,80,0.94,0.45
+SD-085,Lyman County,South Dakota,1.96,87,1.34,0.62
+SD-087,McCook County,South Dakota,2.31,90,1.65,0.66
+SD-089,McPherson County,South Dakota,2.34,89,1.3,1.04
+SD-091,Marshall County,South Dakota,4.07,106,2.83,1.24
+SD-093,Meade County,South Dakota,-1.27,33,-2.36,1.09
+SD-095,Mellette County,South Dakota,1.14,86,0.65,0.49
+SD-097,Miner County,South Dakota,3.84,111,3.23,0.61
+SD-099,Minnehaha County,South Dakota,1.85,88,1.34,0.51
+SD-101,Moody County,South Dakota,2.71,96,2.17,0.54
+SD-102,Oglala Lakota County,South Dakota,-0.64,42,-2.12,1.48
+SD-103,Pennington County,South Dakota,-2.67,12,-3.97,1.3
+SD-105,Perkins County,South Dakota,-0.78,43,-1.51,0.73
+SD-107,Potter County,South Dakota,-0.7,38,-1.47,0.77
+SD-109,Roberts County,South Dakota,4.32,112,3.41,0.91
+SD-111,Sanborn County,South Dakota,3.46,106,2.91,0.55
+SD-115,Spink County,South Dakota,3.03,97,1.92,1.11
+SD-117,Stanley County,South Dakota,2.4,104,1.87,0.53
+SD-119,Sully County,South Dakota,-0.42,49,-0.92,0.5
+SD-121,Todd County,South Dakota,-0.46,44,-1.23,0.77
+SD-123,Tripp County,South Dakota,-0.56,52,-0.99,0.43
+SD-125,Turner County,South Dakota,1.98,86,1.35,0.63
+SD-127,Union County,South Dakota,1.37,71,0.63,0.74
+SD-129,Walworth County,South Dakota,-0.63,47,-1.19,0.56
+SD-135,Yankton County,South Dakota,2.57,90,1.78,0.79
+SD-137,Ziebach County,South Dakota,-0.53,50,-1.3,0.77
+TN-001,Anderson County,Tennessee,-0.14,72,-0,-0.14
+TN-003,Bedford County,Tennessee,-0.3,63,-0.2,-0.1
+TN-005,Benton County,Tennessee,-0.12,73,-0.01,-0.11
+TN-007,Bledsoe County,Tennessee,-0.53,70,-0.38,-0.15
+TN-009,Blount County,Tennessee,-0.7,59,-0.45,-0.25
+TN-011,Bradley County,Tennessee,-0.64,62,-0.38,-0.26
+TN-013,Campbell County,Tennessee,-0.11,69,-0.04,-0.07
+TN-015,Cannon County,Tennessee,-0.09,70,0.07,-0.16
+TN-017,Carroll County,Tennessee,-0.21,77,0.07,-0.28
+TN-019,Carter County,Tennessee,-0.38,55,-0.43,0.05
+TN-021,Cheatham County,Tennessee,2.6,115,2.7,-0.09
+TN-023,Chester County,Tennessee,-0.18,80,0.1,-0.28
+TN-025,Claiborne County,Tennessee,-0.28,60,-0.43,0.15
+TN-027,Clay County,Tennessee,-0.1,73,0.02,-0.12
+TN-029,Cocke County,Tennessee,-0.73,48,-0.73,0
+TN-031,Coffee County,Tennessee,-0.43,65,-0.28,-0.15
+TN-033,Crockett County,Tennessee,-0.27,80,-0.02,-0.25
+TN-035,Cumberland County,Tennessee,-0.09,79,0.2,-0.29
+TN-037,Davidson County,Tennessee,3.47,122,3.46,0.01
+TN-039,Decatur County,Tennessee,-0.16,70,-0.07,-0.09
+TN-041,DeKalb County,Tennessee,0.04,74,0.27,-0.23
+TN-043,Dickson County,Tennessee,3.02,121,3.08,-0.06
+TN-045,Dyer County,Tennessee,-0.31,67,-0.29,-0.02
+TN-047,Fayette County,Tennessee,-0.26,77,0.09,-0.35
+TN-049,Fentress County,Tennessee,4,129,4.14,-0.14
+TN-051,Franklin County,Tennessee,-0.59,63,-0.32,-0.27
+TN-053,Gibson County,Tennessee,-0.24,74,-0,-0.24
+TN-055,Giles County,Tennessee,-0.32,64,-0.11,-0.21
+TN-057,Grainger County,Tennessee,-0.47,56,-0.55,0.08
+TN-059,Greene County,Tennessee,-0.66,49,-0.72,0.06
+TN-061,Grundy County,Tennessee,-0.54,65,-0.26,-0.28
+TN-063,Hamblen County,Tennessee,-0.47,61,-0.46,-0.01
+TN-065,Hamilton County,Tennessee,-0.75,59,-0.46,-0.29
+TN-067,Hancock County,Tennessee,-0.25,70,-0.17,-0.08
+TN-069,Hardeman County,Tennessee,-0.22,78,0.07,-0.29
+TN-071,Hardin County,Tennessee,4.57,129,4.74,-0.17
+TN-073,Hawkins County,Tennessee,-0.32,67,-0.16,-0.16
+TN-075,Haywood County,Tennessee,-0.25,81,0.03,-0.28
+TN-077,Henderson County,Tennessee,-0.2,75,0.06,-0.26
+TN-079,Henry County,Tennessee,-0.11,74,0.12,-0.23
+TN-081,Hickman County,Tennessee,-0.01,76,0.16,-0.17
+TN-083,Houston County,Tennessee,-0.15,72,-0,-0.15
+TN-085,Humphreys County,Tennessee,-0.08,72,-0.01,-0.07
+TN-087,Jackson County,Tennessee,-0.09,78,0.12,-0.21
+TN-089,Jefferson County,Tennessee,-0.59,57,-0.67,0.08
+TN-091,Johnson County,Tennessee,-0.43,58,-0.43,-0
+TN-093,Knox County,Tennessee,-0.48,55,-0.38,-0.11
+TN-095,Lake County,Tennessee,-0.01,73,0.02,-0.03
+TN-097,Lauderdale County,Tennessee,-0.34,70,-0.18,-0.16
+TN-099,Lawrence County,Tennessee,-0.18,71,-0.11,-0.07
+TN-101,Lewis County,Tennessee,4.57,130,4.55,0.02
+TN-103,Lincoln County,Tennessee,-0.42,58,-0.3,-0.12
+TN-105,Loudon County,Tennessee,-0.41,69,-0.19,-0.22
+TN-107,McMinn County,Tennessee,-0.6,63,-0.36,-0.24
+TN-109,McNairy County,Tennessee,3.25,127,3.52,-0.27
+TN-111,Macon County,Tennessee,-0.05,80,0.14,-0.19
+TN-113,Madison County,Tennessee,-0.19,80,0.09,-0.28
+TN-115,Marion County,Tennessee,-0.73,54,-0.44,-0.29
+TN-117,Marshall County,Tennessee,-0.21,70,-0.07,-0.14
+TN-119,Maury County,Tennessee,4.88,130,5,-0.12
+TN-121,Meigs County,Tennessee,-0.57,70,-0.26,-0.31
+TN-123,Monroe County,Tennessee,-0.71,63,-0.37,-0.34
+TN-125,Montgomery County,Tennessee,2.46,109,2.52,-0.06
+TN-127,Moore County,Tennessee,-0.41,60,-0.32,-0.09
+TN-129,Morgan County,Tennessee,4.22,130,4.5,-0.28
+TN-131,Obion County,Tennessee,-0.12,72,0.03,-0.15
+TN-133,Overton County,Tennessee,-0.08,72,0.07,-0.15
+TN-135,Perry County,Tennessee,-0.11,67,-0.07,-0.04
+TN-137,Pickett County,Tennessee,-0.01,78,0.05,-0.06
+TN-139,Polk County,Tennessee,-0.68,62,-0.42,-0.26
+TN-141,Putnam County,Tennessee,-0.03,78,0.21,-0.24
+TN-143,Rhea County,Tennessee,-0.51,73,-0.29,-0.22
+TN-145,Roane County,Tennessee,-0.23,74,-0.01,-0.22
+TN-147,Robertson County,Tennessee,-0.04,75,0.1,-0.14
+TN-149,Rutherford County,Tennessee,0.02,70,0.06,-0.04
+TN-151,Scott County,Tennessee,4.13,127,4.25,-0.12
+TN-153,Sequatchie County,Tennessee,-0.6,61,-0.39,-0.21
+TN-155,Sevier County,Tennessee,-0.77,49,-0.72,-0.05
+TN-157,Shelby County,Tennessee,-0.12,79,0.1,-0.22
+TN-159,Smith County,Tennessee,-0.04,83,0.23,-0.27
+TN-161,Stewart County,Tennessee,-0.12,70,0.05,-0.17
+TN-163,Sullivan County,Tennessee,-0.35,57,-0.53,0.18
+TN-165,Sumner County,Tennessee,2.62,112,2.75,-0.13
+TN-167,Tipton County,Tennessee,-0.27,72,-0.09,-0.18
+TN-169,Trousdale County,Tennessee,2.65,116,2.82,-0.17
+TN-171,Unicoi County,Tennessee,-0.43,54,-0.43,-0
+TN-173,Union County,Tennessee,-0.33,60,-0.45,0.12
+TN-175,Van Buren County,Tennessee,-0.43,66,-0.3,-0.13
+TN-177,Warren County,Tennessee,-0.36,67,-0.2,-0.16
+TN-179,Washington County,Tennessee,-0.37,54,-0.51,0.14
+TN-181,Wayne County,Tennessee,-0.16,70,-0.18,0.02
+TN-183,Weakley County,Tennessee,-0.25,79,0.05,-0.3
+TN-185,White County,Tennessee,-0.03,75,0.23,-0.26
+TN-187,Williamson County,Tennessee,0.04,76,0.14,-0.1
+TN-189,Wilson County,Tennessee,-0.02,75,0.07,-0.09
+TX-001,Anderson County,Texas,2.87,111,2.74,0.13
+TX-003,Andrews County,Texas,4.47,127,4.62,-0.15
+TX-005,Angelina County,Texas,3.47,125,3.48,-0.01
+TX-007,Aransas County,Texas,2.75,113,2.76,-0.01
+TX-009,Archer County,Texas,3.38,124,3.54,-0.16
+TX-011,Armstrong County,Texas,3.44,122,3.34,0.1
+TX-013,Atascosa County,Texas,3.64,124,3.92,-0.28
+TX-015,Austin County,Texas,0.17,72,0.2,-0.03
+TX-017,Bailey County,Texas,8.06,130,7.98,0.08
+TX-019,Bandera County,Texas,3.92,126,4.02,-0.1
+TX-021,Bastrop County,Texas,0.19,76,0.23,-0.04
+TX-023,Baylor County,Texas,3.12,121,3.27,-0.15
+TX-025,Bee County,Texas,2.82,118,2.86,-0.04
+TX-027,Bell County,Texas,4.23,127,4.12,0.11
+TX-029,Bexar County,Texas,4.34,126,4.6,-0.26
+TX-031,Blanco County,Texas,4.2,130,4.35,-0.15
+TX-033,Borden County,Texas,5.46,129,5.38,0.08
+TX-035,Bosque County,Texas,4.83,129,4.87,-0.04
+TX-037,Bowie County,Texas,-0.38,65,-0.31,-0.07
+TX-039,Brazoria County,Texas,-0.79,52,-0.7,-0.09
+TX-041,Brazos County,Texas,3.53,124,3.53,-0
+TX-043,Brewster County,Texas,-0.28,81,0.11,-0.39
+TX-045,Briscoe County,Texas,6.05,131,5.79,0.26
+TX-047,Brooks County,Texas,-1.01,62,-0.75,-0.26
+TX-049,Brown County,Texas,4.27,127,4.4,-0.13
+TX-051,Burleson County,Texas,4,125,3.91,0.09
+TX-053,Burnet County,Texas,3.56,125,3.58,-0.02
+TX-055,Caldwell County,Texas,3.97,123,3.98,-0.01
+TX-057,Calhoun County,Texas,2.62,119,2.73,-0.11
+TX-059,Callahan County,Texas,4.33,128,4.49,-0.16
+TX-061,Cameron County,Texas,-1.55,44,-1.27,-0.28
+TX-063,Camp County,Texas,-0.31,64,-0.24,-0.07
+TX-065,Carson County,Texas,3.44,122,3.34,0.1
+TX-067,Cass County,Texas,-0.32,66,-0.36,0.04
+TX-069,Castro County,Texas,6.99,130,6.62,0.37
+TX-071,Chambers County,Texas,-0.97,47,-0.84,-0.13
+TX-073,Cherokee County,Texas,2.49,110,2.44,0.05
+TX-075,Childress County,Texas,4.7,121,4.45,0.25
+TX-077,Clay County,Texas,4.98,130,5.18,-0.2
+TX-079,Cochran County,Texas,6.46,130,6.43,0.03
+TX-081,Coke County,Texas,3.22,124,3.5,-0.28
+TX-083,Coleman County,Texas,3.92,126,4.09,-0.17
+TX-085,Collin County,Texas,2.99,119,2.98,0.01
+TX-087,Collingsworth County,Texas,3.31,118,3.11,0.2
+TX-089,Colorado County,Texas,3.8,126,3.83,-0.03
+TX-091,Comal County,Texas,3.97,123,4.3,-0.33
+TX-093,Comanche County,Texas,5.37,130,5.59,-0.22
+TX-095,Concho County,Texas,2.84,119,3.01,-0.17
+TX-097,Cooke County,Texas,3.78,128,3.6,0.18
+TX-099,Coryell County,Texas,5.05,130,5.09,-0.04
+TX-101,Cottle County,Texas,4.43,122,4.24,0.19
+TX-103,Crane County,Texas,4.22,126,4.57,-0.35
+TX-105,Crockett County,Texas,4.72,128,4.96,-0.24
+TX-107,Crosby County,Texas,4.99,124,4.8,0.19
+TX-109,Culberson County,Texas,3.7,123,3.92,-0.22
+TX-111,Dallam County,Texas,3.04,120,2.85,0.19
+TX-113,Dallas County,Texas,3.51,121,3.42,0.09
+TX-115,Dawson County,Texas,4.64,125,4.48,0.16
+TX-117,Deaf Smith County,Texas,6.09,129,5.92,0.17
+TX-119,Delta County,Texas,-0.7,61,-0.5,-0.2
+TX-121,Denton County,Texas,4.92,128,4.77,0.15
+TX-123,DeWitt County,Texas,3.15,120,3.02,0.13
+TX-125,Dickens County,Texas,5.95,129,5.75,0.2
+TX-127,Dimmit County,Texas,3.01,120,3.47,-0.46
+TX-129,Donley County,Texas,2.73,112,2.29,0.44
+TX-131,Duval County,Texas,0.03,86,0.31,-0.28
+TX-133,Eastland County,Texas,3.58,121,3.7,-0.12
+TX-135,Ector County,Texas,3.49,125,3.73,-0.24
+TX-137,Edwards County,Texas,5.04,130,5.14,-0.1
+TX-139,Ellis County,Texas,3.15,119,3.16,-0.01
+TX-141,El Paso County,Texas,2.99,119,3.22,-0.23
+TX-143,Erath County,Texas,3.95,124,4.04,-0.09
+TX-145,Falls County,Texas,0.23,70,0.16,0.07
+TX-147,Fannin County,Texas,2.49,113,2.54,-0.05
+TX-149,Fayette County,Texas,3.77,124,3.83,-0.06
+TX-151,Fisher County,Texas,2.92,119,3.23,-0.31
+TX-153,Floyd County,Texas,5.25,122,4.97,0.28
+TX-155,Foard County,Texas,2.78,120,2.74,0.04
+TX-157,Fort Bend County,Texas,2.91,118,2.86,0.05
+TX-159,Franklin County,Texas,-1.06,54,-0.91,-0.15
+TX-161,Freestone County,Texas,0.07,68,0.03,0.04
+TX-163,Frio County,Texas,4.1,126,4.39,-0.29
+TX-165,Gaines County,Texas,5.58,130,5.5,0.08
+TX-167,Galveston County,Texas,-0.64,55,-0.67,0.03
+TX-169,Garza County,Texas,6.15,131,6.16,-0.01
+TX-171,Gillespie County,Texas,2.83,120,2.94,-0.11
+TX-173,Glasscock County,Texas,3.44,124,3.63,-0.19
+TX-175,Goliad County,Texas,2.9,118,2.88,0.02
+TX-177,Gonzales County,Texas,3.39,118,3.37,0.02
+TX-179,Gray County,Texas,2.83,111,2.38,0.45
+TX-181,Grayson County,Texas,3.8,124,3.6,0.2
+TX-183,Gregg County,Texas,-0.44,58,-0.48,0.04
+TX-185,Grimes County,Texas,2.1,107,2.15,-0.05
+TX-187,Guadalupe County,Texas,4.05,124,4.24,-0.19
+TX-189,Hale County,Texas,5.99,129,5.71,0.28
+TX-191,Hall County,Texas,4.47,122,4.05,0.42
+TX-193,Hamilton County,Texas,5.94,130,6.04,-0.1
+TX-195,Hansford County,Texas,2.92,116,2.85,0.07
+TX-197,Hardeman County,Texas,2.74,115,2.53,0.21
+TX-199,Hardin County,Texas,0.43,70,0.46,-0.03
+TX-201,Harris County,Texas,1.61,100,1.58,0.03
+TX-203,Harrison County,Texas,-0.32,66,-0.41,0.09
+TX-205,Hartley County,Texas,2.56,115,2.47,0.09
+TX-207,Haskell County,Texas,3.18,120,3.45,-0.27
+TX-209,Hays County,Texas,3.98,124,4.17,-0.19
+TX-211,Hemphill County,Texas,3.21,117,2.93,0.28
+TX-213,Henderson County,Texas,-0.15,63,-0.24,0.09
+TX-215,Hidalgo County,Texas,-1.5,48,-1,-0.5
+TX-217,Hill County,Texas,3.88,127,3.87,0.01
+TX-219,Hockley County,Texas,6.21,130,6.03,0.18
+TX-221,Hood County,Texas,0.22,72,0.3,-0.08
+TX-223,Hopkins County,Texas,-0.72,59,-0.59,-0.13
+TX-225,Houston County,Texas,2.7,114,2.56,0.14
+TX-227,Howard County,Texas,4.39,126,4.41,-0.02
+TX-229,Hudspeth County,Texas,3.78,125,3.93,-0.15
+TX-231,Hunt County,Texas,1.6,97,1.68,-0.08
+TX-233,Hutchinson County,Texas,3.57,124,3.51,0.06
+TX-235,Irion County,Texas,4,125,4.24,-0.24
+TX-237,Jack County,Texas,3.31,123,3.44,-0.13
+TX-239,Jackson County,Texas,3.86,128,3.88,-0.02
+TX-241,Jasper County,Texas,-0.88,52,-0.66,-0.22
+TX-243,Jeff Davis County,Texas,4.81,127,5.04,-0.23
+TX-245,Jefferson County,Texas,0.46,76,0.73,-0.27
+TX-247,Jim Hogg County,Texas,-0.44,79,-0.14,-0.3
+TX-249,Jim Wells County,Texas,-0.79,66,-0.53,-0.26
+TX-251,Johnson County,Texas,4.59,128,4.6,-0.01
+TX-253,Jones County,Texas,2.59,116,2.9,-0.31
+TX-255,Karnes County,Texas,3.07,119,3.19,-0.12
+TX-257,Kaufman County,Texas,2.09,100,1.97,0.12
+TX-259,Kendall County,Texas,0.13,80,0.39,-0.26
+TX-261,Kenedy County,Texas,-1.15,54,-1.05,-0.1
+TX-263,Kent County,Texas,6.52,131,6.48,0.04
+TX-265,Kerr County,Texas,2.83,120,2.91,-0.08
+TX-267,Kimble County,Texas,1.57,103,1.73,-0.16
+TX-269,King County,Texas,4.3,126,4.35,-0.05
+TX-271,Kinney County,Texas,4.23,127,4.33,-0.1
+TX-273,Kleberg County,Texas,-0.8,65,-0.78,-0.02
+TX-275,Knox County,Texas,2.83,118,3.06,-0.23
+TX-277,Lamar County,Texas,1.36,95,1.57,-0.21
+TX-279,Lamb County,Texas,6.91,130,6.74,0.17
+TX-281,Lampasas County,Texas,4.07,126,4.09,-0.02
+TX-283,La Salle County,Texas,4.58,127,4.91,-0.33
+TX-285,Lavaca County,Texas,4.07,126,3.97,0.1
+TX-287,Lee County,Texas,3.82,124,3.71,0.11
+TX-289,Leon County,Texas,2.13,107,2.13,-0
+TX-291,Liberty County,Texas,-0.79,50,-0.66,-0.13
+TX-293,Limestone County,Texas,0.2,73,0.39,-0.19
+TX-295,Lipscomb County,Texas,3.56,122,3.42,0.14
+TX-297,Live Oak County,Texas,2.38,112,2.58,-0.2
+TX-299,Llano County,Texas,3.01,119,3.09,-0.08
+TX-301,Loving County,Texas,3.04,121,3.39,-0.35
+TX-303,Lubbock County,Texas,5.05,126,4.98,0.07
+TX-305,Lynn County,Texas,5.98,130,5.95,0.03
+TX-307,McCulloch County,Texas,2.41,112,2.54,-0.13
+TX-309,McLennan County,Texas,4.87,130,4.89,-0.02
+TX-311,McMullen County,Texas,3.98,125,4.34,-0.36
+TX-313,Madison County,Texas,2.48,108,2.34,0.14
+TX-315,Marion County,Texas,-0.28,66,-0.4,0.12
+TX-317,Martin County,Texas,3.44,120,3.52,-0.08
+TX-319,Mason County,Texas,2.65,115,2.81,-0.16
+TX-321,Matagorda County,Texas,-0.65,56,-0.55,-0.1
+TX-323,Maverick County,Texas,4.05,127,4.37,-0.32
+TX-325,Medina County,Texas,4.17,128,4.39,-0.22
+TX-327,Menard County,Texas,1.56,102,1.75,-0.19
+TX-329,Midland County,Texas,2.42,121,2.68,-0.26
+TX-331,Milam County,Texas,4.41,130,4.39,0.02
+TX-333,Mills County,Texas,4.59,130,4.75,-0.16
+TX-335,Mitchell County,Texas,3.84,127,4.08,-0.24
+TX-337,Montague County,Texas,4.46,127,4.45,0.01
+TX-339,Montgomery County,Texas,1.9,111,2.04,-0.14
+TX-341,Moore County,Texas,2.44,113,2.23,0.21
+TX-343,Morris County,Texas,-0.35,65,-0.25,-0.1
+TX-345,Motley County,Texas,5.63,127,5.32,0.31
+TX-347,Nacogdoches County,Texas,3.28,119,3.23,0.05
+TX-349,Navarro County,Texas,0.27,74,0.3,-0.03
+TX-351,Newton County,Texas,-0.95,54,-0.68,-0.27
+TX-353,Nolan County,Texas,2.76,117,3.12,-0.36
+TX-355,Nueces County,Texas,-0.77,63,-0.68,-0.09
+TX-357,Ochiltree County,Texas,3.48,117,3.33,0.15
+TX-359,Oldham County,Texas,2.94,121,2.85,0.09
+TX-361,Orange County,Texas,-0.87,48,-0.5,-0.37
+TX-363,Palo Pinto County,Texas,2.42,108,2.49,-0.07
+TX-365,Panola County,Texas,-0.3,61,-0.41,0.11
+TX-367,Parker County,Texas,3.5,124,3.4,0.1
+TX-369,Parmer County,Texas,7.88,130,7.65,0.23
+TX-371,Pecos County,Texas,4.53,127,4.86,-0.33
+TX-373,Polk County,Texas,2.72,117,2.7,0.02
+TX-375,Potter County,Texas,3.18,122,3.13,0.05
+TX-377,Presidio County,Texas,3.88,123,4.21,-0.33
+TX-379,Rains County,Texas,-0.33,64,-0.25,-0.08
+TX-381,Randall County,Texas,4.61,128,4.47,0.14
+TX-383,Reagan County,Texas,4.12,127,4.4,-0.28
+TX-385,Real County,Texas,3.41,122,3.45,-0.03
+TX-387,Red River County,Texas,0.66,79,0.64,0.02
+TX-389,Reeves County,Texas,3.15,124,3.57,-0.42
+TX-391,Refugio County,Texas,2.06,102,2.02,0.04
+TX-393,Roberts County,Texas,2.6,110,2.3,0.3
+TX-395,Robertson County,Texas,4.32,130,4.33,-0.01
+TX-397,Rockwall County,Texas,2.03,103,2.06,-0.03
+TX-399,Runnels County,Texas,3.52,121,3.66,-0.14
+TX-401,Rusk County,Texas,-0.41,62,-0.52,0.11
+TX-403,Sabine County,Texas,-0.55,53,-0.44,-0.11
+TX-405,San Augustine County,Texas,-0.5,52,-0.49,-0.01
+TX-407,San Jacinto County,Texas,-0.61,49,-0.64,0.03
+TX-409,San Patricio County,Texas,1.57,100,1.63,-0.06
+TX-411,San Saba County,Texas,3.2,123,3.22,-0.02
+TX-413,Schleicher County,Texas,3.75,125,3.93,-0.18
+TX-415,Scurry County,Texas,5.19,129,5.1,0.09
+TX-417,Shackelford County,Texas,4.03,123,4.12,-0.09
+TX-419,Shelby County,Texas,-0.43,52,-0.54,0.11
+TX-421,Sherman County,Texas,2.82,118,2.69,0.13
+TX-423,Smith County,Texas,-0.41,62,-0.39,-0.02
+TX-425,Somervell County,Texas,0.16,71,0.26,-0.1
+TX-427,Starr County,Texas,-0.53,71,-0.25,-0.28
+TX-429,Stephens County,Texas,3.64,123,3.76,-0.12
+TX-431,Sterling County,Texas,3.2,123,3.46,-0.26
+TX-433,Stonewall County,Texas,4.19,130,4.46,-0.27
+TX-435,Sutton County,Texas,3.97,129,4.13,-0.16
+TX-437,Swisher County,Texas,6.1,128,5.81,0.29
+TX-439,Tarrant County,Texas,4.36,126,4.26,0.1
+TX-441,Taylor County,Texas,3.32,122,3.6,-0.28
+TX-443,Terrell County,Texas,4.96,130,5.11,-0.15
+TX-445,Terry County,Texas,6.47,130,6.41,0.06
+TX-447,Throckmorton County,Texas,5.08,130,5.34,-0.26
+TX-449,Titus County,Texas,-0.53,60,-0.41,-0.12
+TX-451,Tom Green County,Texas,3.41,123,3.63,-0.22
+TX-453,Travis County,Texas,3.97,126,4.03,-0.06
+TX-455,Trinity County,Texas,2.72,116,2.61,0.11
+TX-457,Tyler County,Texas,-0.76,51,-0.7,-0.06
+TX-459,Upshur County,Texas,-0.39,64,-0.34,-0.05
+TX-461,Upton County,Texas,4.21,126,4.51,-0.3
+TX-463,Uvalde County,Texas,2.68,114,2.79,-0.11
+TX-465,Val Verde County,Texas,5.36,130,5.45,-0.09
+TX-467,Van Zandt County,Texas,-0.2,61,-0.22,0.02
+TX-469,Victoria County,Texas,4.28,128,4.2,0.08
+TX-471,Walker County,Texas,1.91,102,1.87,0.04
+TX-473,Waller County,Texas,2.34,110,2.46,-0.12
+TX-475,Ward County,Texas,3.59,126,3.89,-0.3
+TX-477,Washington County,Texas,2.87,112,2.79,0.08
+TX-479,Webb County,Texas,0.06,86,0.41,-0.35
+TX-481,Wharton County,Texas,4.63,128,4.53,0.1
+TX-483,Wheeler County,Texas,3.09,117,2.78,0.31
+TX-485,Wichita County,Texas,2.84,117,2.96,-0.12
+TX-487,Wilbarger County,Texas,2.45,113,2.4,0.05
+TX-489,Willacy County,Texas,-1.58,44,-1.2,-0.38
+TX-491,Williamson County,Texas,4.38,128,4.33,0.05
+TX-493,Wilson County,Texas,3.32,118,3.46,-0.14
+TX-495,Winkler County,Texas,4.06,128,4.4,-0.34
+TX-497,Wise County,Texas,0.17,70,0.08,0.09
+TX-499,Wood County,Texas,-0.19,60,-0.18,-0.01
+TX-501,Yoakum County,Texas,5.87,130,5.8,0.07
+TX-503,Young County,Texas,3.94,128,4.09,-0.15
+TX-505,Zapata County,Texas,0.05,87,0.4,-0.35
+TX-507,Zavala County,Texas,3.69,125,4.09,-0.4
+UT-001,Beaver County,Utah,4.64,127,4.34,0.3
+UT-003,Box Elder County,Utah,3.22,119,3.25,-0.03
+UT-005,Cache County,Utah,3.65,120,3.42,0.23
+UT-007,Carbon County,Utah,5.02,127,4.86,0.16
+UT-009,Daggett County,Utah,2.9,119,2.76,0.14
+UT-011,Davis County,Utah,2.3,112,2.15,0.15
+UT-013,Duchesne County,Utah,4.37,126,4,0.37
+UT-015,Emery County,Utah,2.66,116,2.47,0.19
+UT-017,Garfield County,Utah,4.44,128,4.32,0.12
+UT-019,Grand County,Utah,2.68,105,1.92,0.76
+UT-021,Iron County,Utah,5.26,129,4.94,0.32
+UT-023,Juab County,Utah,2.39,105,2.06,0.34
+UT-025,Kane County,Utah,5.49,129,5.38,0.11
+UT-027,Millard County,Utah,2.75,116,2.57,0.18
+UT-029,Morgan County,Utah,2.46,111,2.08,0.38
+UT-031,Piute County,Utah,3.29,118,3.05,0.24
+UT-033,Rich County,Utah,3.52,114,3.01,0.51
+UT-035,Salt Lake County,Utah,2.73,110,2.46,0.27
+UT-037,San Juan County,Utah,3.13,114,2.7,0.43
+UT-039,Sanpete County,Utah,2.68,111,2.43,0.25
+UT-041,Sevier County,Utah,2.13,105,1.89,0.24
+UT-043,Summit County,Utah,2.62,110,2.12,0.5
+UT-045,Tooele County,Utah,2.61,112,2.32,0.29
+UT-047,Uintah County,Utah,3.83,126,3.46,0.37
+UT-049,Utah County,Utah,3.15,112,2.84,0.31
+UT-051,Wasatch County,Utah,3.16,117,3.03,0.13
+UT-053,Washington County,Utah,6.62,131,6.42,0.2
+UT-055,Wayne County,Utah,2.23,108,2.02,0.21
+UT-057,Weber County,Utah,2.93,117,2.69,0.24
+VT-001,Addison County,Vermont,1.67,102,2.16,-0.49
+VT-003,Bennington County,Vermont,1.37,106,1.8,-0.43
+VT-005,Caledonia County,Vermont,-0.49,67,-0.07,-0.42
+VT-007,Chittenden County,Vermont,2.92,116,3.17,-0.25
+VT-009,Essex County,Vermont,0.98,95,1.37,-0.39
+VT-011,Franklin County,Vermont,-0.67,56,-0.31,-0.36
+VT-013,Grand Isle County,Vermont,1.66,98,2.08,-0.42
+VT-015,Lamoille County,Vermont,0.57,83,0.87,-0.3
+VT-017,Orange County,Vermont,1.25,96,1.62,-0.37
+VT-019,Orleans County,Vermont,1.65,105,2.1,-0.45
+VT-021,Rutland County,Vermont,1.85,106,2.25,-0.4
+VT-023,Washington County,Vermont,1.54,102,1.88,-0.34
+VT-025,Windham County,Vermont,1.31,101,1.65,-0.34
+VT-027,Windsor County,Vermont,0.38,86,0.82,-0.44
+VA-001,Accomack County,Virginia,3.92,129,4.19,-0.27
+VA-003,Albemarle County,Virginia,0.52,82,0.55,-0.03
+VA-005,Alleghany County,Virginia,-0.01,60,-0.15,0.14
+VA-007,Amelia County,Virginia,-0.3,69,-0.05,-0.25
+VA-009,Amherst County,Virginia,-0.01,77,0.16,-0.17
+VA-011,Appomattox County,Virginia,-0.32,63,-0.27,-0.05
+VA-013,Arlington County,Virginia,2.01,114,2.12,-0.11
+VA-015,Augusta County,Virginia,-0.14,59,-0.31,0.17
+VA-017,Bath County,Virginia,-0.16,57,-0.28,0.12
+VA-019,Bedford County,Virginia,-0.07,69,0.02,-0.09
+VA-021,Bland County,Virginia,4.62,128,4.04,0.58
+VA-023,Botetourt County,Virginia,-0.19,62,-0.22,0.03
+VA-025,Brunswick County,Virginia,-0.32,71,0,-0.32
+VA-027,Buchanan County,Virginia,3.24,121,3.29,-0.05
+VA-029,Buckingham County,Virginia,-0.12,71,0.06,-0.18
+VA-031,Campbell County,Virginia,-0.13,69,-0.02,-0.11
+VA-033,Caroline County,Virginia,-0.17,72,-0.02,-0.15
+VA-035,Carroll County,Virginia,-0.19,57,-0.32,0.13
+VA-036,Charles City County,Virginia,0,70,0.12,-0.12
+VA-037,Charlotte County,Virginia,-0.18,66,-0.06,-0.12
+VA-041,Chesterfield County,Virginia,-0.22,71,0.04,-0.26
+VA-043,Clarke County,Virginia,-0.04,81,0.23,-0.27
+VA-045,Craig County,Virginia,4.03,126,3.84,0.19
+VA-047,Culpeper County,Virginia,0.41,87,0.56,-0.15
+VA-049,Cumberland County,Virginia,-0.24,70,-0.05,-0.19
+VA-051,Dickenson County,Virginia,-0.06,64,-0.05,-0.01
+VA-053,Dinwiddie County,Virginia,-0.39,70,-0.07,-0.32
+VA-057,Essex County,Virginia,-0.19,72,0.07,-0.26
+VA-059,Fairfax County,Virginia,0.78,94,0.94,-0.16
+VA-061,Fauquier County,Virginia,-0.04,84,0.15,-0.19
+VA-063,Floyd County,Virginia,0.27,75,0.35,-0.08
+VA-065,Fluvanna County,Virginia,2.89,121,2.97,-0.08
+VA-067,Franklin County,Virginia,-0.09,66,-0.06,-0.03
+VA-069,Frederick County,Virginia,-0.09,76,0.24,-0.33
+VA-071,Giles County,Virginia,4.05,124,3.63,0.42
+VA-073,Gloucester County,Virginia,-0.13,70,-0,-0.13
+VA-075,Goochland County,Virginia,-0.17,70,-0.02,-0.15
+VA-077,Grayson County,Virginia,-0.09,68,-0.13,0.04
+VA-079,Greene County,Virginia,0.51,80,0.55,-0.04
+VA-081,Greensville County,Virginia,-0.32,69,-0.04,-0.28
+VA-083,Halifax County,Virginia,-0.14,65,-0.01,-0.13
+VA-085,Hanover County,Virginia,-0.32,72,-0.02,-0.3
+VA-087,Henrico County,Virginia,-0.17,75,0.15,-0.32
+VA-089,Henry County,Virginia,-0.44,60,-0.38,-0.06
+VA-091,Highland County,Virginia,-0.26,53,-0.41,0.15
+VA-093,Isle of Wight County,Virginia,-0.17,63,-0.22,0.05
+VA-095,James City County,Virginia,-0.13,74,0.05,-0.18
+VA-097,King and Queen County,Virginia,-0.18,76,0.15,-0.33
+VA-099,King George County,Virginia,-0.04,77,0.1,-0.14
+VA-101,King William County,Virginia,-0.26,73,0.12,-0.38
+VA-103,Lancaster County,Virginia,-0.1,74,0.17,-0.27
+VA-105,Lee County,Virginia,-0.18,70,-0.02,-0.16
+VA-107,Loudoun County,Virginia,0.52,82,0.64,-0.12
+VA-109,Louisa County,Virginia,-0.01,71,0.09,-0.1
+VA-111,Lunenburg County,Virginia,-0.12,69,0.03,-0.15
+VA-113,Madison County,Virginia,-0.06,77,0.06,-0.12
+VA-115,Mathews County,Virginia,-0.08,72,0.05,-0.13
+VA-117,Mecklenburg County,Virginia,-0.24,68,0.06,-0.3
+VA-119,Middlesex County,Virginia,-0.09,73,0.11,-0.2
+VA-121,Montgomery County,Virginia,0.05,61,-0.17,0.22
+VA-125,Nelson County,Virginia,1.11,95,1.21,-0.1
+VA-127,New Kent County,Virginia,-0.1,77,0.27,-0.37
+VA-131,Northampton County,Virginia,3.58,127,3.66,-0.08
+VA-133,Northumberland County,Virginia,-0.14,77,0.21,-0.35
+VA-135,Nottoway County,Virginia,-0.3,72,0.01,-0.31
+VA-137,Orange County,Virginia,0.51,86,0.56,-0.05
+VA-139,Page County,Virginia,-0.13,71,-0.03,-0.1
+VA-141,Patrick County,Virginia,-0.22,63,-0.15,-0.07
+VA-143,Pittsylvania County,Virginia,-0.24,63,-0.15,-0.09
+VA-145,Powhatan County,Virginia,-0.21,71,0.04,-0.25
+VA-147,Prince Edward County,Virginia,-0.27,63,-0.16,-0.11
+VA-149,Prince George County,Virginia,-0.07,68,-0,-0.07
+VA-153,Prince William County,Virginia,1.2,102,1.27,-0.07
+VA-155,Pulaski County,Virginia,0.02,59,-0.43,0.45
+VA-157,Rappahannock County,Virginia,-0.02,77,0.17,-0.19
+VA-159,Richmond County,Virginia,-0.17,70,0.13,-0.3
+VA-161,Roanoke County,Virginia,-0.13,60,-0.13,-0
+VA-163,Rockbridge County,Virginia,0.37,70,0.33,0.04
+VA-165,Rockingham County,Virginia,-0.16,58,-0.37,0.21
+VA-167,Russell County,Virginia,-0.07,65,-0.15,0.08
+VA-169,Scott County,Virginia,-0.31,61,-0.32,0.01
+VA-171,Shenandoah County,Virginia,-0.1,67,0.02,-0.12
+VA-173,Smyth County,Virginia,3.07,123,2.94,0.13
+VA-175,Southampton County,Virginia,-0.27,64,-0.11,-0.16
+VA-177,Spotsylvania County,Virginia,-0.09,77,-0,-0.09
+VA-179,Stafford County,Virginia,-0.09,75,-0.11,0.02
+VA-181,Surry County,Virginia,-0.14,68,-0.13,-0.01
+VA-183,Sussex County,Virginia,-0.26,69,-0.04,-0.22
+VA-185,Tazewell County,Virginia,3.98,128,3.75,0.23
+VA-187,Warren County,Virginia,-0.08,72,0.12,-0.2
+VA-191,Washington County,Virginia,-0.17,65,-0.12,-0.05
+VA-193,Westmoreland County,Virginia,-0.14,77,0.19,-0.33
+VA-195,Wise County,Virginia,-0.25,64,-0.29,0.04
+VA-197,Wythe County,Virginia,-0.04,59,-0.42,0.38
+VA-199,York County,Virginia,-0.18,65,-0.07,-0.11
+VA-510,Alexandria City,Virginia,2.16,116,2.38,-0.22
+VA-520,Bristol City,Virginia,-0.3,61,-0.38,0.08
+VA-530,Buena Vista City,Virginia,-0.02,71,0.07,-0.09
+VA-540,Charlottesville City,Virginia,1.15,99,1.25,-0.1
+VA-550,Chesapeake City,Virginia,-0.42,61,-0.43,0.01
+VA-570,Colonial Heights City,Virginia,-0.14,70,0.03,-0.17
+VA-580,Covington City,Virginia,-0.04,58,-0.24,0.2
+VA-590,Danville City,Virginia,-0.5,60,-0.32,-0.18
+VA-595,Emporia City,Virginia,-0.29,70,-0.02,-0.27
+VA-600,Fairfax City,Virginia,0.71,92,0.79,-0.08
+VA-610,Falls Church City,Virginia,0.67,89,0.81,-0.14
+VA-620,Franklin City,Virginia,-0.25,60,-0.13,-0.12
+VA-630,Fredericksburg City,Virginia,-0.16,71,-0.21,0.05
+VA-640,Galax City,Virginia,-0.42,50,-0.65,0.23
+VA-650,Hampton City,Virginia,-0.28,65,-0.21,-0.07
+VA-660,Harrisonburg City,Virginia,-0.24,52,-0.52,0.28
+VA-670,Hopewell City,Virginia,-0.04,66,0.04,-0.08
+VA-680,Lynchburg City,Virginia,1.14,94,1.2,-0.06
+VA-683,Manassas City,Virginia,0.77,98,0.94,-0.17
+VA-685,Manassas Park City,Virginia,0.58,93,0.75,-0.17
+VA-690,Martinsville City,Virginia,-0.49,57,-0.44,-0.05
+VA-700,Newport News City,Virginia,-0.22,64,-0.2,-0.02
+VA-710,Norfolk City,Virginia,-0.4,60,-0.34,-0.06
+VA-720,Norton City,Virginia,-0.31,60,-0.43,0.12
+VA-730,Petersburg City,Virginia,-0.16,69,0.01,-0.17
+VA-735,Poquoson City,Virginia,-0.25,64,-0.22,-0.03
+VA-740,Portsmouth City,Virginia,-0.39,59,-0.44,0.05
+VA-750,Radford City,Virginia,0.01,60,-0.37,0.38
+VA-760,Richmond City,Virginia,-0.2,76,0.13,-0.33
+VA-770,Roanoke City,Virginia,-0.23,62,-0.11,-0.12
+VA-775,Salem City,Virginia,-0.15,58,-0.17,0.02
+VA-790,Staunton City,Virginia,3.29,120,3.04,0.25
+VA-800,Suffolk City,Virginia,-0.37,56,-0.42,0.05
+VA-810,Virginia Beach City,Virginia,-0.3,64,-0.24,-0.06
+VA-820,Waynesboro City,Virginia,2.7,115,2.52,0.18
+VA-830,Williamsburg City,Virginia,-0.15,71,-0.03,-0.12
+VA-840,Winchester City,Virginia,-0.11,77,0.25,-0.36
+WA-001,Adams County,Washington,-2.5,14,-2.44,-0.06
+WA-003,Asotin County,Washington,-3.95,7,-4.18,0.23
+WA-005,Benton County,Washington,-1.73,27,-1.83,0.1
+WA-007,Chelan County,Washington,-2.33,19,-2.31,-0.02
+WA-009,Clallam County,Washington,-1.16,39,-0.98,-0.18
+WA-011,Clark County,Washington,-2.21,20,-2.03,-0.18
+WA-013,Columbia County,Washington,-2.76,15,-2.87,0.11
+WA-015,Cowlitz County,Washington,-2.02,22,-1.86,-0.16
+WA-017,Douglas County,Washington,-3.25,9,-3.28,0.03
+WA-019,Ferry County,Washington,-1.61,35,-1.64,0.03
+WA-021,Franklin County,Washington,-1.68,28,-1.68,-0
+WA-023,Garfield County,Washington,-2.65,20,-2.95,0.3
+WA-025,Grant County,Washington,-2.92,12,-2.78,-0.14
+WA-027,Grays Harbor County,Washington,-1.9,24,-1.68,-0.22
+WA-029,Island County,Washington,-1.77,35,-1.78,0.01
+WA-031,Jefferson County,Washington,-0.89,44,-0.69,-0.2
+WA-033,King County,Washington,-1.35,41,-1.1,-0.25
+WA-035,Kitsap County,Washington,-1.17,45,-0.93,-0.24
+WA-037,Kittitas County,Washington,-2.64,14,-2.55,-0.09
+WA-039,Klickitat County,Washington,-3.33,9,-3.24,-0.09
+WA-041,Lewis County,Washington,-1.88,25,-1.7,-0.18
+WA-043,Lincoln County,Washington,-3.73,8,-3.45,-0.28
+WA-045,Mason County,Washington,-1.61,23,-1.36,-0.25
+WA-047,Okanogan County,Washington,-2.47,17,-2.57,0.1
+WA-049,Pacific County,Washington,-2.16,19,-2.04,-0.12
+WA-051,Pend Oreille County,Washington,-1,53,-0.67,-0.33
+WA-053,Pierce County,Washington,-1.74,31,-1.53,-0.21
+WA-055,San Juan County,Washington,1.54,95,1.47,0.07
+WA-057,Skagit County,Washington,-0.67,52,-0.6,-0.07
+WA-059,Skamania County,Washington,-1.62,26,-1.36,-0.26
+WA-061,Snohomish County,Washington,-1.5,35,-1.34,-0.16
+WA-063,Spokane County,Washington,-2.95,17,-2.68,-0.27
+WA-065,Stevens County,Washington,-1.07,48,-0.92,-0.15
+WA-067,Thurston County,Washington,-2.5,18,-2.34,-0.16
+WA-069,Wahkiakum County,Washington,-1.82,29,-1.67,-0.15
+WA-071,Walla Walla County,Washington,-2.33,23,-2.56,0.23
+WA-073,Whatcom County,Washington,-0.06,63,-0.05,-0.01
+WA-075,Whitman County,Washington,-2.88,15,-2.88,-0
+WA-077,Yakima County,Washington,-2.59,16,-2.55,-0.04
+WV-001,Barbour County,West Virginia,0.32,71,0.34,-0.02
+WV-003,Berkeley County,West Virginia,3.17,125,3.23,-0.06
+WV-005,Boone County,West Virginia,3.92,125,3.46,0.46
+WV-007,Braxton County,West Virginia,-0.19,56,-0.48,0.29
+WV-009,Brooke County,West Virginia,7.28,131,7.13,0.15
+WV-011,Cabell County,West Virginia,4.22,128,4.12,0.1
+WV-013,Calhoun County,West Virginia,0.09,69,0.05,0.04
+WV-015,Clay County,West Virginia,-0.32,56,-0.47,0.15
+WV-017,Doddridge County,West Virginia,4.66,129,4.56,0.1
+WV-019,Fayette County,West Virginia,-0.19,59,-0.4,0.21
+WV-021,Gilmer County,West Virginia,-0.05,61,-0.18,0.13
+WV-023,Grant County,West Virginia,3.61,125,3.44,0.17
+WV-025,Greenbrier County,West Virginia,-0.05,56,-0.32,0.27
+WV-027,Hampshire County,West Virginia,3.85,128,3.97,-0.12
+WV-029,Hancock County,West Virginia,7.73,131,7.68,0.05
+WV-031,Hardy County,West Virginia,0.01,63,-0.08,0.09
+WV-033,Harrison County,West Virginia,0.39,65,0.23,0.16
+WV-035,Jackson County,West Virginia,4.92,131,4.83,0.09
+WV-037,Jefferson County,West Virginia,-0.01,72,0.06,-0.07
+WV-039,Kanawha County,West Virginia,-0.21,54,-0.46,0.25
+WV-041,Lewis County,West Virginia,0.23,71,0.26,-0.03
+WV-043,Lincoln County,West Virginia,4.22,129,3.82,0.4
+WV-045,Logan County,West Virginia,4.65,129,4.4,0.25
+WV-047,McDowell County,West Virginia,3.58,126,3.5,0.08
+WV-049,Marion County,West Virginia,4.47,130,4.47,-0
+WV-051,Marshall County,West Virginia,6.86,131,6.72,0.14
+WV-053,Mason County,West Virginia,4.46,131,4.49,-0.03
+WV-055,Mercer County,West Virginia,4.89,129,4.29,0.6
+WV-057,Mineral County,West Virginia,3.93,128,3.96,-0.03
+WV-059,Mingo County,West Virginia,4.46,130,4.41,0.05
+WV-061,Monongalia County,West Virginia,5.02,129,4.95,0.07
+WV-063,Monroe County,West Virginia,4.75,128,4.43,0.32
+WV-065,Morgan County,West Virginia,3.98,129,4.09,-0.11
+WV-067,Nicholas County,West Virginia,-0.06,59,-0.32,0.26
+WV-069,Ohio County,West Virginia,7.06,131,6.9,0.16
+WV-071,Pendleton County,West Virginia,-0.27,60,-0.23,-0.04
+WV-073,Pleasants County,West Virginia,4.62,127,4.53,0.09
+WV-075,Pocahontas County,West Virginia,-0.23,58,-0.45,0.22
+WV-077,Preston County,West Virginia,3.81,129,3.87,-0.06
+WV-079,Putnam County,West Virginia,-0.17,60,-0.25,0.08
+WV-081,Raleigh County,West Virginia,-0.04,62,-0.27,0.23
+WV-083,Randolph County,West Virginia,-0.12,61,-0.24,0.12
+WV-085,Ritchie County,West Virginia,4.22,127,4.06,0.16
+WV-087,Roane County,West Virginia,-0.05,63,-0.18,0.13
+WV-089,Summers County,West Virginia,4.05,122,3.53,0.52
+WV-091,Taylor County,West Virginia,4.47,130,4.34,0.13
+WV-093,Tucker County,West Virginia,2.81,120,2.8,0.01
+WV-095,Tyler County,West Virginia,4.97,129,4.84,0.13
+WV-097,Upshur County,West Virginia,-0.13,61,-0.22,0.09
+WV-099,Wayne County,West Virginia,4.78,129,4.68,0.1
+WV-101,Webster County,West Virginia,2.59,113,2.23,0.36
+WV-103,Wetzel County,West Virginia,5.45,130,5.38,0.07
+WV-105,Wirt County,West Virginia,4.28,129,4.25,0.03
+WV-107,Wood County,West Virginia,4.62,126,4.44,0.18
+WV-109,Wyoming County,West Virginia,3.71,126,3.47,0.24
+WI-001,Adams County,Wisconsin,0.63,66,0.25,0.38
+WI-003,Ashland County,Wisconsin,0.53,78,0.69,-0.16
+WI-005,Barron County,Wisconsin,1.41,85,1.12,0.29
+WI-007,Bayfield County,Wisconsin,0.78,88,1.05,-0.27
+WI-009,Brown County,Wisconsin,0.96,67,0.48,0.48
+WI-011,Buffalo County,Wisconsin,2.67,102,2.15,0.52
+WI-013,Burnett County,Wisconsin,1.53,100,1.76,-0.23
+WI-015,Calumet County,Wisconsin,0.92,67,0.51,0.41
+WI-017,Chippewa County,Wisconsin,0.53,70,0.32,0.21
+WI-019,Clark County,Wisconsin,0.75,70,0.46,0.29
+WI-021,Columbia County,Wisconsin,0.71,65,0.48,0.23
+WI-023,Crawford County,Wisconsin,0.71,64,0.34,0.37
+WI-025,Dane County,Wisconsin,2.69,112,2.46,0.23
+WI-027,Dodge County,Wisconsin,-0.52,36,-0.89,0.37
+WI-029,Door County,Wisconsin,2.53,101,1.97,0.56
+WI-031,Douglas County,Wisconsin,1.58,106,2.02,-0.44
+WI-033,Dunn County,Wisconsin,1.41,72,0.87,0.54
+WI-035,Eau Claire County,Wisconsin,0.87,70,0.52,0.35
+WI-037,Florence County,Wisconsin,-0.02,75,0.11,-0.13
+WI-039,Fond du Lac County,Wisconsin,0.78,62,0.4,0.38
+WI-041,Forest County,Wisconsin,0.86,86,1,-0.14
+WI-043,Grant County,Wisconsin,0.75,70,0.56,0.19
+WI-045,Green County,Wisconsin,2.36,103,2.14,0.22
+WI-047,Green Lake County,Wisconsin,-0.56,45,-0.87,0.31
+WI-049,Iowa County,Wisconsin,0.71,70,0.53,0.18
+WI-051,Iron County,Wisconsin,0.35,80,0.64,-0.29
+WI-053,Jackson County,Wisconsin,1.92,91,1.71,0.21
+WI-055,Jefferson County,Wisconsin,-0.39,41,-0.74,0.35
+WI-057,Juneau County,Wisconsin,0.69,64,0.31,0.38
+WI-059,Kenosha County,Wisconsin,0.87,71,0.74,0.13
+WI-061,Kewaunee County,Wisconsin,2.5,100,1.93,0.57
+WI-063,La Crosse County,Wisconsin,3.32,116,2.85,0.47
+WI-065,Lafayette County,Wisconsin,0.95,82,0.92,0.03
+WI-067,Langlade County,Wisconsin,-0.05,73,0.05,-0.1
+WI-069,Lincoln County,Wisconsin,0.85,77,0.78,0.07
+WI-071,Manitowoc County,Wisconsin,1.06,61,0.39,0.67
+WI-073,Marathon County,Wisconsin,-0.37,55,-0.54,0.17
+WI-075,Marinette County,Wisconsin,0.94,86,1.01,-0.07
+WI-077,Marquette County,Wisconsin,-0.47,45,-0.86,0.39
+WI-078,Menominee County,Wisconsin,0.71,78,0.74,-0.03
+WI-079,Milwaukee County,Wisconsin,0.84,60,0.48,0.36
+WI-081,Monroe County,Wisconsin,0.53,63,0.14,0.39
+WI-083,Oconto County,Wisconsin,0.95,75,0.69,0.26
+WI-085,Oneida County,Wisconsin,0.69,80,0.85,-0.16
+WI-087,Outagamie County,Wisconsin,-0.35,45,-0.75,0.4
+WI-089,Ozaukee County,Wisconsin,-0.66,38,-1.12,0.46
+WI-091,Pepin County,Wisconsin,2.26,92,1.67,0.59
+WI-093,Pierce County,Wisconsin,1.4,77,0.99,0.41
+WI-095,Polk County,Wisconsin,1.02,73,0.83,0.19
+WI-097,Portage County,Wisconsin,0.54,66,0.3,0.24
+WI-099,Price County,Wisconsin,-0.89,43,-0.83,-0.06
+WI-101,Racine County,Wisconsin,0.88,75,0.84,0.04
+WI-103,Richland County,Wisconsin,0.55,61,0.11,0.44
+WI-105,Rock County,Wisconsin,1.04,74,0.82,0.22
+WI-107,Rusk County,Wisconsin,0.57,68,0.32,0.25
+WI-109,St. Croix County,Wisconsin,1.12,73,0.67,0.45
+WI-111,Sauk County,Wisconsin,0.66,67,0.42,0.24
+WI-113,Sawyer County,Wisconsin,1.6,96,1.57,0.03
+WI-115,Shawano County,Wisconsin,0.68,73,0.5,0.18
+WI-117,Sheboygan County,Wisconsin,1.04,73,0.64,0.4
+WI-119,Taylor County,Wisconsin,0.75,74,0.52,0.23
+WI-121,Trempealeau County,Wisconsin,2.73,107,2.36,0.37
+WI-123,Vernon County,Wisconsin,0.75,61,0.28,0.47
+WI-125,Vilas County,Wisconsin,-1.02,40,-0.77,-0.25
+WI-127,Walworth County,Wisconsin,0.98,73,0.79,0.19
+WI-129,Washburn County,Wisconsin,1.45,89,1.58,-0.13
+WI-131,Washington County,Wisconsin,-0.78,35,-1.29,0.51
+WI-133,Waukesha County,Wisconsin,0.73,57,0.3,0.43
+WI-135,Waupaca County,Wisconsin,0.6,65,0.19,0.41
+WI-137,Waushara County,Wisconsin,0.53,70,0.11,0.42
+WI-139,Winnebago County,Wisconsin,-0.61,46,-0.88,0.27
+WI-141,Wood County,Wisconsin,0.64,70,0.48,0.16
+WY-001,Albany County,Wyoming,-1.96,41,-2.37,0.41
+WY-003,Big Horn County,Wyoming,-4.18,10,-4.35,0.17
+WY-005,Campbell County,Wyoming,-3.3,9,-4.22,0.92
+WY-007,Carbon County,Wyoming,0.91,80,0.57,0.34
+WY-009,Converse County,Wyoming,-2.36,19,-3.16,0.8
+WY-011,Crook County,Wyoming,-4.16,6,-5.05,0.89
+WY-013,Fremont County,Wyoming,-1.12,47,-1.46,0.34
+WY-015,Goshen County,Wyoming,-0.29,51,-1.18,0.89
+WY-017,Hot Springs County,Wyoming,-2.57,18,-2.76,0.19
+WY-019,Johnson County,Wyoming,-3.22,13,-3.94,0.72
+WY-021,Laramie County,Wyoming,-2.09,24,-2.76,0.67
+WY-023,Lincoln County,Wyoming,1.45,99,1.68,-0.23
+WY-025,Natrona County,Wyoming,-3.02,15,-3.74,0.72
+WY-027,Niobrara County,Wyoming,-3.14,9,-3.94,0.8
+WY-029,Park County,Wyoming,-0.92,47,-1.14,0.22
+WY-031,Platte County,Wyoming,-1.45,32,-2.1,0.65
+WY-033,Sheridan County,Wyoming,-5.28,8,-5.4,0.12
+WY-035,Sublette County,Wyoming,2.54,113,2.88,-0.34
+WY-037,Sweetwater County,Wyoming,1.47,103,1.41,0.06
+WY-039,Teton County,Wyoming,-1.13,54,-1.08,-0.05
+WY-041,Uinta County,Wyoming,2.04,98,1.4,0.64
+WY-043,Washakie County,Wyoming,-2.87,16,-3.35,0.48
+WY-045,Weston County,Wyoming,-2.71,8,-4.03,1.32
