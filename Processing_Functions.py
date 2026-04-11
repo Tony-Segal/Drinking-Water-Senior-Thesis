@@ -1,3 +1,7 @@
+"""
+Contains a collection of functions to clean and merge datasets.
+"""
+
 # Load Packages
 import pandas as pd
 import numpy as np
@@ -82,7 +86,7 @@ def add_demographics(pivoted_samples, how="left", data=None, time="sample_year")
     """
     if data is None:
         demographic = pd.read_csv(
-            "data/nhgis0004_ts_nominal_county.csv",
+            "data/county_demographic_data.csv",
         )
     else:
         demographic = data
