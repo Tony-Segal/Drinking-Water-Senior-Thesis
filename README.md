@@ -17,7 +17,7 @@ This paper estimates the causal effect of drought on drinking water quality acro
 ## Data
 Raw data for this project was originally obtained and cleaned by the University of Chicago, Energy and Environment Lab from Dr. Wes Austin at the U.S. Environmental Protection Agency (EPA). Raw data files are not included due to their large size, but may be obtained by contacting the author of this paper.
 
-The raw data containing public water system (PWS) sample-level observations has a lot of missing county data. `fill_counties.py` uses the EPA's Community Water Systems boundary dataset to identify counties based on majority PWS service zones.
+The original data containing public water system (PWS) sample-level observations has a lot of missing county data. `fill_counties.py` uses the EPA's Community Water Systems boundary dataset to identify counties based on majority PWS service zones.
 
 Some summary statistics are presented in `summary_stat.ipynb`.
 
@@ -26,13 +26,13 @@ From the raw data with filled counties the cleaned regression ready data can be 
 ```
 Data_Clean_Workflow.py
 ```
-which calls on functions found in `Processing_Functions.py`.
+which calls on functions found in `Processing_Functions.py`. Cleaned data sets are stored in the `data` folder.
 
 To produce the tables and figures referenced in the paper for both the main and interaction effects, the following Juypter notebook can be used:
 ```
 Main_Chem_Analysis_Figures&Tables.ipynb
 ```
-which calls on functions found in `Analysis_Functions.py`.
+which calls on functions found in `Analysis_Functions.py`. Figure images are stored in the `results` folder, while Tables are printed in latex in the notebook.
 
 Robustness checks for the main and interaction effects are analyzed in the following notebook:
 ```
@@ -40,4 +40,10 @@ Robustness_Checks.ipynb
 ```
 which calls on functions found in `Robustness_Functions.py`.
 
+## Paper
+The paper writen in latex with tables and figures is in `Paper/Main_WaterQuality_paper.tex`. After compiling the .tex file, the final senior thesis is presented in:
+```
+Paper/Drought_on_Drinking_Water_Quality_(Final).pdf
+```
+All citations can be found in `Paper/WaterQuality_references.bib`.
 
