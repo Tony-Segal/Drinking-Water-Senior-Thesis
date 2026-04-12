@@ -1,0 +1,1843 @@
+\documentclass[12pt]{article}
+
+\usepackage{graphicx} % Required for inserting images
+\usepackage{parskip}
+\usepackage{booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{times}  % Times New Roman
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\usepackage{natbib}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{multirow}
+\usepackage{longtable}
+\usepackage{tabularx}  
+
+
+
+
+\doublespacing  % double spacing
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{2cm}
+    
+    {\LARGE\bfseries Assessing Access to Clean Drinking Water Under Drought\par}
+    
+    \vspace{1.5cm}
+    
+    % University seal
+    \includegraphics[width=0.3\textwidth]{images/UCSB_seal.eps}
+    
+    \vspace{2cm}
+    
+    {\large Tony Segal\par}
+    
+    \vspace{0.5cm}
+    
+    {\large March 20, 2026\par}
+    
+    \vspace{0.5cm}
+    
+    {\large Advisor: Dr.\ Olivier Deschenes\par}
+    
+    \vfill
+    
+    {\normalsize Department of Economics\\
+    University of California, Santa Barbara\par}
+    
+\end{titlepage}
+
+\begin{abstract}
+This paper estimates the causal effect of drought on drinking water quality across the United States using a county-level event study design from 2005-2019. Exploiting quasi-random variation in drought using Palmer Drought Severity Index (PDSI), we identify treated counties experiencing two consecutive years of severe drought and compare them against counties remaining in neutral conditions. Using a novel dataset of 32 million chemical samples collected across 89,000 public water systems, we estimate effects on inorganic compounds (IOC), volatile organic compounds (VOC), arsenic, and total trihalomethanes (TTHM) separately for groundwater and surface water sources. Results indicate that drought increases groundwater VOC, groundwater arsenic, and surface water TTHMs, while decreasing groundwater IOC and surface water arsenic. Demographic interaction analysis reveals heterogeneous effects across socioeconomic groups including Latino communities facing comparatively lower surface water arsenic exposure during drought while Black communities experience higher arsenic and IOC concentrations. These findings highlight the uneven burden drought places on disadvantaged populations and carry important implications for water infrastructure investment and climate adaptation policy.
+\end{abstract}
+    
+\section{Introduction}
+
+With growing concerns about anthropogenic climate change, it has become crucial to study the effects of a warming planet. In particular, it is essential to understand the costs associated with increasing climate instability and how these costs may disproportionately affect marginalized groups. One concern that many scientists have documented due to global warming is the increased frequency and severity of droughts \citep{dai2013increasing, trenberth2014global}. Droughts can impose many economic costs on societies such as decreasing crop yields or water availability \citep{dietz2021drought, calow2010ground}, but the effect on drinking water quality and contaminant concentrations is often overlooked.
+
+The United Nations has listed access to clean drinking water to all as one of their 17 sustainable development goals, so it will be crucial for countries to ensure everyone receives sanitized water even during adverse climate shocks \citep{un_sdg_report_2025}. The United States is often believed to have clean drinking water, however, studies have revealed that every year, 9-45 million people could be exposed to dangerous chemicals in their water with around 3-10\% of public water systems (PWS) incurring health-based violations \citep{allaire2018national}. Common chemicals found in drinking water sources are volatile organic compounds (VOCs) which can increase the risk of cancer and organ damage \citep{pandey2018review} or inorganic chemicals (IOC) such as arsenic which are also linked to several cancers, vascular disease, and reproductive issues \citep{hopenhayn2006arsenic}. According to \citet{burgess1999taps}, the presence of arsenic or disinfectant byproducts in drinking water may even offset the benefits of staying consistently hydrated. 
+
+One review by \citet{mosley2015drought} summarized findings in the literature on the various ways drought impacts water quality through temperature changes and reduced water flows. Temperature spikes stratify the water which can promote algal production and increase total dissolved oxygen. Meanwhile, other research has focused on how point source and agricultural non-point source pollution gets worse when water flows decrease. These heightened pollution levels are associated with increases in total organic carbon, which in turn, react with disinfectants like chlorine to produce harmful disinfectant byproducts (DBP) such as trihalomethanes and haloacetic acids \citep{wright2014managing}. In many instances, water quality experiences dramatic changes during significant rain events following a prolonged period of drought. Since projections predict large changes in weather extremes, agricultural pollution is expected to intensify in short bursts interspersed between longer drought periods \citep{lisboa2020drought}. 
+
+Another branch of the literature has focused on water quality’s disproportionate impact on different socioeconomic groups. \citet{schaider2019environmental} looked at how nitrate levels varied between Hispanic and Black populations, and found that even after controlling for county-level agricultural production, Hispanic populations were exposed to higher levels of nitrate, while Black communities actually faced lower pollution levels. Other research has looked at PWS violation rates and found that as population sizes increased, Hispanic and Black populations had a higher correlation with initial violations \citep{mcdonald2018drinking}. Specifically, \citet{acquah2023disparities} find that Latinos are associated with increased nitrate exposure, while African Americans face higher arsenic.
+
+\citet{sum2024impact} combines these branches by analyzing longitudinal data in California on Hispanic populations during drought, and finds that periods of hydrological drought are associated with higher levels of arsenic and nitrate in Hispanic water supplies. Using a novel web-scraped water quality dataset on water quality samples from 89,000 PWS nation-wide, this paper builds on the existing research by expanding on \citet{sum2024impact} to explore how drought affects drinking water quality across the country for a greater number of chemicals and racial group interactions. Expanding the study from one state to the entire U.S. allows us to analyze other social groups such as Black populations which are less frequent in California. Moreover, the rich dataset allows this paper to study entire chemical groups such as IOCs and VOCs as well as specific chemical samples for arsenic and total trihalomethanes (TTHM) disinfectant byproducts.  As climate change continues to impact American communities through droughts, it is important to understand how drinking water quality is affected, but specifically how different socioeconomic groups may face disproportionate exposures to harmful chemicals. Since access to clean drinking water persists as a prominent public health issue, studying exposure in the face of climate change will be crucial to guide climate policy and future water infrastructure funding.
+
+\section{Data and Institutional Background}
+\subsection{Data}
+
+The data required for this project consists of public water system (PWS) chemical samples, U.S. county demographics, and county-level Palmer Drought Severity Index (PDSI) scores. PWS water quality samples were web scraped from state websites by EPA economist Dr. Wes Austin and compiled into a single standardized data frame by the University of Chicago, Energy and Environment Lab. This sample-level dataset consists of 32 million samples collected for 57 chemicals at over 89,000 PWS in 33 states from 2002-2022. First, chemicals were grouped into larger IOC and VOC groupings when possible. Arsenic, and TTHM contaminants were kept separate, even though they both fit into IOC and VOC groups respectively. All other chemicals were removed from the study. From here, the U.S. Environmental Protection Agency's (EPA) Community Water System Service Area Boundaries spatial file was merged to fill in any missing county data and identify unique state-county identifiers in the form of Federal Information Processing Standard (FIPS) codes. A system was said to serve a county if over 60\% of its distribution network was in that county. Any counties still missing FIPS codes were fuzzy matched by state-county name with U.S. Census data. Aggregating average yearly chemical concentration across all PWS in each county (if multiple existed) and filtering out years with a high amount of missing data resulted in a panel style structure with counties observed at each sample year between 2005-2019. The resulting variables at this stage were state, county, sample year, groundwater/surface water code, and chemical concentration in mg/L for IOCs, VOCs, arsenic, and TTHMS. 
+
+Since some PWS that consistently remain in compliance sample less then every year for certain chemicals, some counties have missing data. Forward filling was used to fill these missing observations since this follows the general nature of the regulation. For example, if a PWS is sampling every 3 years, it is only because they have consistently kept water quality levels below the maximum contaminant level threshold, and the regulation assumes they will keep this similar concentration for the next three years. We follow this same assumption in the data when choosing how to handle missing values. Since it is very rare for a PWS to sample less than every three years, the forward fill is limited to 3 years maximum. The final dataset still contained some missing values, but these are dropped when running the regressions. More information on PWS sampling regulation can be found in Section \ref{sec:PWS_sampling}.
+
+Afterwards, demographic data from IPUMS National Historical Geographic Information System (NHGIS) was merged on county-year pairs providing information on total households, proportion of population with bachelors or higher, and median household income. From the same source, racial population proportions were calculated for Black, Native American, and Hispanic/Latinos by dividing the population of the racial group by total county population. Most of the data was collected by the American Community Survey from 2006-2023 with averages used when multiple surveys covered the same 5-year period. For 2005, the 2000 census data was used. 
+
+Finally, county-level Palmer Drought Severity Index (PDSI) scores from the National Oceanic and Atmospheric Administration (NOAA) National Centers for Environmental Information were merged for each year. Negative PDSI levels signify dry conditions, with anything less than -2 typically representing drought and less than -4 being an extreme drought. PDSI tends to vary a lot between drought and wet periods with a mean of -0.05 (close to neutral) and standard deviation of 2.5.
+
+\begin{table}[ht]
+  \centering
+  \caption{Sample Overview}
+  \label{tab:sample_overview}
+  \begin{tabular}{lccc}
+    \toprule
+     & Observations & Unique Counties & Unique Years \\
+    \midrule
+    Total & 57630 & 2133 & 15 \\
+    GW & 33600 & 1836 & 15 \\
+    SW & 24030 & 1342 & 15 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The final dataset summarized in \autoref{tab:sample_overview} is a balanced panel with 57,630 observations for 1,836 counties with groundwater (GW) samples and 1,342 counties with surface water (SW) samples over the 15 year period. Since some counties have PWS that collect from both water sources, GW and SW unique counties do not sum to the total.
+
+    \subsection{Institutional Background}
+
+        \subsubsection{Public Water System Sampling}
+        \label{sec:PWS_sampling}
+
+All chemical concentrations found in the primary dataset were collected by Public Water Systems (PWS) over the years. PWS can be split into three categories: Community Water Systems (CWS), Non-Transient Non-Community Water Systems (NTNCWS), and Transient Non-Community Water System (TNCWS). Out of the 148,000 PWS, most (54\%) fall under the TNCWS group which include water from gas stations or campgrounds that do not serve the same people year-round, allowing less strict regulation. CWS (34\%) distribute tap water to people's homes and face the most stringent water quality standards since these types of PWS consistently serve the same people. The last group, NTNCWS (12\%), supply water to the same group for at least half the year and include schools, factories, and offices. Data for this project come from all three PWS groups, but 84\% of chemical samples are taken from CWS. PWS samples were also sorted by source water types to differentiate between effects in groundwater and surface water. Groundwater is sourced from underground aquifers, which have distinct water cycles and pollution risks compared to surface water like lakes and rivers.
+
+The Safe Drinking Water Acts (SDWA) provides PWS regulation for water quality monitoring. The act was originally passed in 1974 to provide federal standards for drinking water quality and has largely been successful in reducing exposure to dangerous chemicals. However, every year several PWS are found in violation of some part of the SDWA (See \autoref{fig:PWS_violations}). Most violations are simply monitoring and reporting issues. In 2024, over 20\% of PWS failed to provide the appropriate number of samples or notify their customers in time which was slightly higher than past years. Health-based violations are more concerning since this is when contaminants are recorded in exceedance of the maximum contaminant level (MCL) for that chemical. In 2024, 9,671 PWS faced health-based violations which is around 6.5\% and higher than previous year averages of around 4\%. 
+
+Most dangerous chemicals found commonly in drinking water, either naturally in the environment or through human pollution, are monitored under the SDWA. Sampling frequency can vary between every 3 years to every quarter and depend on the type of chemical, the PWS size, PWS type, and past compliance status. If PWS are consistently in good compliance, they incrementally monitor less frequently. Only in certain situations where small systems meet a specific waiver criteria can PWS sample every nine years, but this is not very common in the dataset. Arsenic and TTHMs have their own important regulation and have a MCL of 10 parts per billion (ppb) and 80 ppb respectively. If these limits are exceeded, the PWS is found in a health-based violation and typically increases sampling frequency.
+
+\begin{figure}[htbp]
+    \centering
+    \caption{PWS by Compliance Status}
+    \caption*{\small Source: U.S. Environmental Protection Agency \citep{EPA2024dashboard}}
+    \label{fig:violation_type}
+    \includegraphics[width=0.6\linewidth]{images/PWS_compliance.png}
+\end{figure}
+
+        \subsubsection{Chemicals and Health Effects} 
+
+Inorganic chemicals (IOC) are elements that are normally found in the earth’s crust and enter water systems through erosion. However, these elements tend to have higher concentrations from human actions such as road salting, agricultural fertilizers/pesticides, or industrial processes (i.e mining, manufacturing, waste disposal) \citep{VermontDEC2024ioc}. Inorganic arsenic is a particularly dangerous IOC and has its own regulation with a lower acceptable maximum contaminant level. During drought, IOCs and arsenic may be susceptible to higher concentrations due to a slower groundwater recharge that allows the water to contact chemical rich rocks for longer \citep{IGS2021drought}. Farmers may also use higher levels of fertilizer during dry periods which contain IOCs such as arsenic \citep{shirmohammadi2020improved, mortvedt1995heavy}.  
+
+Volatile organic compounds (VOC) are another category mainly produced by industrial production, improper waste disposal, fuel spills, or disinfectant byproducts (DBP) \citep{VermontDEC2024ioc}. These chemicals normally evaporate in surface water, but can dissolve into the groundwater \citep{pandey2018review}. When VOCs are transported into tap water at home, they can either be directly consumed by drinking, or inhaled if the VOCs evaporate when heating water in a shower. Aerosols used to apply fertilizers often contain VOCs and as previously explained, increase fertilizer application during drought can increase chemicals in the water supply. Moreover, high temperatures during droughts may increase VOC evaporation in surface water, but groundwater will remain polluted. 
+
+One VOC type that is studied in this paper are total trihalomethanes (TTHMs) which are a DBP. DBPs are produced when disinfectants like chlorine and chloramines are used to treat water against microbes, but unintentionally react with naturally occurring organic matter such as decaying plants \citep{burgess1999taps}. There are four chemicals that make up TTHMs: trichloromethane (chloroform), dibromochloromethane, bromodichloromethane, and bromoform. Drought may increase TTHMS if low rainfall kills vegetation or crops, which eventually end up in water sources. When the higher level of decaying organic matter enters water treatment facilities, a reaction with chlorine-based disinfection treatment creates TTHMs. Since DBPs are only produced once they enter the water system, they do not have a chance to evaporate before reaching the tap.
+
+Long-term exposure to IOCs, VOCs, and DBPs are linked to problems in the liver, kidneys, cardiovascular system, reproductive organs or central nervous system, and have been shown to increase the risk of getting cancer \citep{VermontDEC2024ioc, burgess1999taps, pandey2018review, hopenhayn2006arsenic}. Although many of these chemicals have worst effect over years of exposure, even low amounts of some of these contaminants can be harmful and should always be avoided. This paper aims to better understand how drinking water based exposure will change in the face of climate change, and who will be most affected.
+ 
+
+        \subsubsection{Drought}
+        \label{sec:drought}
+
+Drought in the United States has a lot of random variability and acts as a good exogenous variable. One metric that has repeatedly been used to assess drought conditions is the Palmer Drought Severity Index (PDSI). PDSI uses temperature and precipitation to estimate dryness relative to the location. The index is standardized to range between -10 (dry) to 10 (wet), although values tend to mostly vary between -4 to 4 which can still be categorized as extreme drought/wetness. PDSI is good at capturing changes in drought when values are looked at in at least 12-month intervals. On average, most counties in the US have mean zero PDSI, but with a standard deviation of 2.5, values exhibit a good amount of normal variability \citep{dai_pdsi_climatedataguide} (See \autoref{fig:PDSI_time}).
+
+\begin{figure}
+    \centering
+    \caption{PDSI over Time in the U.S.}
+    \includegraphics[width=0.7\linewidth]{images/PDSI_time(1).png}
+    \label{fig:PDSI_time}
+\end{figure}
+
+Drought frequency and severity is expected to increase over time as greenhouse gasses are warming the planet \citep{dai2013increasing, trenberth2014global}. It is important to study all the effects of climate change to understand the cost-benefits tradeoffs when thinking about long term investments, and drought is no exception. It can be particularly difficult to study the effects of drought due to its slow, but severe impacts spread over a few years. One month of drought conditions do not place the same costs on society as one month of flooding. In the empirical strategy, we will specify the ways in which long term drought effects can be modeled, and how to construct an appropriate control group to estimate causal relationships.
+
+\section{Empirical Strategy}
+
+    \subsection{Defining Drought Shocks}
+
+Understanding how drought affects chemical concentrations in the drinking water supply can be difficult because the effects of drought are not felt immediately, but rather from prolonged exposure to dry conditions (Section \ref{sec:drought}). Therefore, to model the effects of drought, we require a longer shock period across multiple years. Consistent with drought shock specifications from the literature, a county is “treated” with drought if the current and previous year have PDSI levels less than or equal to -3, and are preceded by an additional year that is in normal conditions with PDSI between -2 and 2 \citep{ozsoy}. In other words, treated counties must begin in a neutral condition, and then face 2 years of severe drought. Going forward, year 0 is considered neutral, year 1 is when drought begins (drought onset) and year 2 is when the drought ends (post shock). 
+
+$$
+Treatment_{i,t} = 
+\begin{cases} 
+1, & \text{if } PDSI_{i,t} \le -3, PDSI_{i,t-1} \le -3, -2 < PDSI_{i,t-2} < 2 \\
+0, & \text{otherwise}
+\end{cases}
+$$
+
+In comparison, control counties remain in neutral conditions with PDSI between -2 and 2 throughout all 3 years. That is, all counties begin in neutral conditions for one year, and then treatment counties are affected by 2 years of drought while the control group remains in the non-drought conditions. Due to the quasi-random impact of drought on counties and constructing a baseline drought level where all counties begin, treatment and control groups should be comparable pre-treatment. 
+
+$$
+Control_{i,t} = 
+\begin{cases} 
+1, & \text{if } -2 < PDSI_{i,t} < 2, -2 < PDSI_{i,t-1} < 2, -2 < PDSI_{i,t-2} < 2 \\
+0, & \text{otherwise}
+\end{cases}
+$$
+
+Instead of placing counties into strict treatment groups for the entire study, we use the above specification to find treatment and control events. Each county may have multiple control events or multiple treatment events, but a treated county will never act as a control county. \autoref{tab:balance_three_groups} reports summary statistics on these three different categories of counties in the dataset. While a few variables are relatively equal between the three groups, most contain significant differences. For instance, pre-treatment chemical concentrations are already mostly higher in treated counties, and treated counties also tend to have higher proportions of Hispanic/Latino. However, these inequalities are not a major concern since county fixed effects in the regression will absorb any time-invariant differences between counties and time fixed effects will control for all national time trends in the variables above.
+
+\begin{table}[h!]
+\centering
+\caption{Summary Statistics by Treatment Group}
+\label{tab:balance_three_groups}
+\begin{tabular}{lccc}
+\addlinespace
+\toprule
+\addlinespace
+ & Control & Treated Once & Treated Multiple \\
+\addlinespace
+\midrule
+\addlinespace
+Number of Counties & 1077 & 88 & 183 \\
+Number of Events   & 3737   & 88   & 565 \\
+\addlinespace
+\midrule
+\addlinespace
+IOC & -0.002 & 0.367*** & 0.063 \\
+ & (1.029) & (1.038) & (0.969) \\
+\addlinespace
+VOC & 0.029 & 0.475*** & -0.058** \\
+ & (0.987) & (1.546) & (0.832) \\
+\addlinespace
+Arsenic & -0.009 & 0.639*** & 0.469*** \\
+ & (0.971) & (1.403) & (1.338) \\
+\addlinespace
+TTHM & -0.495 & -0.585 & -0.449 \\
+ & (0.797) & (0.840) & (0.879) \\
+\addlinespace
+Total Population & 94,536.269 & 363,962.722*** & 73,305.525* \\
+(in persons) & & & \\
+ & (258,594.100) & (1,158,934.241) & (157,439.936) \\
+\addlinespace
+Hispanic/Latino Share (\%) & 0.097 & 0.213*** & 0.225*** \\
+ & (0.149) & (0.200) & (0.235) \\
+\addlinespace
+Black Share (\%) & 0.157 & 0.100*** & 0.148 \\
+ & (0.191) & (0.129) & (0.166) \\
+\addlinespace
+Bachelor's or Higher (\%) & 0.136 & 0.145 & 0.118*** \\
+ & (0.067) & (0.074) & (0.054) \\
+\addlinespace
+Median Household Income & 45.054 & 49.106*** & 43.702** \\
+(in \$1000) & & & \\
+ & (14.480) & (14.322) & (11.618) \\
+\addlinespace
+\bottomrule
+\multicolumn{4}{l}{\footnotesize \textit{Note:} Standard deviations in parentheses. Stars indicate significance of t-test vs.\ control.} \\
+\multicolumn{4}{l}{\footnotesize * p$<$0.1, ** p$<$0.05, *** p$<$0.01} \\
+\end{tabular}
+\end{table}
+
+Each event includes the three years used to define the group (years 0,1,2) as well as three years prior to drought onset (years -3, -2, -1) used to evaluate the parallel trends assumption required for causal estimates, and three years after the drought event (year 3, 4, 5) are included to estimate post shock trends. In total, each event includes 9 years of data for parameter estimation. After applying the definitions above, we are left with 653 treatment events and 3,737 control events. Any county-year observations that did not fit into any groups were dropped for the study.
+
+
+    \subsection{Methodology}
+    \label{sec:methods}
+
+To model the effects of drought on chemical concentrations in U.S. county’s drinking water quality we use the treatment groups defined in section 3.1 to run an event study estimation. Before applying any interaction effects on low income or minority populations, the base model for drought on chemical concentrations is run with the following specification.
+
+\begin{equation}
+    \text{arcsinh}(Chem_{it}) = \alpha_i + \delta_t + \sum_{j=-3, j \neq 0}^{5} \gamma_j D_{i,t+j} + \beta X_{it} + \epsilon_{it}
+    \label{eq:event_study}
+\end{equation}
+
+$Chemical_{i,t}$ is the normalized concentration for one of the observed chemicals in the data for county $i$ during year $t$ before applying the inverse hyperbolic sine (arcsinh) transformation to adjust for zero-inflated variables. County and year fixed effects are represented by $\alpha_i$ and $\delta_t$ respectively. County fixed effects control for all unobserved time-invariant characteristics between counties and time fixed effects will absorb all nationwide variation between years. For example, if one county is consistently exposed to more pollution due to proximity to high industrial production, $\alpha_i$ will capture this difference compared to less industrial counties and make the two regions comparable. Furthermore, if all U.S. counties have been generally improving their drinking water quality due to better research and access to resources, $\delta_t$ controls for this temporal trend and makes observations comparable across time. $D_{i,t+j}$ are indicator variables equal to 1 if the $i$ and $t$ belong to a treatment event as defined in section 3.1. The corresponding $\gamma_j$ are the main coefficients that estimate the effect of the drought treatment on chemical concentrations. Each $j$ is one of the 7 years in each event, thus creating a separate estimate for each event year. $X_{i,t}$ is a vector of demographic control variables as seen in \autoref{tab:comp_stats}, with coefficients represented in a vector $\beta$. Control variables are meant to pick up any time-varying factors that may be correlated with both concentration and drought treatment. Finally, $\epsilon$ represents the error that contains all the remaining variation in chemical concentrations not explained by the rest of the regression. The regression uses clustered standard errors at the county-level to account for all correlation in observations within counties over time, that might otherwise overestimate statistical certainty.
+
+Building on top of the base model, we also want to explore if there are disproportionate effects on certain disadvantaged communities. Answering this question requires interacting the drought treatment dummy $D_{i,t+j}$ with the variable of interest. This study explores interactions with Hispanic/Latino population proportion, Black population proportion and household median income. The modified event study equation with interactions is specified below.
+
+\begin{equation}
+\text{arcsinh}(Chem_{it}) = \alpha_i + \delta_t + \sum_{\substack{j=-3 \\ j \neq 0}}^{5} \gamma_j D_{i,t+j} + \sum_{\substack{j=-3 \\ j \neq 0}}^{5} \lambda_j (D_{i,t+j} \times Z_{it}) + \beta X_{it} + \epsilon_{it}
+\label{eq:event_interactions}
+\end{equation}
+
+The added term includes $\lambda_j$ as the interaction drought effect coefficient which models the disproportionate impact of drought on one of the three interaction variables $Z_{it}$. The interpretation of  $\gamma_j$ now changes to the effect of drought on chemical concentration when the interacted variable $Z_{it} = 0$. Since all three variables that $Z_{it}$ can take are continuous, $\lambda_j$ is the effect of drought on chemical concentrations as the interaction variable increases. That is, $\lambda_j$ is not the effect of drought on chemical concentration for $Z_{it}$, but instead measures how much more or less the interacted variable group suffers as those variable increases by 1 unit. For example, if we set Hispanic/Latino population proportion as $Z_{it}$, then $\lambda_j$ is interpreted as the additional rate of change in chemical concentration correlated to drought as Hispanic/Latino population proportion increases by one percentage point. A significant coefficient estimate for the interaction term would suggest Hispanic/Latino's face disproportionate impacts from drought compared to the general population.
+
+    \subsection{Causality Assumptions}
+    \label{sec:causal_assumptions}
+
+To interpret $\gamma_j$ as the causal estimate of drought on changes in chemical concentration, several assumptions must hold, but the most important is the parallel trends assumption. For the event study to be valid, the average baseline concentrations can differ, but it is crucial that concentrations change at the same rate. In the results section 4, this assumption will be rigorously evaluated to ensure this assumption holds. In addition, there should be no anticipatory effect, meaning counties should not be able to change their concentration levels with the expectation that a drought will arrive soon. Since drought onset is mostly random and PWS typically cannot change their water treatment techniques in anticipation of droughts, this assumption most likely holds. Another necessary assumption is exogeneity of event timing, meaning treatment is not determined by chemical concentration. This assumption is also likely to hold since in the short term, counties have very little control over droughts in general, and the presence of chemicals is unlikely to have any effect on treatment. 
+
+Lastly, the data must meet the stable unit treatment value assumption (SUTVA), meaning one county's drought treatment does not affect another county's chemical concentrations. Theoretically, failing to meet SUTVA is possible for this dataset, and empirically, SUTVA can be challenging to test. Testing would require a spatial analysis of county boundaries, PWS water sources and pollution points to ensure all effects occur within county areas, which is beyond the scope of this paper.  Even then, water flows can be difficult to predict, and drought effects in one area could potentially spillover into nearby counties' water sources. While it may be reasonable to assume most counties are getting their water from sources within their official boundary, or at least the drought treatments may cover the full set of county's that share a water source, SUTVA uncertainty remains a significant concern in this study. 
+
+
+\section{Results}
+\label{sec:Results}
+
+    \subsection{Main Drought Effects}
+    \label{sec:main_effect}
+
+The figures in the following pages present a visual representation of each estimate from Equation \eqref{eq:event_study} along with the 95\% confidence intervals. The first dotted red line labeled "Drought Onset" is the pre-event period where both treatment and control groups were constructed to have neutral PDSI levels between -2 and 2. Times 1 and 2 are the following two years of severe drought with treatment groups experiencing PDSI levels less than -3. The final year of the drought is marked by the second dotted red line labeled "Treatment Year". As mentioned in Section \ref{sec:causal_assumptions}, the 3 lead years before drought onset are included for parallel trends validation, and 3 years after treatment ends estimate lagged effects. For estimates to be causal, the confidence intervals for time values -3 through -1 should easily include the gray horizontal dotted line at 0. The closer all three pre-treatment estimates are to zero, the more robust causal claim we are able to make. Estimates at time 0 will always be zero by construction, and thus, have no uncertainty quantification. If two years of severe drought increased a chemical's concentration in drinking water, we would expect the coefficient and its confidence interval to be greater than 0. If the concentration either persisted, or only increased a few years after drought, we should expect to see positive coefficients in years 3-5.
+
+The most important event study coefficient estimates for each chemical are reported in \autoref{tab:main_effects} one star indicating significance at the 10\% level, two stars for 5\% significance, and three stars for 1\%. Overall trends are most easily observed in the figures, however, the table provides a summary of the numerical estimates shown in the graphs. For conciseness, only event times -1, 2, 3, and 5 are included in the table, but together, they provide most of the supporting context around the figures with a lead values for parallel trends, and a few post treatment estimates to quantify the percent change in concentration from drought. As mentioned in the previous paragraph, any negative event time estimate should be close to zero and not statistically significant. All coefficients are reported in \autoref{tab:main_effects_full} in the Appendix for reference.
+
+
+\vspace{1em}
+
+\begin{table}[h]
+\centering
+\caption{Main Effects: Event Study Coefficients Summary}
+\label{tab:main_effects}
+\begin{tabular}{lcccc}
+\toprule
+ & IOC & VOC & Arsenic & TTHM \\
+\midrule
+\multicolumn{5}{l}{\textit{Panel A: Groundwater}} \\[4pt]
+$t=-1$ (Pre-Treatment) & -0.005 & 0.010 & 0.011 & 0.023* \\[2pt]
+ & (0.016) & (0.020) & (0.015) & (0.013) \\[8pt]
+$t=2$ (Treatment End) & -0.016 & 0.020 & 0.021 & 0.031* \\[2pt]
+ & (0.020) & (0.024) & (0.016) & (0.017) \\[8pt]
+$t=3$ (1yr Post) & -0.081*** & 0.043* & 0.020 & 0.019 \\[2pt]
+ & (0.022) & (0.026) & (0.015) & (0.019) \\[8pt]
+$t=5$ (3yr Post) & -0.081*** & 0.065** & -0.010 & 0.035 \\[2pt]
+ & (0.028) & (0.029) & (0.018) & (0.024) \\[8pt]
+\midrule
+\multicolumn{5}{l}{\textit{Panel B: Surface Water}} \\[4pt]
+$t=-1$ (Pre-Treatment) & -0.012 & 0.014 & 0.007 & -0.001 \\[2pt]
+ & (0.025) & (0.020) & (0.021) & (0.024) \\[8pt]
+$t=2$ (Treatment End) & 0.004 & 0.008 & -0.042* & 0.043* \\[2pt]
+ & (0.032) & (0.021) & (0.023) & (0.024) \\[8pt]
+$t=3$ (1yr Post) & -0.021 & 0.007 & -0.050** & 0.055* \\[2pt]
+ & (0.035) & (0.020) & (0.025) & (0.030) \\[8pt]
+$t=5$ (3yr Post) & -0.005 & 0.045* & -0.084*** & 0.076** \\[2pt]
+ & (0.036) & (0.026) & (0.029) & (0.034) \\
+\bottomrule
+\end{tabular}
+\begin{minipage}{\linewidth}
+\vspace{4pt}
+\footnotesize\textit{Notes:} All specifications include time and county fixed effects.
+Standard errors clustered at the county level reported in parentheses.
+* $p<0.10$, ** $p<0.05$, *** $p<0.01$
+\end{minipage}
+\end{table}
+
+
+        \subsubsection{IOC Results}
+
+The first chemical group to analyze are the IOCs which include many natural chemicals from the earth's crust that tend to reach dangerous levels due to human activity.  The next few figures display the event study estimates for groundwater and surface water side by side. Looking at \autoref{fig:ioc_combined} for IOCs, groundwater immediately displays a clear negative effect between drought and concentration. The estimates also appear to hold parallel trends since all three pre drought onset years are very close to zero. After treatment at year 2,  there is a small non statistically significant decrease in concentration, but one year after the drought there is a clear drop in the amount of IOCs. According to \autoref{tab:main_effects}, 1 year after counties experience severe drought, their groundwater IOC concentration is 8.1\% lower than control counties, significant at the 1\% level.
+
+\begin{figure}[H]
+    \centering
+    \caption{IOC Event Study Estimates}
+    \label{fig:ioc_combined}
+    
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Groundwater}\\[4pt]
+        \includegraphics[width=\textwidth]{results/IOC_results/paper_IOC_GW_main.png}
+        \caption*{\footnotesize $n=34{,}450$ obs $|$ 653 treat events, 3{,}737 control events}
+        \label{fig:ioc_gw}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water}\\[4pt]
+        \includegraphics[width=\textwidth]{results/IOC_results/paper_IOC_SW_main.png}
+        \caption*{\footnotesize $n=23{,}508$ obs $|$ 357 treat events, 2{,}758 control events}
+        \label{fig:ioc_sw}
+    \end{subfigure}
+
+\end{figure}
+
+
+        \subsubsection{VOC Results}
+
+The next chemical group in the study is volatile organic chemicals (VOC). The event study results suggest there is a slight increase in VOC concentration as summarized in \autoref{fig:voc_combined}. Looking at groundwater first, after treatment there is a small increase in concentration to around 2\% that is not significant, but the estimates continue in an upwards trajectory such that three years after drought there is a clear increase of 6.5\%. Surface water also shows an increasing trends, especially two to three years after treatment at around 4.5\%, but none high enough to make any robust conclusions. Parallel trends appear to be satisfied in both VOC cases.
+
+\begin{figure}[H]
+    \centering
+    \caption{VOC Event Study Estimates}
+    \label{fig:voc_combined}
+    
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Groundwater}\\[4pt]
+        \includegraphics[width=\textwidth]{results/VOC_results/paper_VOC_GW_main.png}
+        \caption*{\footnotesize $n=34{,}352$ obs $|$ 653 treat events, 3{,}737 control events}
+        \label{fig:voc_gw}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water}\\[4pt]
+        \includegraphics[width=\textwidth]{results/VOC_results/paper_VOC_SW_main.png}
+        \caption*{\footnotesize $n=23{,}792$ obs $|$ 357 treat events, 2{,}758 control events}
+        \label{fig:voc_sw}
+    \end{subfigure}
+
+\end{figure}
+
+        \subsubsection{Arsenic Results}
+
+After analyzing the broader contaminant group affected by drought, we select one particularly dangerous chemical type from both categories. Arsenic is a highly toxic semi-metal that exists as both organic (containing carbon) and inorganic (IOC) forms, with the IOC form being the most dangerous \citep{NIEHS2023arsenic}. \autoref{fig:arsenic_combined} shows two differing arsenic trends between the water sources. Groundwater has a gradual increase and although none of the coefficients are statistically significant at the 5\% level, time 4 is very close at 3.3\% (significant at 10\% level as seen only in \autoref{tab:main_effects_full}). In contrast, surface water shows a sharp decline in arsenic concentration after drought reaching -4\% after treatment and getting as low as 8.4\% three years after. 
+
+When evaluating parallel trends, all three years before drought onset have positive coefficients and time -3 is almost significantly different from zero. It is possible that surface water arsenic already had a decreasing rate of change that just continued through the drought, but was not actually affected by treatment. On the other hand, parallel trends for groundwater arsenic remained very close to zero, and the slight increase in concentration appears to actually result from the drought. Notably, surface water arsenic also departs from the decreasing trend observed in other IOCs. 
+
+
+\begin{figure}[H]
+    \centering
+    \caption{Arsenic Event Study Estimates}
+    \label{fig:arsenic_combined}
+    
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Groundwater}\\[4pt]
+        \includegraphics[width=\textwidth]{results/arsenic_results/paper_arsenic_GW_main.png}
+        \caption*{\footnotesize $n=34{,}508$ obs $|$ 653 treat events, 3{,}737 control events}
+        \label{fig:arsenic_gw}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water}\\[4pt]
+        \includegraphics[width=\textwidth]{results/arsenic_results/paper_arsenic_SW_main.png}
+        \caption*{\footnotesize $n=23{,}665$ obs $|$ 357 treat events, 2{,}758 control events}
+        \label{fig:arsenic_sw}
+    \end{subfigure}
+
+\end{figure}
+
+
+        \subsubsection{TTHM Results}
+
+Shifting focus towards TTHMs, a subgroup of VOCs, the results suggest no real change in groundwater, but a significant increase in surface water. These results are fundamentally different than what was observed for most VOCs, where surface water pollution evaporated, but groundwater concentration persisted. Nonetheless, considering that disinfectant byproducts are only created when disinfected water reacts with organic matter, it is reasonable to expect decaying plant matter to mostly end up in surface water sources. 
+
+Pre-treatment trends are not perfect for either source water. Groundwater coefficient at -1 being significant at the 10\% implies we are not able to make any strong conclusions for groundwater. Surface water coefficients at time -3 and -2 vary around 0, but are all insignificant and time -1 is almost exactly zero. Therefore, the strong positive coefficient trend at 4.3\% end of treatment (significant at 10\% level) and continuing upwards to 7.6\% three years after meets model assumptions.
+
+\begin{figure}[H]
+    \centering
+    \caption{TTHM Event Study Estimates}
+    \label{fig:tthm_combined}
+    
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Groundwater}\\[4pt]
+        \includegraphics[width=\textwidth]{results/tthm_results/paper_tthm_GW_main.png}
+        \caption*{\footnotesize $n=33{,}777$ obs $|$ 653 treat events, 3{,}737 control events}
+        \label{fig:tthm_gw}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water}\\[4pt]
+        \includegraphics[width=\textwidth]{results/tthm_results/paper_tthm_SW_main.png}
+        \caption*{\footnotesize $n=24{,}998$ obs $|$ 357 treat events, 2{,}758 control events}
+        \label{fig:tthm_sw}
+    \end{subfigure}
+
+\end{figure}
+
+
+    \subsection{Disadvantaged Group Interactions}
+
+To fully understand the costs droughts can impose on U.S. drinking water, it is crucial to study potential inequalities in minority or disadvantaged populations. \autoref{tab:interaction_effects} presents the results of the interacted event study from Equation \eqref{eq:event_interactions} using the Hispanic/Latino population proportion of each county, the black population proportion and the median household income. In the interacted model, coefficients interpretations change slightly. The baseline treatment effect (blue line in the graphs) represents the theoretical impact of drought if the interaction variable (population share or income) is zero. Instead, the treatment $\times$ interaction coefficients shown in the table (orange/red/purple lines in figures) estimate the additional rate of change experienced by the group of interest compared to the baseline effect. A significant positive interaction estimate with parallel trends holding implies drought has a stronger effect on that group compared to others, but not necessarily that drought causes a higher concentration in that chemical. To find the full effect of drought on the interacted group requires adding the baseline coefficient with the interaction coefficient times the population share (or median income). 
+
+
+\begin{table}
+\centering
+\caption{Interaction Effects: Event Study Coefficients at $t=-1$, $t=2$, and $t=4$}
+\label{tab:interaction_effects}
+{\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{llcccccccc}
+\toprule
+ &  & \multicolumn{4}{c}{GW} & \multicolumn{4}{c}{SW} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+ & $t$ & IOC & VOC & Arsenic & TTHM & IOC & VOC & Arsenic & TTHM \\
+\midrule
+\multirow[t]{6}{*}{Latino} & $-1$ & -0.149** & 0.094 & -0.027 & -0.111** & -0.097 & -0.001 & -0.109 & -0.135 \\
+ &  & (0.072) & (0.066) & (0.083) & (0.053) & (0.092) & (0.084) & (0.118) & (0.101) \\
+ & $2$ & -0.123* & 0.013 & 0.064 & -0.050 & -0.059 & -0.043 & -0.237* & -0.149 \\
+ &  & (0.074) & (0.077) & (0.074) & (0.067) & (0.117) & (0.078) & (0.138) & (0.100) \\
+ & $4$ & -0.076 & 0.012 & 0.080 & -0.111 & 0.217 & -0.078 & -0.246*** & -0.242* \\
+ &  & (0.147) & (0.087) & (0.064) & (0.109) & (0.142) & (0.081) & (0.091) & (0.135) \\[4pt]
+\midrule
+\multirow[t]{6}{*}{Black} & $-1$ & 0.077 & -0.215** & -0.053 & -0.044 & 0.237* & -0.017 & 0.114 & 0.078 \\
+ &  & (0.086) & (0.088) & (0.062) & (0.065) & (0.131) & (0.121) & (0.106) & (0.124) \\
+ & $2$ & 0.150 & 0.144 & -0.056 & -0.077 & 0.156 & 0.087 & 0.192* & -0.184 \\
+ &  & (0.097) & (0.116) & (0.063) & (0.118) & (0.174) & (0.121) & (0.112) & (0.136) \\
+ & $4$ & 0.139 & 0.097 & -0.067 & -0.050 & 0.166 & 0.120 & 0.267** & -0.064 \\
+ &  & (0.144) & (0.124) & (0.073) & (0.123) & (0.214) & (0.124) & (0.106) & (0.186) \\[4pt]
+\midrule
+\multirow[t]{6}{*}{Income} & $-1$ & 0.001 & 0.039** & 0.007 & -0.008 & -0.021 & -0.009 & -0.017 & -0.004 \\
+ &  & (0.020) & (0.017) & (0.013) & (0.013) & (0.019) & (0.015) & (0.018) & (0.018) \\
+ & $2$ & -0.017 & -0.001 & -0.001 & -0.017 & -0.024 & -0.003 & 0.016 & 0.036** \\
+ &  & (0.021) & (0.021) & (0.016) & (0.019) & (0.018) & (0.017) & (0.016) & (0.014) \\
+ & $4$ & 0.014 & 0.009 & -0.006 & 0.016 & -0.026 & -0.006 & 0.007 & 0.042** \\
+ &  & (0.022) & (0.023) & (0.011) & (0.017) & (0.019) & (0.017) & (0.014) & (0.016) \\
+\bottomrule
+\end{tabular}}
+\begin{minipage}{\linewidth}
+\vspace{4pt}
+\footnotesize\textit{Notes:} All specifications include time and county fixed effects.
+Standard errors clustered at the county level reported in parentheses.
+Income interaction coefficient scaled by factor of $\frac{1}{10}$.
+* $p<0.10$, ** $p<0.05$, *** $p<0.01$
+\end{minipage}
+\end{table}
+
+
+        \subsubsection{IOC Interactions} 
+
+First we look at how IOC concentration disproportionately affects Hispanic/Latino, Black, and low income groups. \autoref{fig:ioc_interactions_2} reports two of the most significant relationships with baseline coefficients in blue and interaction estimates in orange for Latino or red for Black communities. All interaction figures can be referenced in \autoref{fig:ioc_interactions_full} in the Appendix along with exact coefficients in \autoref{tab:interaction_effects_full}, but for the most part, any excluded interaction failed to meet assumptions or showed no significant effects. 
+
+Surface water parallel trends for the Latino interaction effect are not perfect, but confidence intervals all contain zero, and then year 3 and on are estimated at roughly 20\% each. However, there are a few noticeable issues in these results. For one, it is strange that at treatment year, the estimate is negative instead of continuing on a steady trajectory upward like the values around it. There is also a lot of noise in the coefficients due to low variation in Hispanic/Latino population share among counties and because interaction estimates inherently involve more uncertainty. Both the pre trend assumptions and post treatment analysis are now much harder to interpret since the true effect may lie in such a large range of values. For instance, 1 year after treatment, the 95\% confidence interval suggests we can expect the true IOC interaction effect to be anywhere between -5\% to 42\% higher as Hispanic/Latino share increases by one percentage point. Not only does this range contain zero, preventing us from rejecting a null effect as a possibility, but there is an extremely large range of positive values even if we did. Using a binary variable for counties with Hispanic populations in the upper 90th percentile is one way to estimate a similar effect, but with smaller confidence intervals, and will be further explored in robustness checks
+
+Looking at Black population share, groundwater IOC concentration has a significantly higher impact on Black communities of around 3.1\% compared to others 1 year after treatment. Concentration appeared be slightly increasing before the drought, but none of the estimates were statistically different from 0. Remaining interaction and source water combinations are omitted for brevity, as they provided little meaningful results, but can be found in the Appendix.
+
+\begin{figure}[H]
+    \centering
+    \caption{IOC Event Study Estimates by Demographic Interaction}
+    \label{fig:ioc_interactions_2}
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water --- Latino Share}\\[6pt]
+        \includegraphics[width=\textwidth]{results/IOC_results/paper_IOC_SW_Latino.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Groundwater --- Black Share}\\[6pt]
+        \includegraphics[width=\textwidth]{results/IOC_results/paper_IOC_GW_Black.png}
+    \end{subfigure}
+\end{figure}
+
+
+        \subsubsection{VOC Interactions}
+
+Although VOC displayed some increasing trends in groundwater after drought, most of the interaction effects were largely either inconclusive due to poor parallel trends, or simply displayed no disproportionate effect. Interaction plots are reported in the Appendix (See \autoref{fig:voc_interactions}) for reference. 
+
+
+        \subsubsection{Arsenic Interactions}
+
+Two arsenic results in \autoref{fig:arsenic_interactions_2} (all effects in Appendix \autoref{fig:arsenic_interactions_full}) show distinct trends. The surface water interaction effect of treatment with Latino population share is negative at roughly 20\% for time 2-5, meaning arsenic concentration changes at a slower rate during drought as Latino proportion increases. On the other hand, there is a slight non-significant dip in the event year -1, suggesting the disproportionate arsenic effect may have already been decreasing before drought, and thus the negative effects after are not caused by treatment. Even though by event time 5 we estimate coefficients as low as a -26\%, a compounding pre-treatment trend could reach these low levels.
+
+The inverse relationship to the Latino interaction is observed in Black arsenic surface water. As Black population proportion increases, those counties experience a more positive rate of change in arsenic. Once again, there is a small pre-treatment increase at event time -1 (not significant) that puts the latter coefficients into question, but 3 years after treatment the effect is estimated to be over 40\%. All confidence intervals are noisy, but the Black interaction effect is one of the largest seen in the paper.
+
+
+\begin{figure}[H]
+    \centering
+    \caption{Arsenic Event Study Estimates by Demographic Interaction}
+    \label{fig:arsenic_interactions_2}
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water --- Latino Share}\\[6pt]
+        \includegraphics[width=\textwidth]{results/arsenic_results/paper_arsenic_SW_Latino.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water --- Black Share}\\[6pt]
+        \includegraphics[width=\textwidth]{results/arsenic_results/paper_arsenic_SW_Black.png}
+    \end{subfigure}
+\end{figure}
+
+
+        \subsubsection{TTHM Interactions}
+
+The two TTHM interactions as presented in \autoref{fig:tthm_interactions_2} (all effects in Appendix \autoref{fig:tthm_interactions_full}) display some unexpected relationships. Black TTHM surface water interactions are only statistically significant at the 10\% level 1 year after drought at -28.5\%, meaning Black populations suffer less from TTHMs during drought than others. Due to the high noise in the estimates, the parallel trends confidence intervals appear to easily contain zero, however, this is likely misleading since some coefficients are estimated as high as 10\% pre shock which is still a large increase in the treatment group that happened independent from drought. 
+
+Another interesting trend in the TTHM results is the income interaction in surface water. The positive values suggest higher income groups have greater rates of change for TTHM of around 3.6\% at treatment end and 4.2\% one year compared to others. Specifically, when household median income increases by \$10,000, TTHM concentration goes up by an additional 4\% compared to baseline. 
+
+
+\begin{figure}[H]
+    \centering
+    \caption{TTHM Event Study Estimates by Demographic Interaction}
+    \label{fig:tthm_interactions_2}
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water --- Black Share}\\[6pt]
+        \includegraphics[width=\textwidth]{results/tthm_results/paper_tthm_SW_Black.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water --- Median HH Income}\\[6pt]
+        \includegraphics[width=\textwidth]{results/tthm_results/paper_tthm_SW_income.png}
+    \end{subfigure}
+\end{figure}
+
+
+    \subsection{Limitations}
+
+One of the main limitations in the design of this study is the possible failure to meet SUTVA. As mentioned in Section \ref{sec:methods}, SUTVA requires one county's treatment status to not affect another county's outcome. Drought must not influence the chemical concentration of a county in the control group, and conversely, a control group's lack of drought must not affect the concentration in a treatment county. Not only is this assumption not easily testable, but it also has a real risk of being violated in this case study. 
+
+Theoretically, two counties could be sourcing their water from the same lake or underground reservoir.  First, we do not have data on where the water source is located, and whether it sits in an area affected by drought or not. A control county not in drought could be collecting water from a source that is impacted by drought, or the other way around. It may be fair to assume that most counties collect water from nearby, and drought conditions are unlikely to change significantly across a single boundary. Therefore, a county in an area with PDSI $\le$ -3, is unlikely to get water from a source experiencing neutral conditions (-2 $\lt$ PDSI $\lt$ 2) since there is a buffer of one PDSI unit between control and treatment definitions. 
+
+More concerning to the causal design, though, is the inability to track water flows and pollution dispersal. Studying the distribution of point source pollution (factory waste water release point) and non-point source pollution (agricultural runoff) can be very difficult because of complicated water systems and is the subject of an extensive literature \citep{gilliland1987geographic, wan2022novel}.  Predicting the source of pollution, what water bodies it may affect, and how concentrated pollution may be in different areas is beyond the scope of this paper, but remains one of the central limitations to identifying causal drought effects.
+
+
+    \subsection{Robustness Checks}
+
+To verify the validity of the event-study estimates, we run several robustness checks. For the main effects presented in \autoref{sec:main_effect}, it is possible that what was identified as a potentially significant result may actually be driven by a small subset of influential observations. Alternatively, by making small adjustments to the event study specification, robustness testing can verify if results are actually caused by drought, and not some pre-existing trends that continued throughout the treatment.
+
+        \subsubsection{Main Effect Placebo and Alternate PDSI Threshold Tests}
+
+For each chemical, we perform three different types of robustness checks on the main effect. The first is a placebo test, which randomly assigns treatment and control groups with the same split proportions as the original groupings (gray dotted line in the plots). If the results from Section \ref{sec:main_effect} are robust, then we should observe a flat insignificant trend along zero throughout all event years. We also test different variations of treatment and control definitions. Results under strict treatment define the two year drought period using PDSI values less than -4 (red dotted squares in the plots) and strong control uses PDSI between -1 and 1 to define a neutral period (green dotted triangles). In these plots, we would ideally see roughly the same trend as observed in the original main effects coefficients, except slightly larger intervals due to reduced observations. For comparison, the original main effect is plotted in blue, with confidence intervals omitted in the strict treatment/strong control plot to improve clarity.
+
+Beginning with IOC in \autoref{fig:IOC_robustness}, the placebo tests do not show any deviations from expectations as they display no relationship in both source water types. The IOC groundwater placebo estimates remain very flat around zero, making the decreasing IOC finding more robust. The strict and strong variations of treatment and control assignment also tell a similar story as the main effect. Although the parallel trends fail under the different treatment and control groups, the post drought end years are all roughly the same in groundwater. For surface water, the strict treatment estimates are all very low, but this is due to very low pre-treatment estimates. The different treatment/control definitions limit the comparability of the two groups and are not able to support nor deny the initial finding.
+
+\begin{figure}[h]
+    \centering
+    \caption{IOC Event Study Robustness Checks}
+    \label{fig:IOC_robustness}
+    % Row 1
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Groundwater --- Placebo}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/IOC/placebo_robust_IOC_GW.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Groundwater --- Strict \& Strong}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/IOC/strict_strong_combined_IOC_GW.png}
+    \end{subfigure}
+    \vspace{12pt}
+    % Row 2
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water --- Placebo}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/IOC/placebo_robust_IOC_SW.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water --- Strict \& Strong}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/IOC/strict_strong_combined_IOC_SW.png}
+    \end{subfigure}
+\end{figure}
+
+When analyzing the VOC drought effect, we initially found that concentration increased in groundwater, and slightly increased in surface water, although not statistically significant. The placebo tests in \autoref{fig:VOC_robustness} reinforce the first finding, showing that there is no positive effect when events are randomly shuffled into treatment. However, the strict and strong robustness tests do not necessarily show the same pattern. Using the strong control group, we observe very similar coefficients, but larger confidence intervals that make estimates insignificant, but the strict treatment has too much noise to make any strong conclusions. Since the alternate treatment definitions do not refute the initial findings, the robustness checks suggest groundwater VOC may actually increase after drought.
+
+\begin{figure}[h]
+    \centering
+    \caption{VOC Event Study Robustness Checks}
+    \label{fig:VOC_robustness}
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Groundwater --- Placebo}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/VOC/placebo_robust_VOC_GW.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Groundwater --- Strict \& Strong}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/VOC/strict_strong_combined_VOC_GW.png}
+    \end{subfigure}
+    \vspace{12pt}
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water --- Placebo}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/VOC/placebo_robust_VOC_SW.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water --- Strict \& Strong}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/VOC/strict_strong_combined_VOC_SW.png}
+    \end{subfigure}
+\end{figure}
+
+Comparing arsenic to the placebo tests in \autoref{fig:arsenic_robustness}, the flat slopes around zero for the gray dotted lines reinforce the initial findings for both source water types. Referring instead to the different treatment definitions, groundwater strict treatment does show an increasing trend at the drought end mark and a year after, although noisy estimates prevent from making any statistical conclusions. The strong control group, though, has some negative estimates with only one positive post drought coefficient, casting some doubt on initial groundwater arsenic increase findings. Looking instead at surface water, the statistically significant negative estimates in the placebo test suggest the decreasing arsenic result may either be due to some extreme values or random chance. Nevertheless, both treatment group variations seem to display decreasing coefficients. Both results remain a little unclear with neither robustness check strongly supporting nor refuting the initial finding, but the surface water decrease is the most credible of the two.
+
+
+\begin{figure}[h]
+    \centering
+    \caption{Arsenic Event Study Robustness Checks}
+    \label{fig:arsenic_robustness}
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Groundwater --- Placebo}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/arsenic/placebo_robust_arsenic_GW.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Groundwater --- Strict \& Strong}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/arsenic/strict_strong_combined_arsenic_GW.png}
+    \end{subfigure}
+    \vspace{12pt}
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water --- Placebo}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/arsenic/placebo_robust_arsenic_SW.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water --- Strict \& Strong}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/arsenic/strict_strong_combined_arsenic_SW.png}
+    \end{subfigure}
+\end{figure}
+
+Lastly, looking at TTHMs, we first found no effect in groundwater sources, which is confirmed in the strict and strong plot that illustrates other flat estimates. There is an increase in strong control after the 2 year drought period, but this appears to mostly be caused from high pre trends. On the other hand, surface water TTHM demonstrated a strong positive relationship after drought. However, the placebo test suggests a possibly decreasing concentration before drought began and a higher year 5 value either due to a few influential observations or random chance. It is possible that with a different random seed, the placebo test would display a flatter trend across zero, but multiple statistically significant placebo estimates are not ideal for causal inference. In support of the positive TTHM effect, the strong control group shows a very high and significant increase after drought, although pre trends were already a little high. Strict treatment also slightly increases at treatment year, but pre trends are bad and noisy estimates are not significant. All together, it appears that TTHMS have no effect in groundwater, but in surface water, even a little bit of drought (PDSI $\approx$ 2) may be leading to higher levels of TTHM.
+
+\begin{figure}[h]
+    \centering
+    \caption{TTHM Event Study Robustness Checks}
+    \label{fig:tthm_robustness}
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Groundwater --- Placebo}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/tthm/placebo_robust_tthm_GW.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Groundwater --- Strict \& Strong}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/tthm/strict_strong_combined_tthm_GW.png}
+    \end{subfigure}
+    \vspace{12pt}
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water --- Placebo}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/tthm/placebo_robust_tthm_SW.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \textbf{Surface Water --- Strict \& Strong}\\[6pt]
+        \includegraphics[width=\textwidth]{results/robustness/tthm/strict_strong_combined_tthm_SW.png}
+    \end{subfigure}
+\end{figure}
+
+
+        \subsubsection{Interaction Indicator Variables Comparison}
+
+In the previous section, six notable interaction relationships were identified among IOC, Arsenic, and TTHMs. In the following figures, these relationships will be tested using indicator variables to represent counties with high Latino/Black populations or low income. For Latino and Black populations, the first column uses an indicator of 1 if a county is at or above the 90th percentile of the sample's Latino/Black distribution while the second column uses a stricter cutoff using the 95th percentile. Income dummy variables used a 10th percentile, and then a looser 15th percentile threshold since low variation in the strict cutoff results in wide confidence intervals. The different thresholds are shown with their distribution in \autoref{fig:cutoff_distribution}. The 90th and 95th percentiles for Latino's corresponds to population proportions over  30\% and 46\% respectively. For Black communities, the 90th percentile is population shares over 31\% and 95th percentile is over 41\%. The household income 10th percentile is at \$32,000 and 15th percentile is at \$34,000.
+
+\begin{figure}[h]
+    \centering
+    \caption{Binary Cutoffs with Distribution}
+    \label{fig:cutoff_distribution}
+    \includegraphics[width=\textwidth]{results/other/binary_cutoff_distribution.png}
+\end{figure}
+
+Using a binary variable instead of continuous answers a slightly different question on whether Latino/Black populations in the top 90/95th percentile have a different effect on concentration from drought compared to those below the threshold. Using the dummy variable implies counties in the 89th percentile are treated as completely different than those in the 90th. If the drought effect on chemical concentrations are truly different for some socioeconomic groups, we would expect the following figures to display the same trends identified in the previous results section.
+
+Among IOC heterogeneous impacts, surface water Latino and groundwater Black relationships stood out as potentially significant, although parallel trends assumptions were not perfect. \autoref{fig:ioc_binary_selected} reports the same relationships using two different binary interaction variables instead of the continuous ones. Using a 90th percentile threshold, confidence intervals are very wide, and parallel trends are even worse than with the continuous variable, but the post treatment effect after one year is very large. Using the 95th percentile provides a slightly more robust estimate with improved parallel trends, but they are still consistently negative, with small increases after treatment. The robustness checks make the final result inconclusive since they continue to display negative pre trends and large confidence intervals. Treatment county IOCs appear to be systematically decreasing before drought, so any result after fails to meet necessary causal assumptions.
+
+In contrast, the robustness checks for the groundwater Black effect reinforced the initial increase in concentration finding. Using the continuous variable, there was a sharp increase, but pre trends were also high. Using the 90th percentile threshold improved parallel trends significantly, and the increase in IOC concentration for Black communities was still present. The effect is dampened in the 95th percentile threshold, but not enough to reject the finding.
+
+% IOC
+\begin{figure}[h]
+    \centering
+    \caption{IOC Event Study: Selected Demographic Interactions}
+    \label{fig:ioc_binary_selected}
+
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \underline{Continuous}\\[12pt]
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \underline{90th Percentile Threshold}\\[12pt]
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \underline{95th Percentile Threshold}\\[12pt]
+    \end{subfigure}
+
+        \vspace{5pt}
+
+    Surface Water --- Latino Share\\[4pt]
+
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/IOC_results/paper_IOC_SW_Latino.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/IOC_results/binary_IOC_SW_Latino.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/IOC_results/strict_binary_IOC_SW_Latino.png}
+    \end{subfigure}
+
+    \vspace{8pt}
+    Groundwater --- Black Share\\[4pt]
+
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/IOC_results/paper_IOC_GW_Black.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/IOC_results/binary_IOC_GW_Black.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/IOC_results/strict_binary_IOC_GW_Black.png}
+    \end{subfigure}
+
+\end{figure}
+
+Shifting focus to arsenic concentration, the original analysis using continuous variables found that Latino's may face lower surface water exposure with respect to others and Black communities face higher surface water arsenic pollution compared others. As with many of the interaction results, original parallel trends were imperfect, but using the 90th percentile cutoff found in \autoref{fig:arsenic_binary_selected} creates nearly perfect pre trends that are followed by a slow and steady decrease. By event time 4, the estimates are statistically significant at about -10\%. Using a stricter 95th percentile explains a similar story, although coefficients stop being significant. The robustness checks support the conclusion that Hispanic/Latino communities may experience lower levels of Arsenic during drought in comparison with the general population.
+
+Surface water arsenic showed a strong positive effect in Black populations and the binary variable robustness checks support the original findings. Pre-drought trends remain close to zero, and most estimates after treatment year are statistically significant at the 5\% level. All results suggest that counties with a high proportion or black residents are exposed to higher levels of arsenic.
+
+% Arsenic
+\begin{figure}[h]
+    \centering
+    \caption{Arsenic Event Study: Selected Demographic Interactions}
+    \label{fig:arsenic_binary_selected}
+
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \underline{Continuous}\\[12pt]
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \underline{90th Percentile Threshold}\\[12pt]
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \underline{95th Percentile Threshold}\\[12pt]
+    \end{subfigure}
+
+        \vspace{5pt}
+
+    Surface Water --- Latino Share\\[4pt]
+
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/arsenic_results/paper_arsenic_SW_Latino.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/arsenic_results/binary_arsenic_SW_Latino.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/arsenic_results/strict_binary_arsenic_SW_Latino.png}
+    \end{subfigure}
+
+    \vspace{8pt}
+    Surface Water --- Black Share\\[4pt]
+
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/arsenic_results/paper_arsenic_SW_Black.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/arsenic_results/binary_arsenic_SW_Black.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/arsenic_results/strict_binary_arsenic_SW_Black.png}
+    \end{subfigure}
+
+\end{figure}
+
+Non-zero TTHM relationships included surface water in Black communities and surface water in low income areas. The original continuous Black population share interaction variable results displayed a negative relationship with noisy estimates. The robustness checks in \autoref{fig:tthm_binary_selected} also display a decreasing trend in the 90th percentile threshold with good parallel trends, although none of the coefficients are significant. Using the 95th percentile cutoff the pre-drought fail, and don't allow us to make strong conclusions.  
+
+Section 4.2.4 also identified a possible positive relationship with rising income and larger TTHM concentration. The indicator variable model is not able to support any conclusion. Using the lower 10th percentile, estimates are very noisy, likely due to low variation in the reduced number of samples, and significant relationships are hard to identify. The 15th percentile threshold reduces noise, but shows an opposite trend to the original finding and does not improve on pre-treatment trends. The final TTHM results lack robustness and offer limited additional explanatory power.
+
+% TTHM
+\begin{figure}[h]
+    \centering
+    \caption{TTHM Event Study: Selected Demographic Interactions}
+    \label{fig:tthm_binary_selected}
+
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \underline{Continuous}\\[12pt]
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \underline{90th Percentile Threshold}\\[12pt]
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \underline{95th Percentile Threshold}\\[12pt]
+    \end{subfigure}
+
+        \vspace{3pt}
+
+    Surface Water --- Black Share\\[4pt]
+
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/tthm_results/paper_tthm_SW_Black.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/tthm_results/binary_tthm_SW_Black.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/tthm_results/strict_binary_tthm_SW_Black.png}
+    \end{subfigure}
+
+    \vspace{8pt}
+
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \underline{Continuous}\\[12pt]
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \underline{10th Percentile Threshold}\\[12pt]
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \underline{15th Percentile Threshold}\\[12pt]
+    \end{subfigure}
+
+        \vspace{3pt}
+    Surface Water --- Median Household Income\\[4pt]
+
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/tthm_results/paper_tthm_SW_income.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/tthm_results/binary_tthm_SW_income.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{results/tthm_results/strict_binary_tthm_SW_income.png}
+    \end{subfigure}
+
+\end{figure}
+
+
+
+\section{Interpretation and Policy Implications}
+
+    \subsection{Main Effect Interpretation}
+
+In Section \ref{sec:Results} we identified various interesting results that can be roughly summarized in \autoref{tab:summary_findings}. Beginning with the main drought effects, groundwater VOC, groundwater arsenic, and surface water TTHM all appeared to increase, with robustness checks neither strongly enforcing nor refuting the findings. Meanwhile, groundwater IOC and surface water arsenic decreased with robustness checks supporting the negative effect in arsenic. The following discussion will clarify how to interpret the results \textit{assuming all causal requirements are met} and speculate on the potential mechanisms that explain how drought causes changes in chemical concentration.
+
+\begin{table}[h]
+\centering
+\caption{Summary of Main Findings}
+\label{tab:summary_findings}
+\begin{tabular}{lcc}
+\toprule
+ & Groundwater & Surface Water \\
+\midrule
+\multicolumn{3}{l}{\textit{Panel A: Main Effects}} \\[4pt]
+IOC     & Decrease& No Effect \\[6pt]
+VOC     & Increase & No Effect \\[6pt]
+Arsenic & Increase & Decrease*\\[6pt]
+TTHM    & Inconclusive & Increase \\[6pt]
+\midrule
+\multicolumn{3}{l}{\textit{Panel B: Demographic Heterogeneity}} \\[4pt]
+IOC $\times$ Latino Share     & ---           & Inconclusive\\[6pt]
+IOC $\times$ Black Share      &  Increase*& --- \\[6pt]
+Arsenic $\times$ Latino Share & ---           & Decrease*\\[6pt]
+Arsenic $\times$ Black Share  & ---           & Increase*\\[6pt]
+TTHM $\times$ Black Share     & ---           & Decrease\\[6pt]
+TTHM $\times$ Income          & ---           & $\approx$ Increase\\[6pt]
+\bottomrule
+\end{tabular}
+\begin{minipage}{\linewidth}
+\vspace{4pt}
+\footnotesize\textit{Notes:} Table summarizes the direction of event study coefficients in the post-treatment period. 
+``No Effect'' indicates coefficients are small and statistically insignificant throughout. 
+``Inconclusive'' indicates large confidence and poor parallel trends in robustness checks. 
+``*'' Result held true in robustness checks 
+$\approx$ Result initially appeared strong, but failed at least one robustness check.
+``---'' indicates the interaction was not a primary finding for that water source type.
+\end{minipage}
+\end{table}
+
+
+Beginning with groundwater IOC, if we assume all causal assumptions hold, two years of severe drought causes IOC concentration to decrease by 1.6\% (not significant) and by 8\% (95\% CI: [4\%, 12\%]) one year later. Although the trend may be surprising, reduced rainfall during drought is known to lower groundwater recharge. Theoretically, slower recharge can either increase natural contamination due to water's longer contact with chemicals rich rocks \citep{IGS2021drought} or decrease concentration since there is less water that carries human surface pollution into underground reservoirs. Based on the results, the latter appears to dominate with significantly lower IOC concentration in groundwater after drought. Unexpectedly, the effects persist up to three years after treatment, suggesting IOCs could take a few years to return to normal conditions. In contrast, surface water IOC appears to have no significant change at any point due to drought. Looking at these results, the data suggests that IOCs never really increase in concentration during droughts, and therefore actually decrease in groundwater due to reduced rainfall.
+
+Next, analyzing VOCs, we found that the drought treatment led to 2\% (not significant) increase in groundwater, with concentration up to 6.5\% higher (95\% CI: [1\%, 12\%]) than baseline 3 years after drought. The characteristic property that makes these chemicals "volatile" is their low boiling point that makes them easily evaporate. Therefore, VOCs tend to quickly evaporate away in surface water, especially during typical high drought temperatures, but can remain persistent in groundwater. As mentioned in the previous paragraph, reduced rainfall can decrease groundwater recharge during drought, but when wet conditions return, all the harmful VOCs that built up during drought will enter the water system at once. An unexpected shock in groundwater VOC will make it harder for water systems to keep concentration at normal levels if their infrastructure typically handles consistently lower quantities. The evaporation characteristic of VOCs may explain why surface water effect is insignificant compared to groundwater.
+
+Considering Arsenic as a type of IOC, if we assume the aggregated IOCs truly have no effect from drought as theorized earlier, arsenic appears to stand out as one chemical that may actually increase. The event study result suggested drought decreased arsenic concentration in surface water by 4.2\% (not significant) and up to 8.4\% (95\% CI: [3\%, 14\%]). In groundwater, drought caused arsenic to increase by 3.3\% (only significant at 10\% level) 2 years after treatment. The most likely cause of this difference is that drought does not impose a geological effect to mechanically increase natural IOCs, but instead, human activities are specifically leaking arsenic into waterways. For instance, phosphate fertilizers have been shown to improve crop resilience during drought \citep{shirmohammadi2020improved}, but many of these types of fertilizers also contain inorganic arsenic which can pollute waterways during these dry periods \citep{mortvedt1995heavy}. The increase application of arsenic heavy pollutants during drought explains the slight surge in concentration after treatment. Furthermore, slower aquifer recharge means prolonged exposure to arsenic, allowing the chemical to dissolve into groundwater at a higher concentrations than surface water, especially during drought \citep{Sanchez2017arsenic}.
+
+Finally, event study results saw that drought increased surface water TTHM by 4.3\% (not significant) and 7\% 2 years after (95\% CI: [1\%, 14\%]). During severe drought, as crops or other natural plants die off, they can end up lakes, rivers, and overground reservoirs. At this stage, the organic matter has not yet come into contact with chlorine, meaning it is still not in VOC form and thus will not evaporate at the surface. Once the polluted surface water reaches PWS, the water is disinfected and immediately sent into the distribution network where chemical reactions create TTHMs, but don’t have a chance to evaporate until after they have reached people’s homes. Groundwater does not show the same trends since there is less organic matter that can percolate through the soil. 
+
+    \subsection{Interaction Effect Interpretation}
+
+The two interaction effects for IOC with potentially significant trends were surface water Latino and groundwater Black communities. After robustness checking, surface water Latino interaction was left inconclusive, but groundwater Black share showed evidence of a positive trend. Although overall IOC decreased, Black populations faced higher exposure than others. Using the 90th percentile threshold model since it has the best parallel trends, we can say drought causes the top 10\% of counties with the highest Black population to have about 15\% higher IOC concentration than others (assuming other causal assumptions hold too).
+
+Looking at arsenic, surface water sources in Latino dense communities tend to have lower arsenic, while Black communities have higher concentrations. Both these results appeared to hold up against robustness checks. Using the 90th percentile threshold models with nearly perfect parallel trends, we can say 2 years after drought treatment, arsenic concentration is 10\% (95\% CI: [1\%, 11\%]) lower in the top 10\% of Latino communities compared to others. Moreover, in the following three years after prolonged drought, we estimate the top 10\% of Black communities experience 6-10\% higher arsenic than others with smaller intervals of $\pm$5\% around the estimates.
+
+Past research has suggested that the reason Black or Latino populations face higher levels of drinking water contamination is due to proximity to industrial or agricultural areas that release chemicals into their environment \citep{mohai2009racial}. This is one reason the negative effect on Latino surface water arsenic is interesting since it suggests either drought is mechanically decreasing the concentration in the water supply of Hispanic/Latino groups, or that water treatment was more effective for these groups after drought. The latter may be true if PWS know that farmers may be applying more arsenic containing fertilizer during droughts, and conduct more rigorous arsenic testing in nearby farming populations during this time. The more concerning relationship in terms of public health is the higher IOC and arsenic concentrations in Black communities. The results suggest that arsenic and other IOC pollution during drought may be coming from industrial production more closely associated with Black communities and less correlated with Latino. Looking at the literature, a paper from \citet{ozsoy} found that drought can have strong impacts on banks due to the entire economy suffering from these dry periods. With this same interpretation, it is possible that the industrial sector near Black populations face higher costs during drought, and therefore pay less attention limiting environmental pollution, that eventually shows up in the drinking water in Black communities.
+
+Shifting focus to TTHMs, we first found that Black communities could potentially face lower concentration levels, but noisy estimates and inconclusive robustness checks limited the possibility of any strong conclusions. Surface water TTHMS also appeared to increase in higher income communities with good parallel trends, but very large intervals and poor parallel trends in robustness checks once again failed to support the initial findings in either direction. If we assume less noisy estimates in the robustness checks would support the surface water income result, and all other causal assumptions holding, we could say two years of severe drought causes TTHMs to increase in higher income communities by 3.6\% ($\pm$ 2.8\%) with lagged effects up to three years later around similar levels.
+
+Since the surface water TTHM event study using the continuous income variable had the most credible causal claim, we provide a possible explanation for this relationship. Normally, high income communities likely have more money to invest in up to date clean water infrastructure and tend to be located further away from industrial areas that lead to chemical pollution. One reason a disinfectant byproduct such as TTHM may increase in high income communities during drought, though, is due to over disinfection during hotter drought periods. Evidence has demonstrated that higher temperatures increase bacterial growth, and in effect, may lead higher income communities to be overcautious by applying higher levels of disinfectants \citep{waegenaar2024impact}. Furthermore, high income communities may normally use more water for non essential needs such as watering lawns compared to low income that use most of their water for daily tasks. Then, during drought periods, high earners have the option to scale back on non-essential water use. Distributing the same amount of water with less consumption, creates longer stagnation periods in the distribution system, which is responsible for higher reaction time with chlorine and thus increased TTHM concentration.
+
+
+    \subsection{Policy Implications}
+
+The event study results have demonstrated that two year drought can have significant impacts on chemical concentration, and the effects are not always in the direction we might expect. Furthermore, the costs drought imposes on societies drinking water are not felt evenly across all socioeconomic groups. Important policy reform and investment decisions are necessary to adapt to the increasing effects of climate change and mitigate drought impacts. For example, the literature has identified the agricultural sectors as one of the main culprits to drinking water pollution, especially for the chemicals analyzed in this study. \citet{morris2016california}  discuss farming approaches during drought that focus on long term economic and environmental sustainability as opposed to short term crop yield maximization. Maintaining soil health through crop rotation, cover cropping, no-till farming, or fallow periods can reduce the amount of chemical fertilizers needed while maintaining high crop yields. Organic farming would also decrease agriculture pollution and can also increase soil water retention by 20-40\% \citep{mader2002soil}. In addition, improved water management using drip irrigation, water harvesting, or optimized irrigation timing using modern climate prediction tools can reduce long term dry conditions that may lead to sudden pollution shocks when rain follows the drought period. 
+
+Other important methods to consider in policy planning are investment into improved sanitation infrastructure and stricter sampling regulation at the PWS level. Proper funding is especially necessary to ensure equitable access to clean drinking water among all socioeconomic groups. PWS serving specific minority groups can often face resource constraints that prevent them from providing the best service to their water district. Some important funding projects in the past have been the EPA's Clean Water State Revolving Fund (SRF) which have appropriated \$1.6 billion in capitalization grants for fiscal year 2025 or the the Inflation Reduction Act (IRA) which directed \$550 million to cover up to 100\% of water projects in disadvantaged communities \citep{Ramseur2025water}. However, many of these projects are threatened to cuts or elimination with changing administrations which will exacerbate drought's impacts on drinking water. To ensure the health of all Americans, new administrations need to ensure water quality funding continues, especially in disadvantaged communities as climate change increases drought severity. Lastly, PWS need to ensure they follow the most up to date research on drinking water quality volatility, especially as climate change makes severe weather shocks more frequent.
+
+\section{Conclusion}
+
+As climate change threatens to transform society, and is already imposing costs on the economy, it is important to fully understand how severe climate conditions could impact our every day lives. Drought frequency and severity is one issue expected to only get worse with a warming planet, but its effects can be very difficult to follow. Past research has already found some evidence of chemical changes during dry periods, and other branches of the literature have also noticed disproportionate effect on minority populations. Using an event study design, and very precise treatment and control group definitions, this paper attempts to estimate the causal impact of drought on drinking water quality, and combine these two branches of research to analyze how drought imposes heterogeneous effects on underprivileged communities. We find that drought increases groundwater volatile organic chemicals, groundwater arsenic and surface water trihalomethanes, while decreasing groundwater inorganic chemicals and surface water arsenic. Furthermore, Latino's appeared to be exposed to lower arsenic concentrations than others while Black communities faced higher levels. There was also some evidence to suggest groundwater inorganic chemicals were higher in Black populations and trihalomethanes were higher in wealthier communities, but noisy robustness checks and imperfect pre trends prevent any strong conclusions.
+
+Further research should explore how else drought imposes costs on societies, and how specific groups may face a higher burden. Studying the effects and strategies for mitigation/adaptation for climate change are also important to stay up to date on how weather shocks are projected to impact communities.  This study hopes to help policy makers make more informed decisions when planning water infrastructure budgets to ensure equitable drinking water quality across the United States and across the world. Clean drinking water is a basic right everyone should be able to enjoy, and we must continue to ensure access to basic resources in the face of a changing climate.
+
+\clearpage
+\bibliographystyle{apalike}
+\bibliography{references}
+
+\clearpage
+\appendix
+\part*{Appendix}
+
+\section{Full Coefficient Tables}
+
+\begin{table}[H]
+\centering
+\caption{Main Effects: Full Event Study Coefficients ($t=-3$ to $t=5$)}
+\label{tab:main_effects_full}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X@{\hspace{0.5cm}}>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X}
+\toprule
+& \multicolumn{4}{c}{\textbf{GW}} & \multicolumn{4}{c}{\textbf{SW}} \\[-2pt]
+\cmidrule(lr){2-5} \cmidrule(lr){6-9}
+$t$ & IOC & VOC & Arsenic & TTHM & IOC & VOC & Arsenic & TTHM \\
+\midrule
+$-3$ & 0.009 & -0.007 & 0.007 & -0.023 & 0.030 & 0.007 & 0.039 & 0.023 \\[0pt]
+     & (0.021) & (0.028) & (0.017) & (0.019) & (0.026) & (0.031) & (0.030) & (0.037) \\[4pt]
+$-2$ & 0.005 & -0.019 & 0.000 & 0.007 & -0.031 & 0.009 & 0.017 & -0.027 \\[0pt]
+     & (0.020) & (0.027) & (0.018) & (0.017) & (0.021) & (0.027) & (0.021) & (0.029) \\[4pt]
+$-1$ & -0.005 & 0.010 & 0.011 & 0.023* & -0.012 & 0.014 & 0.007 & -0.001 \\[0pt]
+     & (0.016) & (0.020) & (0.015) & (0.013) & (0.025) & (0.020) & (0.021) & (0.024) \\[4pt]
+$1$  & -0.028 & 0.008 & 0.010 & 0.014 & -0.017 & 0.015 & -0.011 & 0.016 \\[0pt]
+     & (0.020) & (0.021) & (0.013) & (0.013) & (0.026) & (0.019) & (0.014) & (0.017) \\[4pt]
+$2$  & -0.016 & 0.020 & 0.021 & 0.031* & 0.004 & 0.008 & -0.042* & 0.043* \\[0pt]
+     & (0.020) & (0.024) & (0.016) & (0.017) & (0.032) & (0.021) & (0.023) & (0.024) \\[4pt]
+$3$  & -0.081*** & 0.043* & 0.020 & 0.019 & -0.021 & 0.007 & -0.050** & 0.055* \\[0pt]
+     & (0.022) & (0.026) & (0.015) & (0.019) & (0.035) & (0.020) & (0.025) & (0.030) \\[4pt]
+$4$  & -0.043 & 0.024 & 0.033* & 0.022 & 0.012 & 0.031 & -0.044** & 0.072** \\[0pt]
+     & (0.028) & (0.025) & (0.017) & (0.021) & (0.039) & (0.023) & (0.022) & (0.032) \\[4pt]
+$5$  & -0.081*** & 0.065** & -0.010 & 0.035 & -0.005 & 0.045* & -0.084*** & 0.076** \\[0pt]
+     & (0.028) & (0.029) & (0.018) & (0.024) & (0.036) & (0.026) & (0.029) & (0.034) \\
+\bottomrule
+\end{tabularx}
+\begin{minipage}{\textwidth}
+\vspace{4pt}
+\footnotesize\textit{Notes:} All specifications include time and county fixed effects.
+Standard errors clustered at the county level reported in parentheses.
+* $p<0.10$, ** $p<0.05$, *** $p<0.01$
+\end{minipage}
+\end{table}
+
+
+
+
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{llcccccccc}
+\caption{Interaction Effects: Full Event Study Coefficients ($t=-3$ to $t=5$)}\label{tab:interaction_effects_full}\\
+\toprule
+ &  & \multicolumn{4}{c}{GW} & \multicolumn{4}{c}{SW} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+ & $t$ & IOC & VOC & Arsenic & TTHM & IOC & VOC & Arsenic & TTHM \\
+\midrule
+\endfirsthead
+\multicolumn{10}{l}{\tablename\ \thetable{} (continued)}\\
+\toprule
+ &  & \multicolumn{4}{c}{GW} & \multicolumn{4}{c}{SW} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+ & $t$ & IOC & VOC & Arsenic & TTHM & IOC & VOC & Arsenic & TTHM \\
+\midrule
+\endhead
+\midrule
+\multicolumn{10}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\multicolumn{10}{l}{\footnotesize\textit{Notes:} All specifications include time and county fixed effects.}\\
+\multicolumn{10}{l}{\footnotesize Standard errors clustered at the county level reported in parentheses.}\\
+\multicolumn{10}{l}{\footnotesize Income interaction coefficient scaled by factor of 10.}\\
+\multicolumn{10}{l}{\footnotesize * $p<0.10$, ** $p<0.05$, *** $p<0.01$}\\
+\endlastfoot
+\multirow[t]{16}{*}{Latino} & $-3$ & -0.041 & -0.012 & -0.014 & -0.103 & -0.075 & -0.055 & -0.049 & -0.183 \\
+ &  & (0.097) & (0.108) & (0.075) & (0.074) & (0.094) & (0.112) & (0.137) & (0.144) \\
+ & $-2$ & -0.183** & 0.033 & -0.084 & -0.137 & -0.104 & 0.102 & 0.027 & -0.095 \\
+ &  & (0.086) & (0.082) & (0.089) & (0.096) & (0.106) & (0.091) & (0.116) & (0.120) \\
+ & $-1$ & -0.149** & 0.094 & -0.027 & -0.111** & -0.097 & -0.001 & -0.109 & -0.135 \\
+ &  & (0.072) & (0.066) & (0.083) & (0.053) & (0.092) & (0.084) & (0.118) & (0.101) \\
+ & $1$ & -0.048 & 0.055 & -0.040 & -0.050 & 0.086 & 0.031 & -0.049 & -0.001 \\
+ &  & (0.086) & (0.077) & (0.064) & (0.064) & (0.080) & (0.050) & (0.081) & (0.073) \\
+ & $2$ & -0.123* & 0.013 & 0.064 & -0.050 & -0.059 & -0.043 & -0.237* & -0.149 \\
+ &  & (0.074) & (0.077) & (0.074) & (0.067) & (0.117) & (0.078) & (0.138) & (0.100) \\
+ & $3$ & -0.220** & 0.093 & 0.006 & -0.100 & 0.185 & 0.033 & -0.203* & -0.171 \\
+ &  & (0.112) & (0.087) & (0.071) & (0.085) & (0.122) & (0.089) & (0.120) & (0.126) \\
+ & $4$ & -0.076 & 0.012 & 0.080 & -0.111 & 0.217 & -0.078 & -0.246*** & -0.242* \\
+ &  & (0.147) & (0.087) & (0.064) & (0.109) & (0.142) & (0.081) & (0.091) & (0.135) \\
+ & $5$ & -0.124 & 0.075 & -0.049 & -0.026 & 0.206 & -0.028 & -0.266** & -0.327*** \\
+ &  & (0.137) & (0.111) & (0.077) & (0.123) & (0.140) & (0.088) & (0.130) & (0.125) \\[4pt]
+\midrule
+\multirow[t]{16}{*}{Black} & $-3$ & 0.145 & -0.072 & -0.085 & -0.139 & -0.157 & 0.043 & 0.025 & 0.053 \\
+ &  & (0.104) & (0.142) & (0.072) & (0.114) & (0.139) & (0.182) & (0.180) & (0.222) \\
+ & $-2$ & 0.093 & 0.056 & 0.023 & -0.059 & 0.275*** & -0.099 & -0.021 & 0.104 \\
+ &  & (0.086) & (0.125) & (0.074) & (0.127) & (0.104) & (0.167) & (0.094) & (0.183) \\
+ & $-1$ & 0.077 & -0.215** & -0.053 & -0.044 & 0.237* & -0.017 & 0.114 & 0.078 \\
+ &  & (0.086) & (0.088) & (0.062) & (0.065) & (0.131) & (0.121) & (0.106) & (0.124) \\
+ & $1$ & 0.047 & 0.061 & -0.048 & -0.038 & 0.071 & -0.061 & 0.029 & -0.133 \\
+ &  & (0.093) & (0.094) & (0.059) & (0.074) & (0.159) & (0.097) & (0.070) & (0.098) \\
+ & $2$ & 0.150 & 0.144 & -0.056 & -0.077 & 0.156 & 0.087 & 0.192* & -0.184 \\
+ &  & (0.097) & (0.116) & (0.063) & (0.118) & (0.174) & (0.121) & (0.112) & (0.136) \\
+ & $3$ & 0.311*** & 0.009 & -0.009 & -0.142 & 0.111 & 0.045 & 0.229** & -0.285* \\
+ &  & (0.108) & (0.119) & (0.064) & (0.130) & (0.194) & (0.100) & (0.117) & (0.164) \\
+ & $4$ & 0.139 & 0.097 & -0.067 & -0.050 & 0.166 & 0.120 & 0.267** & -0.064 \\
+ &  & (0.144) & (0.124) & (0.073) & (0.123) & (0.214) & (0.124) & (0.106) & (0.186) \\
+ & $5$ & 0.242* & 0.012 & 0.116 & -0.034 & 0.009 & 0.178 & 0.417*** & -0.247 \\
+ &  & (0.125) & (0.138) & (0.078) & (0.125) & (0.181) & (0.140) & (0.138) & (0.218) \\[4pt]
+\midrule
+\multirow[t]{16}{*}{Income} & $-3$ & -0.018 & 0.020 & -0.032* & -0.007 & -0.008 & -0.007 & -0.015 & -0.026 \\
+ &  & (0.016) & (0.021) & (0.018) & (0.017) & (0.021) & (0.018) & (0.022) & (0.024) \\
+ & $-2$ & 0.003 & -0.004 & -0.008 & -0.007 & -0.012 & -0.001 & -0.031 & 0.001 \\
+ &  & (0.026) & (0.025) & (0.011) & (0.018) & (0.019) & (0.013) & (0.020) & (0.021) \\
+ & $-1$ & 0.001 & 0.039** & 0.007 & -0.008 & -0.021 & -0.009 & -0.017 & -0.004 \\
+ &  & (0.020) & (0.017) & (0.013) & (0.013) & (0.019) & (0.015) & (0.018) & (0.018) \\
+ & $1$ & -0.002 & 0.040** & -0.007 & -0.003 & -0.002 & 0.007 & -0.003 & 0.016 \\
+ &  & (0.023) & (0.017) & (0.010) & (0.015) & (0.018) & (0.012) & (0.014) & (0.012) \\
+ & $2$ & -0.017 & -0.001 & -0.001 & -0.017 & -0.024 & -0.003 & 0.016 & 0.036** \\
+ &  & (0.021) & (0.021) & (0.016) & (0.019) & (0.018) & (0.017) & (0.016) & (0.014) \\
+ & $3$ & -0.022 & 0.026 & -0.005 & 0.014 & -0.012 & -0.017 & 0.010 & 0.042*** \\
+ &  & (0.018) & (0.022) & (0.010) & (0.017) & (0.017) & (0.016) & (0.014) & (0.016) \\
+ & $4$ & 0.014 & 0.009 & -0.006 & 0.016 & -0.026 & -0.006 & 0.007 & 0.042** \\
+ &  & (0.022) & (0.023) & (0.011) & (0.017) & (0.019) & (0.017) & (0.014) & (0.016) \\
+ & $5$ & 0.003 & 0.021 & 0.002 & 0.009 & -0.028 & -0.031* & 0.009 & 0.035*** \\
+ &  & (0.028) & (0.022) & (0.012) & (0.018) & (0.018) & (0.018) & (0.015) & (0.013) \\
+\end{longtable}
+
+
+\section{Full Interaction Effect Figures}
+
+\begin{figure}[H]
+    \centering
+    \caption{IOC Event Study Estimates by Demographic Interaction}
+    \label{fig:ioc_interactions_full}
+
+    % Column headers with sample sizes underneath
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Groundwater\\[2pt]
+        \footnotesize $n=34{,}450$ obs $|$ 653 treat, 3{,}737 control\\
+        \vspace{5pt}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Surface Water\\[2pt]
+        \footnotesize $n=23{,}508$ obs $|$ 357 treat, 2{,}758 control\\
+        \vspace{5pt}
+    \end{subfigure}
+    
+    % Row 1 — Latino
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Latino Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/IOC_results/paper_IOC_GW_Latino.png}
+        
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Latino Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/IOC_results/paper_IOC_SW_Latino.png}
+    \end{subfigure}
+
+    \vspace{1pt}
+
+    % Row 2 — Black
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Black Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/IOC_results/paper_IOC_GW_Black.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Black Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/IOC_results/paper_IOC_SW_Black.png}
+    \end{subfigure}
+
+    \vspace{1pt}
+
+    % Row 3 — Income
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Median Household Income\\[4pt]
+        \includegraphics[width=\textwidth]{results/IOC_results/paper_IOC_GW_income.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Median Household Income\\[4pt]
+        \includegraphics[width=\textwidth]{results/IOC_results/paper_IOC_SW_income.png}
+    \end{subfigure}
+
+\end{figure}
+
+
+
+\begin{figure}[H]
+    \centering
+    \caption{VOC Event Study Estimates by Demographic Interaction}
+    \label{fig:voc_interactions}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Groundwater\\[2pt]
+        \footnotesize $n=34{,}450$ obs $|$ 653 treat, 3{,}737 control\\[12pt]
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Surface Water\\[2pt]
+        \footnotesize $n=23{,}508$ obs $|$ 357 treat, 2{,}758 control\\[12pt]
+    \end{subfigure}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Latino Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/VOC_results/paper_VOC_GW_Latino.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Latino Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/VOC_results/paper_VOC_SW_Latino.png}
+    \end{subfigure}
+
+    \vspace{8pt}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Black Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/VOC_results/paper_VOC_GW_Black.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Black Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/VOC_results/paper_VOC_SW_Black.png}
+    \end{subfigure}
+
+    \vspace{8pt}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Median Household Income\\[4pt]
+        \includegraphics[width=\textwidth]{results/VOC_results/paper_VOC_GW_income.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Median Household Income\\[4pt]
+        \includegraphics[width=\textwidth]{results/VOC_results/paper_VOC_SW_income.png}
+    \end{subfigure}
+
+\end{figure}
+
+
+
+\begin{figure}[H]
+    \centering
+    \caption{Arsenic Event Study Estimates by Demographic Interaction}
+    \label{fig:arsenic_interactions_full}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Groundwater\\[2pt]
+        \footnotesize $n=34{,}450$ obs $|$ 653 treat, 3{,}737 control\\[12pt]
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Surface Water\\[2pt]
+        \footnotesize $n=23{,}508$ obs $|$ 357 treat, 2{,}758 control\\[12pt]
+    \end{subfigure}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Latino Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/arsenic_results/paper_arsenic_GW_Latino.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Latino Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/arsenic_results/paper_arsenic_SW_Latino.png}
+    \end{subfigure}
+
+    \vspace{8pt}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Black Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/arsenic_results/paper_arsenic_GW_Black.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Black Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/arsenic_results/paper_arsenic_SW_Black.png}
+    \end{subfigure}
+
+    \vspace{8pt}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Median Household Income\\[4pt]
+        \includegraphics[width=\textwidth]{results/arsenic_results/paper_arsenic_GW_income.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Median Household Income\\[4pt]
+        \includegraphics[width=\textwidth]{results/arsenic_results/paper_arsenic_SW_income.png}
+    \end{subfigure}
+
+\end{figure}
+
+
+
+\begin{figure}[H]
+    \centering
+    \caption{TTHM Event Study Estimates by Demographic Interaction}
+    \label{fig:tthm_interactions_full}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Groundwater\\[2pt]
+        \footnotesize $n=34{,}450$ obs $|$ 653 treat, 3{,}737 control\\[12pt]
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Surface Water\\[2pt]
+        \footnotesize $n=23{,}508$ obs $|$ 357 treat, 2{,}758 control\\[12pt]
+    \end{subfigure}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Latino Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/tthm_results/paper_tthm_GW_Latino.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Latino Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/tthm_results/paper_tthm_SW_Latino.png}
+    \end{subfigure}
+
+    \vspace{8pt}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Black Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/tthm_results/paper_tthm_GW_Black.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Black Share\\[4pt]
+        \includegraphics[width=\textwidth]{results/tthm_results/paper_tthm_SW_Black.png}
+    \end{subfigure}
+
+    \vspace{8pt}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Median Household Income\\[4pt]
+        \includegraphics[width=\textwidth]{results/tthm_results/paper_tthm_GW_income.png}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        Median Household Income\\[4pt]
+        \includegraphics[width=\textwidth]{results/tthm_results/paper_tthm_SW_income.png}
+    \end{subfigure}
+
+\end{figure}
+
+
+% \section{Other graphs Made}
+
+% \begin{figure}[h]
+%     \centering
+%     \caption{IOC Event Study Estimates: Binary Demographic Interactions}
+%     \label{fig:ioc_binary_interactions}
+%     {\footnotesize \textit{Binary indicators: Latino and Black $= 1$ if county is in the 90th percentile of respective population share; Income $= 1$ if county is in the 10th percentile of median household income.}}\\[8pt]
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Groundwater\\[2pt]
+%         \footnotesize $n=34{,}450$ obs $|$ 653 treat, 3{,}737 control\\[12pt]
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Surface Water\\[2pt]
+%         \footnotesize $n=23{,}508$ obs $|$ 357 treat, 2{,}758 control\\[12pt]
+%     \end{subfigure}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/IOC_results/binary_IOC_GW_Latino.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/IOC_results/binary_IOC_SW_Latino.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/IOC_results/binary_IOC_GW_Black.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/IOC_results/binary_IOC_SW_Black.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/IOC_results/binary_IOC_GW_income.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/IOC_results/binary_IOC_SW_income.png}
+%     \end{subfigure}
+% \end{figure}
+
+
+% \begin{figure}[h]
+%     \centering
+%     \caption{VOC Event Study Estimates: Binary Demographic Interactions}
+%     \label{fig:voc_binary_interactions}
+%     {\footnotesize \textit{Binary indicators: Latino and Black $= 1$ if county is in the 90th percentile of respective population share; Income $= 1$ if county is in the 10th percentile of median household income.}}\\[8pt]
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Groundwater\\[2pt]
+%         \footnotesize $n=34{,}450$ obs $|$ 653 treat, 3{,}737 control\\[12pt]
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Surface Water\\[2pt]
+%         \footnotesize $n=23{,}508$ obs $|$ 357 treat, 2{,}758 control\\[12pt]
+%     \end{subfigure}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/VOC_results/binary_VOC_GW_Latino.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/VOC_results/binary_VOC_SW_Latino.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/VOC_results/binary_VOC_GW_Black.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/VOC_results/binary_VOC_SW_Black.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/VOC_results/binary_VOC_GW_income.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/VOC_results/binary_VOC_SW_income.png}
+%     \end{subfigure}
+% \end{figure}
+
+
+% \begin{figure}[h]
+%     \centering
+%     \caption{Arsenic Event Study Estimates: Binary Demographic Interactions}
+%     \label{fig:arsenic_binary_interactions}
+%     {\footnotesize \textit{Binary indicators: Latino and Black $= 1$ if county is in the 90th percentile of respective population share; Income $= 1$ if county is in the 10th percentile of median household income.}}\\[8pt]
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Groundwater\\[2pt]
+%         \footnotesize $n=34{,}450$ obs $|$ 653 treat, 3{,}737 control\\[12pt]
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Surface Water\\[2pt]
+%         \footnotesize $n=23{,}508$ obs $|$ 357 treat, 2{,}758 control\\[12pt]
+%     \end{subfigure}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/arsenic_results/binary_arsenic_GW_Latino.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/arsenic_results/binary_arsenic_SW_Latino.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/arsenic_results/binary_arsenic_GW_Black.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/arsenic_results/binary_arsenic_SW_Black.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/arsenic_results/binary_arsenic_GW_income.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/arsenic_results/binary_arsenic_SW_income.png}
+%     \end{subfigure}
+% \end{figure}
+
+
+% \begin{figure}[h]
+%     \centering
+%     \caption{TTHM Event Study Estimates: Binary Demographic Interactions}
+%     \label{fig:tthm_binary_interactions}
+%     {\footnotesize \textit{Binary indicators: Latino and Black $= 1$ if county is in the 90th percentile of respective population share; Income $= 1$ if county is in the 10th percentile of median household income.}}\\[8pt]
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Groundwater\\[2pt]
+%         \footnotesize $n=34{,}450$ obs $|$ 653 treat, 3{,}737 control\\[12pt]
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Surface Water\\[2pt]
+%         \footnotesize $n=23{,}508$ obs $|$ 357 treat, 2{,}758 control\\[12pt]
+%     \end{subfigure}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/tthm_results/binary_tthm_GW_Latino.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/tthm_results/binary_tthm_SW_Latino.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/tthm_results/binary_tthm_GW_Black.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/tthm_results/binary_tthm_SW_Black.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/tthm_results/binary_tthm_GW_income.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/tthm_results/binary_tthm_SW_income.png}
+%     \end{subfigure}
+% \end{figure}
+
+
+% \begin{figure}[h]
+%     \centering
+%     \caption{IOC Event Study Estimates: Strict Binary Demographic Interactions}
+%     \label{fig:ioc_strict_binary_interactions}
+%     {\footnotesize \textit{Binary indicators: Latino and Black $= 1$ if county is in the 95th percentile of respective population share; Income $= 1$ if county is in the 15th percentile of median household income.}}\\[8pt]
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Groundwater\\[2pt]
+%         \footnotesize $n=34{,}450$ obs $|$ 653 treat, 3{,}737 control\\[12pt]
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Surface Water\\[2pt]
+%         \footnotesize $n=23{,}508$ obs $|$ 357 treat, 2{,}758 control\\[12pt]
+%     \end{subfigure}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/IOC_results/strict_binary_IOC_GW_Latino.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/IOC_results/strict_binary_IOC_SW_Latino.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/IOC_results/strict_binary_IOC_GW_Black.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/IOC_results/strict_binary_IOC_SW_Black.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/IOC_results/strict_binary_IOC_GW_income.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/IOC_results/strict_binary_IOC_SW_income.png}
+%     \end{subfigure}
+% \end{figure}
+
+
+% \begin{figure}[h]
+%     \centering
+%     \caption{VOC Event Study Estimates: Strict Binary Demographic Interactions}
+%     \label{fig:voc_strict_binary_interactions}
+%     {\footnotesize \textit{Binary indicators: Latino and Black $= 1$ if county is in the 95th percentile of respective population share; Income $= 1$ if county is in the 15th percentile of median household income.}}\\[8pt]
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Groundwater\\[2pt]
+%         \footnotesize $n=34{,}450$ obs $|$ 653 treat, 3{,}737 control\\[12pt]
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Surface Water\\[2pt]
+%         \footnotesize $n=23{,}508$ obs $|$ 357 treat, 2{,}758 control\\[12pt]
+%     \end{subfigure}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/VOC_results/strict_binary_VOC_GW_Latino.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/VOC_results/strict_binary_VOC_SW_Latino.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/VOC_results/strict_binary_VOC_GW_Black.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/VOC_results/strict_binary_VOC_SW_Black.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/VOC_results/strict_binary_VOC_GW_income.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/VOC_results/strict_binary_VOC_SW_income.png}
+%     \end{subfigure}
+% \end{figure}
+
+
+% \begin{figure}[h]
+%     \centering
+%     \caption{Arsenic Event Study Estimates: Strict Binary Demographic Interactions}
+%     \label{fig:arsenic_strict_binary_interactions}
+%     {\footnotesize \textit{Binary indicators: Latino and Black $= 1$ if county is in the 95th percentile of respective population share; Income $= 1$ if county is in the 15th percentile of median household income.}}\\[8pt]
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Groundwater\\[2pt]
+%         \footnotesize $n=34{,}450$ obs $|$ 653 treat, 3{,}737 control\\[12pt]
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Surface Water\\[2pt]
+%         \footnotesize $n=23{,}508$ obs $|$ 357 treat, 2{,}758 control\\[12pt]
+%     \end{subfigure}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/arsenic_results/strict_binary_arsenic_GW_Latino.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/arsenic_results/strict_binary_arsenic_SW_Latino.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/arsenic_results/strict_binary_arsenic_GW_Black.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/arsenic_results/strict_binary_arsenic_SW_Black.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/arsenic_results/strict_binary_arsenic_GW_income.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/arsenic_results/strict_binary_arsenic_SW_income.png}
+%     \end{subfigure}
+% \end{figure}
+
+
+% \begin{figure}[h]
+%     \centering
+%     \caption{TTHM Event Study Estimates: Strict Binary Demographic Interactions}
+%     \label{fig:tthm_strict_binary_interactions}
+%     {\footnotesize \textit{Binary indicators: Latino and Black $= 1$ if county is in the 95th percentile of respective population share; Income $= 1$ if county is in the 15th percentile of median household income.}}\\[8pt]
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Groundwater\\[2pt]
+%         \footnotesize $n=34{,}450$ obs $|$ 653 treat, 3{,}737 control\\[12pt]
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Surface Water\\[2pt]
+%         \footnotesize $n=23{,}508$ obs $|$ 357 treat, 2{,}758 control\\[12pt]
+%     \end{subfigure}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/tthm_results/strict_binary_tthm_GW_Latino.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Latino Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/tthm_results/strict_binary_tthm_SW_Latino.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/tthm_results/strict_binary_tthm_GW_Black.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Black Share\\[4pt]
+%         \includegraphics[width=\textwidth]{results/tthm_results/strict_binary_tthm_SW_Black.png}
+%     \end{subfigure}
+%     \vspace{8pt}
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/tthm_results/strict_binary_tthm_GW_income.png}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         Median Household Income\\[4pt]
+%         \includegraphics[width=\textwidth]{results/tthm_results/strict_binary_tthm_SW_income.png}
+%     \end{subfigure}
+% \end{figure}
+
+
+% \begin{table}[h!]
+% \caption{Comparative Event Group Statistics}
+% \label{tab:balance}
+% \begin{tabular}{lccccc}
+% \addlinespace
+% \toprule
+% \addlinespace
+%  Control Variable & \shortstack{Treatment Mean\\ (n=960)} & \shortstack{Control Mean\\ (n=3590)} & Difference & t-stat & p-value \\
+% \addlinespace
+% \midrule
+% Total Population & 167.452 & 93.309 & 74.142*** & 6.137 & 0.000 \\
+% (in 1000 people) & (594.116) & (213.984) &  &  &  \\
+% \addlinespace
+% Hispanic/Latino Share (\%) & 0.188 & 0.094 & 0.094*** & 15.764 & 0.000 \\
+%  & (0.220) & (0.146) &  &  &  \\
+% \addlinespace
+% Black Share (\%) & 0.167 & 0.159 & 0.008 & 1.186 & 0.235 \\
+%  & (0.178) & (0.192) &  &  &  \\
+% \addlinespace
+% Bachelor's or Higher (\%) & 0.124 & 0.134 & -0.010*** & -4.321 & 0.000 \\
+%  & (0.061) & (0.067) &  &  &  \\
+% \addlinespace
+% Median Household Income & 42.892 & 44.176 & -1.284** & -2.527 & 0.012 \\
+% (in \$1000) & (12.066) & (14.455) &  &  &  \\
+% \addlinespace
+% VOC & -0.106 & -0.084 & -0.023 & -1.319 & 0.187 \\
+%  & (0.429) & (0.481) &  &  &  \\
+% \addlinespace
+% \bottomrule
+% \multicolumn{6}{l}{\footnotesize \textit{Note:} Standard deviations in parentheses. * p$<$0.1, ** p$<$0.05, *** p$<$0.01} \\
+% \end{tabular}
+% \end{table}
+
+
+\end{document}
