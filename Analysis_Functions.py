@@ -69,7 +69,7 @@ def plot_event_study_dropdown(all_results, analytes, df, gw_or_sw, y_range=None,
         interaction.replace("_", " ").title() + " Share" if has_interaction else None
     )
 
-    # Color for interaction series — keyed by suffix
+    # Color for interaction series — keyed by interaction suffix
     _INTERACTION_COLORS = {
         "latino": "#F28E2B",   # orange
         "black":  "#E15759",   # red
@@ -79,7 +79,9 @@ def plot_event_study_dropdown(all_results, analytes, df, gw_or_sw, y_range=None,
         _INTERACTION_COLORS.get(interaction, "#F28E2B") if has_interaction else None
     )
 
+    # Insert the omitted reference period (t=0) as a fixed zero for plotting
     def insert_ref(coefs, errors):
+        """Splice a zero coefficient and zero error at position 3 (t=0 reference year)."""
         return (
             [
                 coefs[0],
@@ -106,17 +108,21 @@ def plot_event_study_dropdown(all_results, analytes, df, gw_or_sw, y_range=None,
         )
 
     def make_subtitle(chemical):
+        """Return a sample-size string for the figure subtitle."""
         n_obs = int(all_results[chemical].nobs)
         return f"n={n_obs} obs | {n_treat_events} treat events, {n_control_events} control events"
 
     def fmt_chemical(col):
+        """Strip winsorized suffixes and title-case the analyte name for display."""
         name = col.replace("_winsorized_ihs", "").replace("_winsorized", "")
         return name.upper() if len(name) <= 4 else name.capitalize()
 
+    # initiate figure
     fig = go.Figure()
 
+    # loop through all chemicals
     for idx, chemical in enumerate(analytes):
-        results = all_results[chemical]
+        results = all_results[chemical] 
 
         base_coefs = [results.params[f"Treat_t{t}"] for t in time_points]
         base_errors = [results.std_errors[f"Treat_t{t}"] * 1.96 for t in time_points]
@@ -125,7 +131,7 @@ def plot_event_study_dropdown(all_results, analytes, df, gw_or_sw, y_range=None,
         x_base = [t - offset for t in all_times] if has_interaction else all_times
 
         fig.add_trace(
-            go.Scatter(
+            go.Scatter( # main effect lines
                 x=x_base,
                 y=base_coefs,
                 mode="lines+markers",
@@ -138,7 +144,7 @@ def plot_event_study_dropdown(all_results, analytes, df, gw_or_sw, y_range=None,
             )
         )
 
-        if has_interaction:
+        if has_interaction: # add interaction lines if detected
             inter_coefs = [
                 results.params[f"Treat_t{t}_{interaction}"] for t in time_points
             ]
@@ -184,6 +190,7 @@ def plot_event_study_dropdown(all_results, analytes, df, gw_or_sw, y_range=None,
             )
         )
 
+    # Add drought onset and treatment year vertical lines and annotations
     fig.add_shape(
         type="line",
         x0=-3,
@@ -221,9 +228,11 @@ def plot_event_study_dropdown(all_results, analytes, df, gw_or_sw, y_range=None,
         x=2, y=1.05, text="Treatment Year", showarrow=False, xref="x", yref="paper"
     )
 
+    # Print figure title and details
     print(f"Event Study: {fmt_chemical(analytes[0])} in {gw_or_sw}")
     print(make_subtitle(analytes[0]))
 
+    # update legend and other layout details
     fig.update_layout(
         xaxis=dict(title="Time", tickvals=all_times),
         yaxis=dict(title="Coefficient", **({"range": y_range} if y_range is not None else {})),
@@ -241,6 +250,7 @@ def plot_event_study_dropdown(all_results, analytes, df, gw_or_sw, y_range=None,
         ),
     )
 
+    # Save figure
     if save_path:
         os.makedirs(os.path.dirname(save_path), exist_ok=True)
         fig.write_image(save_path, scale=3)
@@ -251,16 +261,18 @@ def plot_event_study_dropdown(all_results, analytes, df, gw_or_sw, y_range=None,
 
 
 # ── Helper: run one PanelOLS regression ──────────────────────────────────────
-def _run_event_study(
+def _event_study_regression(
     df, chemical, interaction_col=None, interaction_suffix=None, interaction_scale=1
 ):
     """Run a two-way FE PanelOLS event study for one chemical. Optionally
     adds an interaction term (treatment × interaction_col). Returns fitted
     results with entity-clustered SEs."""
+    # Drop counties with fewer than 3 non-null observations for this chemical
     valid_fips = df.groupby("FIPS")[chemical].apply(lambda x: x.notna().sum() >= 3)
     df_c = df[df["FIPS"].isin(valid_fips[valid_fips].index)].copy()
     panel = df_c.set_index(["FIPS", "sample_year"])
 
+    # t=0 (the year before treatment) is the omitted reference period
     for t in [-3, -2, -1, 1, 2, 3, 4, 5]:
         panel[f"Treat_t{t}"] = ((panel["Treat"] == 1) & (panel["x_axis"] == t)).astype(
             int
@@ -270,52 +282,8 @@ def _run_event_study(
                 panel[f"Treat_t{t}"] * panel[interaction_col] / interaction_scale
             )
 
-    panel[f"{chemical}_ihs"] = np.log(
-        panel[chemical] + np.sqrt(panel[chemical] ** 2 + 1)
-    )
-
-    feat_cols = (
-        [f for f in features if f != interaction_col] if interaction_col else features
-    )
-    exog_cols = (
-        [f"Treat_t{t}" for t in [-3, -2, -1, 1, 2, 3, 4, 5]]
-        + (
-            [f"Treat_t{t}_{interaction_suffix}" for t in [-3, -2, -1, 1, 2, 3, 4, 5]]
-            if interaction_col
-            else []
-        )
-        + feat_cols
-    )
-
-    model = PanelOLS(
-        dependent=panel[f"{chemical}_ihs"],
-        exog=panel[exog_cols],
-        entity_effects=True,
-        time_effects=True,
-    )
-    return model.fit(cov_type="clustered", cluster_entity=True)
-
-
-# ── Helper: run one PanelOLS regression ──────────────────────────────────────
-def _run_event_study(
-    df, chemical, interaction_col=None, interaction_suffix=None, interaction_scale=1
-):
-    """Run a two-way FE PanelOLS event study for one chemical. Optionally
-    adds an interaction term (treatment × interaction_col). Returns fitted
-    results with entity-clustered SEs."""
-    valid_fips = df.groupby("FIPS")[chemical].apply(lambda x: x.notna().sum() >= 3)
-    df_c = df[df["FIPS"].isin(valid_fips[valid_fips].index)].copy()
-    panel = df_c.set_index(["FIPS", "sample_year"])
-
-    for t in [-3, -2, -1, 1, 2, 3, 4, 5]:
-        panel[f"Treat_t{t}"] = ((panel["Treat"] == 1) & (panel["x_axis"] == t)).astype(
-            int
-        )
-        if interaction_col:
-            panel[f"Treat_t{t}_{interaction_suffix}"] = (
-                panel[f"Treat_t{t}"] * panel[interaction_col] / interaction_scale
-            )
-
+    # IHS (inverse hyperbolic sine) transform: handles zeros and near-zero values
+    # better than log, while still approximating log for large values
     panel[f"{chemical}_ihs"] = np.log(
         panel[chemical] + np.sqrt(panel[chemical] ** 2 + 1)
     )
@@ -361,7 +329,7 @@ def plot_all_event_studies():
         "nitrate_winsorized",
         "tthm_winsorized",
     ]
-    income_scale = 100
+    income_scale = 100  # scale income by $100 units so coefficients are interpretable
     time_points = [-3, -2, -1, 1, 2, 3, 4, 5]
     all_times = [-3, -2, -1, 0, 1, 2, 3, 4, 5]
     offset = 0.1
@@ -371,9 +339,11 @@ def plot_all_event_studies():
     COLOR_INTER = "#F28E2B"
 
     def insert_ref(vals):
+        """Splice a zero at position 3 to represent the omitted t=0 reference period."""
         return vals[:3] + [0.0] + vals[3:]
 
     def fmt_chemical(col):
+        """Strip winsorized suffixes and title-case the analyte name for display."""
         name = col.replace("_winsorized_ihs", "").replace("_winsorized", "")
         return name.upper() if len(name) <= 4 else name.capitalize()
 
@@ -385,44 +355,44 @@ def plot_all_event_studies():
     panels = [
         {
             "label": "GW — Base",
-            "results": {c: _run_event_study(df_gw, c) for c in analytes},
+            "results": {c: _event_study_regression(df_gw, c) for c in analytes},
         },
         {
             "label": "SW — Base",
-            "results": {c: _run_event_study(df_sw, c) for c in analytes},
+            "results": {c: _event_study_regression(df_sw, c) for c in analytes},
         },
         {
             "label": "GW — Latino",
             "results": {
-                c: _run_event_study(df_gw, c, "hispanic_latino_pop_prop", "latino")
+                c: _event_study_regression(df_gw, c, "hispanic_latino_pop_prop", "latino")
                 for c in analytes
             },
         },
         {
             "label": "SW — Latino",
             "results": {
-                c: _run_event_study(df_sw, c, "hispanic_latino_pop_prop", "latino")
+                c: _event_study_regression(df_sw, c, "hispanic_latino_pop_prop", "latino")
                 for c in analytes
             },
         },
         {
             "label": "GW — Black",
             "results": {
-                c: _run_event_study(df_gw, c, "black_pop_prop", "black")
+                c: _event_study_regression(df_gw, c, "black_pop_prop", "black")
                 for c in analytes
             },
         },
         {
             "label": "SW — Black",
             "results": {
-                c: _run_event_study(df_sw, c, "black_pop_prop", "black")
+                c: _event_study_regression(df_sw, c, "black_pop_prop", "black")
                 for c in analytes
             },
         },
         {
             "label": "GW — Income",
             "results": {
-                c: _run_event_study(
+                c: _event_study_regression(
                     df_gw,
                     c,
                     "median_household_income",
@@ -435,7 +405,7 @@ def plot_all_event_studies():
         {
             "label": "SW — Income",
             "results": {
-                c: _run_event_study(
+                c: _event_study_regression(
                     df_sw,
                     c,
                     "median_household_income",
@@ -659,11 +629,13 @@ def run_event_study(
         "income": ("median_household_income", "income"),
     }
 
+    # read required dataset
     col_name = f"{chemical}_winsorized" if winsorized else chemical
     df = pd.read_csv(f"data/final-{gw_or_sw.lower()}-data.csv")
 
     df = df[df["median_household_income"] > 0]
 
+    # check for interactions
     interaction_col, interaction_suffix = None, None
     if interaction is not None:
         if isinstance(interaction, str):
@@ -682,264 +654,23 @@ def run_event_study(
         )
         threshold = baseline.quantile(q)
         baseline_mapped = df["FIPS"].map(baseline)
+        # Income: flag the LOW end (poor counties); race: flag the HIGH end
         if interaction == "income":
             df[dummy_col] = (baseline_mapped <= threshold).astype(int)
         else:
             df[dummy_col] = (baseline_mapped >= threshold).astype(int)
         interaction_col = dummy_col
 
-    results = _run_event_study(
+    # run specified event study
+    results = _event_study_regression(
         df,
         col_name,
         interaction_col=interaction_col,
         interaction_suffix=interaction_suffix,
         interaction_scale=interaction_scale,
     )
-    
+
+    # plot the event study
     plot_event_study_dropdown({col_name: results}, [col_name], df, gw_or_sw, y_range=y_range, save_path=save_path)
 
     return results.summary
-
-
-
-
-
-
-
-
-def plot_threshold_sensitivity(
-    df_raw,
-    analytes,
-    features,
-    gw_or_sw,
-    results_dict=None,
-    interaction_suffix=None,
-):
-    """
-    Threshold sensitivity analysis for event study across PDSI threshold configs.
-
-    Parameters
-    ----------
-    df_raw : DataFrame
-        Raw data already filtered by gw_sw_code.
-    analytes : list
-        Chemical analytes to plot.
-    features : list
-        Control features for the regression.
-    gw_or_sw : str
-        "GW" or "SW" (used in plot title only).
-    results_dict : dict, optional
-        Model results dict (e.g. base_results, latino_results). Used to
-        auto-detect interaction_suffix from the first analyte's params.
-        Ignored if interaction_suffix is explicitly provided.
-        Pass None (default) for main effects only.
-    interaction_suffix : str or None, optional
-        Explicit interaction suffix ("latino", "black", "income").
-        Overrides auto-detection from results_dict.
-        None (default) = main effects only.
-    """
-    # Resolve interaction_suffix
-    if interaction_suffix is None and results_dict is not None:
-        first_params = results_dict[analytes[0]].params.index
-        interaction_suffix = next(
-            (p[len("Treat_t-3_"):] for p in first_params if p.startswith("Treat_t-3_")),
-            None,
-        )
-
-    interact_col, exclude_feature = (
-        _INTERACTION_MAP[interaction_suffix]
-        if interaction_suffix in _INTERACTION_MAP
-        else (None, None)
-    )
-    interaction_label = (
-        interaction_suffix.replace("_", " ").title() + " Share"
-        if interaction_suffix
-        else None
-    )
-    print(f"Interaction: {interaction_suffix!r}  →  column: {interact_col!r}")
-
-    def _build_event_df(df, treat_thresh, ctrl_lo, ctrl_hi):
-        df = df.copy()
-        df["total_population"] = df["total_population"] / 1000
-        df.sort_values(["FIPS", "sample_year"], inplace=True)
-        df["PDSI_lag1"] = df.groupby("FIPS")["PDSI"].shift(1)
-        df["PDSI_lag2"] = df.groupby("FIPS")["PDSI"].shift(2)
-        df["Treat_year"] = np.where(
-            (df["PDSI"] <= treat_thresh)
-            & (df["PDSI_lag1"] <= treat_thresh)
-            & (df["PDSI_lag2"] >= ctrl_lo)
-            & (df["PDSI_lag2"] <= ctrl_hi),
-            df["sample_year"],
-            np.nan,
-        )
-        df["Control_year"] = np.where(
-            (df["PDSI"] >= ctrl_lo)
-            & (df["PDSI"] <= ctrl_hi)
-            & (df["PDSI_lag1"] >= ctrl_lo)
-            & (df["PDSI_lag1"] <= ctrl_hi)
-            & (df["PDSI_lag2"] >= ctrl_lo)
-            & (df["PDSI_lag2"] <= ctrl_hi),
-            df["sample_year"],
-            np.nan,
-        )
-        df["ref_year"] = df["Treat_year"].fillna(df["Control_year"])
-        event_years = df[df["ref_year"].notna()][["FIPS", "ref_year"]].drop_duplicates()
-        df = df.merge(event_years, on="FIPS", suffixes=("", "_event"))
-        df["relative_year"] = df["sample_year"] - df["ref_year_event"]
-        df = df[df["relative_year"].isin([-5, -4, -3, -2, -1, 0, 1, 2, 3])]
-        df["ref_year"] = df["ref_year_event"]
-        df = df.drop(columns=["ref_year_event"])
-        df["event_id"] = df["FIPS"].astype(str) + "_" + df["ref_year"].astype(str)
-        df["group"] = np.where(
-            df.groupby("event_id")["Treat_year"].transform(lambda x: x.notna().any()),
-            "treat",
-            np.where(
-                df.groupby("event_id")["Control_year"].transform(
-                    lambda x: x.notna().any()
-                ),
-                "control",
-                None,
-            ),
-        )
-        df = df[df["group"].notna()]
-        ever_treated = df[df["Treat_year"].notna()]["FIPS"].unique()
-        df = df[
-            (df["group"] == "treat")
-            | ((df["group"] == "control") & (~df["FIPS"].isin(ever_treated)))
-        ].copy()
-        df["x_axis"] = (df["sample_year"] - df["ref_year"]).map(
-            {-5: -3, -4: -2, -3: -1, -2: 0, -1: 1, 0: 2, 1: 3, 2: 4, 3: 5}
-        )
-        df["Treat"] = (df["group"] == "treat").astype(int)
-        return df
-
-    def _run_event_study(df_ev, chemical):
-        panel = df_ev.set_index(["FIPS", "sample_year"]).copy()
-        for t in [-3, -2, -1, 1, 2, 3, 4, 5]:
-            panel[f"Treat_t{t}"] = (
-                (panel["Treat"] == 1) & (panel["x_axis"] == t)
-            ).astype(int)
-            if interaction_suffix:
-                panel[f"Treat_t{t}_{interaction_suffix}"] = (
-                    panel[f"Treat_t{t}"] * panel[interact_col]
-                )
-        panel[f"{chemical}_ihs"] = np.log(
-            panel[chemical] + np.sqrt(panel[chemical] ** 2 + 1)
-        )
-        exog_cols = [f"Treat_t{t}" for t in [-3, -2, -1, 1, 2, 3, 4, 5]]
-        if interaction_suffix:
-            exog_cols += [
-                f"Treat_t{t}_{interaction_suffix}" for t in [-3, -2, -1, 1, 2, 3, 4, 5]
-            ]
-        exog_cols += [f for f in features if f != exclude_feature]
-        model = PanelOLS(
-            dependent=panel[f"{chemical}_ihs"],
-            exog=panel[exog_cols],
-            entity_effects=True,
-            time_effects=True,
-        )
-        return model.fit(cov_type="clustered", cluster_entity=True)
-
-    threshold_configs = [
-        {"label": "Baseline (treat≤-3, ctrl∈[-2,2])", "treat": -3, "lo": -2, "hi": 2},
-        {"label": "Strict (treat≤-4, ctrl∈[-2,2])", "treat": -4, "lo": -2, "hi": 2},
-        {"label": "Loose (treat≤-2, ctrl∈[-1,1])", "treat": -2, "lo": -1, "hi": 1},
-        {"label": "Wider gap (treat≤-3, ctrl∈[-1,1])", "treat": -3, "lo": -1, "hi": 1},
-    ]
-    CONFIG_COLORS = ["#1f77b4", "#d62728", "#2ca02c", "#ff7f0e"]
-    N_CONFIGS = len(threshold_configs)
-    CONFIG_OFFSETS = np.linspace(-0.15, 0.15, N_CONFIGS)
-
-    time_points = [-3, -2, -1, 1, 2, 3, 4, 5]
-    all_times = [-3, -2, -1, 0, 1, 2, 3, 4, 5]
-    traces_per_config = 2 if interaction_suffix else 1
-    traces_per_chemical = N_CONFIGS * traces_per_config
-
-    fig = go.Figure()
-    for idx, chemical in enumerate(analytes):
-        for ci, cfg in enumerate(threshold_configs):
-            try:
-                df_ev = _build_event_df(df_raw, cfg["treat"], cfg["lo"], cfg["hi"])
-                res = _run_event_study(df_ev, chemical)
-                n_t = df_ev[df_ev["group"] == "treat"]["event_id"].nunique()
-                n_c = df_ev[df_ev["group"] == "control"]["event_id"].nunique()
-                color = CONFIG_COLORS[ci]
-                x_shifted = [t + CONFIG_OFFSETS[ci] for t in all_times]
-
-                trace_specs = [("", "solid", " — main")]
-                if interaction_suffix:
-                    trace_specs.append(
-                        (f"_{interaction_suffix}", "dash", f" — ×{interaction_label}")
-                    )
-
-                for suffix, dash, label_suffix in trace_specs:
-                    coefs = [res.params[f"Treat_t{t}{suffix}"] for t in time_points]
-                    errors = [
-                        res.std_errors[f"Treat_t{t}{suffix}"] * 1.96
-                        for t in time_points
-                    ]
-                    coefs = coefs[:3] + [0] + coefs[3:]
-                    errors = errors[:3] + [0] + errors[3:]
-                    fig.add_trace(
-                        go.Scatter(
-                            x=x_shifted,
-                            y=coefs,
-                            mode="lines+markers",
-                            name=f"{cfg['label']}{label_suffix}<br>(T={n_t}, C={n_c})",
-                            visible=(idx == 0),
-                            line=dict(color=color, width=2, dash=dash),
-                            error_y=dict(
-                                type="data", array=errors, visible=True, color=color
-                            ),
-                        )
-                    )
-            except Exception as e:
-                print(f"Failed [{chemical}] {cfg['label']}: {e}")
-
-    buttons = []
-    for idx, chemical in enumerate(analytes):
-        visible = [False] * (len(analytes) * traces_per_chemical)
-        for k in range(traces_per_chemical):
-            visible[idx * traces_per_chemical + k] = True
-        buttons.append(
-            dict(
-                label=chemical,
-                method="update",
-                args=[
-                    {"visible": visible},
-                    {"title": f"Threshold Sensitivity: {chemical} ({gw_or_sw})"},
-                ],
-            )
-        )
-
-    fig.add_hline(y=0, line=dict(color="black", width=0.8, dash="dash"))
-    fig.add_vline(
-        x=0, line=dict(color="red", width=1.5, dash="dot"), annotation_text="Drought Onset"
-    )
-    fig.add_vline(
-        x=2,
-        line=dict(color="red", width=1.5, dash="dot"),
-        annotation_text="Treatment Year",
-    )
-    fig.update_layout(
-        title=f"Threshold Sensitivity: {analytes[0]} ({gw_or_sw})",
-        xaxis=dict(title="Time", tickvals=all_times),
-        yaxis=dict(title="Coefficient"),
-        template="plotly_white",
-        height=500,
-        width=1000,
-        updatemenus=[
-            dict(
-                active=0,
-                buttons=buttons,
-                direction="down",
-                x=0.01,
-                xanchor="left",
-                y=1.15,
-                yanchor="top",
-                bgcolor="white",
-                bordercolor="gray",
-            )
-        ],
-    )
-    fig.show()

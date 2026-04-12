@@ -6,7 +6,12 @@ from Processing_Functions import *
 from fill_counties import *
 
 def pre_process(cleaned_samples=None, filter_for = None, add_charac = True):
-    """Processing for regression input"""
+    """
+    Runs data cleaning workflow by calling on functions from Processing_Functions.py
+    Begins from raw samples by filling missing counties, pivoting to get analytes as columns, 
+    and adding demographics and drought data. Final steps create a balanced panel,
+    winsorize and standardize the data (mean 0, std 1), and save the cleaned data to 'data' folder.
+    """
 
     # Add counties if no cleaned data provided
     if cleaned_samples is None:

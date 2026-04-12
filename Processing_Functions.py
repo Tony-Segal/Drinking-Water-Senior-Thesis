@@ -113,6 +113,7 @@ def add_demographics(pivoted_samples, how="left", data=None, time="sample_year")
     ]
 
     keep_list = ["total_population", "median_household_income"]
+        
     for col in race_cols:
         race = col.replace("_population", "")
         new_col = f"{race}_pop_prop"
@@ -186,6 +187,9 @@ def add_demographics(pivoted_samples, how="left", data=None, time="sample_year")
 
 
 def add_characteristics(samples):
+    """
+    Optional function to add PWS characteristics data to samples before pivoting (pivot drops these columns)
+    """
     pws_char = pd.read_excel(
         "data/pws_characteristics.xlsx",
         header=4,
@@ -218,7 +222,8 @@ def add_characteristics(samples):
 
 
 def add_drought(df):
-    """Merging PDSI (Drought) Data"""
+    """Merging PDSI (Drought) Data to samples data on FIPS and year"""
+
     pdsi_all = pd.read_csv("data/PDSI/pdsi_all_years.csv")
     print(f"PDSI data has {pdsi_all['ID'].nunique()} unique county IDs")
 
@@ -252,19 +257,6 @@ def add_drought(df):
     )
 
     return data
-
-
-def get_season(date):
-    month = date.month
-
-    if month in [12, 1, 2]:
-        return f"1Winter"  # Winter
-    elif month in [3, 4, 5]:
-        return f"2Spring"  # Spring
-    elif month in [6, 7, 8]:
-        return f"3Summer"  # Summer
-    else:
-        return f"4Fall"  # Fall
 
 
 
@@ -411,6 +403,9 @@ def fuzzy_match_fips(data):
 
 
 def clean_fips(x):
+    """
+    Standardizes FIPS codes
+    """
     if pd.isna(x):
         return x
     try:
@@ -422,6 +417,7 @@ def clean_fips(x):
 
 data_folder = "data"
 
+# Chemical group lists
 SOC_CHEMICALS = [
     "alachlor",
     "atrazine",

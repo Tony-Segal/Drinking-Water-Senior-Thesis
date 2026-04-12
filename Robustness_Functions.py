@@ -4,7 +4,6 @@ Contains functions for running various robustness checks on the main event study
 
 # Packages
 import os
-
 import matplotlib.pyplot as plt
 from matplotlib.transforms import blended_transform_factory
 import pandas as pd
@@ -31,20 +30,36 @@ _time_points = [-3, -2, -1, 1, 2, 3, 4, 5]
 _all_times = [-3, -2, -1, 0, 1, 2, 3, 4, 5]
 
 
-def _build_event_df(df, treat_thresh, ctrl_lo, ctrl_hi):
+def _build_event_df(df, treat_thresh, ctrl_lo, ctrl_hi, n_drought_years=2):
+    """Classify county-years as treat/control events using PDSI thresholds.
+
+    Treatment: PDSI <= treat_thresh for n_drought_years consecutive years,
+    preceded by a normal year (ctrl_lo <= PDSI_lag{n_drought_years} <= ctrl_hi).
+    Control: PDSI stays within [ctrl_lo, ctrl_hi] for three consecutive years.
+    Counties ever treated are excluded from the control group (clean controls).
+    Returns a balanced event-window DataFrame ready for PanelOLS.
+
+    n_drought_years: number of consecutive drought years required (default 2).
+                     Pass 3 for the prolonged-drought robustness specification.
+    """
+
     df = df.copy()
     df["total_population"] = df["total_population"] / 1000
     df.sort_values(["FIPS", "sample_year"], inplace=True)
-    df["PDSI_lag1"] = df.groupby("FIPS")["PDSI"].shift(1)
-    df["PDSI_lag2"] = df.groupby("FIPS")["PDSI"].shift(2)
-    df["Treat_year"] = np.where(
-        (df["PDSI"] <= treat_thresh)
-        & (df["PDSI_lag1"] <= treat_thresh)
-        & (df["PDSI_lag2"] >= ctrl_lo)
-        & (df["PDSI_lag2"] <= ctrl_hi),
-        df["sample_year"],
-        np.nan,
-    )
+
+    # Compute PDSI lags up to n_drought_years (control always needs at least lag 2)
+    for i in range(1, n_drought_years + 1):
+        df[f"PDSI_lag{i}"] = df.groupby("FIPS")["PDSI"].shift(i)
+
+    # Find treat events: n_drought_years consecutive below-threshold years preceded by normal year
+    treat_mask = df["PDSI"] <= treat_thresh
+    for i in range(1, n_drought_years):
+        treat_mask &= df[f"PDSI_lag{i}"] <= treat_thresh
+    normal_lag = f"PDSI_lag{n_drought_years}"
+    treat_mask &= (df[normal_lag] >= ctrl_lo) & (df[normal_lag] <= ctrl_hi)
+    df["Treat_year"] = np.where(treat_mask, df["sample_year"], np.nan)
+
+    # Find control events: always requires 3 consecutive normal years (lags 1 and 2)
     df["Control_year"] = np.where(
         (df["PDSI"] >= ctrl_lo)
         & (df["PDSI"] <= ctrl_hi)
@@ -55,14 +70,22 @@ def _build_event_df(df, treat_thresh, ctrl_lo, ctrl_hi):
         df["sample_year"],
         np.nan,
     )
+    
+    # Find years around each event
     df["ref_year"] = df["Treat_year"].fillna(df["Control_year"])
     event_years = df[df["ref_year"].notna()][["FIPS", "ref_year"]].drop_duplicates()
     df = df.merge(event_years, on="FIPS", suffixes=("", "_event"))
     df["relative_year"] = df["sample_year"] - df["ref_year_event"]
+    
+    # Keep only the 9-year event window around each event
     df = df[df["relative_year"].isin([-5, -4, -3, -2, -1, 0, 1, 2, 3])]
     df["ref_year"] = df["ref_year_event"]
     df = df.drop(columns=["ref_year_event"])
+   
+    # create unique event ids
     df["event_id"] = df["FIPS"].astype(str) + "_" + df["ref_year"].astype(str)
+    
+    # define treat/control groups based on event year classification
     df["group"] = np.where(
         df.groupby("event_id")["Treat_year"].transform(lambda x: x.notna().any()),
         "treat",
@@ -73,95 +96,60 @@ def _build_event_df(df, treat_thresh, ctrl_lo, ctrl_hi):
         ),
     )
     df = df[df["group"].notna()]
+
+    # Exclude counties that were ever treated from the control group (clean controls)
     ever_treated = df[df["Treat_year"].notna()]["FIPS"].unique()
     df = df[
         (df["group"] == "treat")
         | ((df["group"] == "control") & (~df["FIPS"].isin(ever_treated)))
     ].copy()
+
+    # Remap relative years so that x_axis=0 is the pre-treatment reference period
     df["x_axis"] = (df["sample_year"] - df["ref_year"]).map(
         {-5: -3, -4: -2, -3: -1, -2: 0, -1: 1, 0: 2, 1: 3, 2: 4, 3: 5}
     )
     df["Treat"] = (df["group"] == "treat").astype(int)
+    
     return df
 
-
-def _build_event_df_prolonged(df, treat_thresh, ctrl_lo, ctrl_hi):
-    """Like _build_event_df but requires 3 consecutive drought years."""
-    df = df.copy()
-    df["total_population"] = df["total_population"] / 1000
-    df.sort_values(["FIPS", "sample_year"], inplace=True)
-    df["PDSI_lag1"] = df.groupby("FIPS")["PDSI"].shift(1)
-    df["PDSI_lag2"] = df.groupby("FIPS")["PDSI"].shift(2)
-    df["PDSI_lag3"] = df.groupby("FIPS")["PDSI"].shift(3)
-    df["Treat_year"] = np.where(
-        (df["PDSI"] <= treat_thresh)
-        & (df["PDSI_lag1"] <= treat_thresh)
-        & (df["PDSI_lag2"] <= treat_thresh)
-        & (df["PDSI_lag3"] >= ctrl_lo)
-        & (df["PDSI_lag3"] <= ctrl_hi),
-        df["sample_year"],
-        np.nan,
-    )
-    df["Control_year"] = np.where(
-        (df["PDSI"] >= ctrl_lo)
-        & (df["PDSI"] <= ctrl_hi)
-        & (df["PDSI_lag1"] >= ctrl_lo)
-        & (df["PDSI_lag1"] <= ctrl_hi)
-        & (df["PDSI_lag2"] >= ctrl_lo)
-        & (df["PDSI_lag2"] <= ctrl_hi),
-        df["sample_year"],
-        np.nan,
-    )
-    df["ref_year"] = df["Treat_year"].fillna(df["Control_year"])
-    event_years = df[df["ref_year"].notna()][["FIPS", "ref_year"]].drop_duplicates()
-    df = df.merge(event_years, on="FIPS", suffixes=("", "_event"))
-    df["relative_year"] = df["sample_year"] - df["ref_year_event"]
-    df = df[df["relative_year"].isin([-5, -4, -3, -2, -1, 0, 1, 2, 3])]
-    df["ref_year"] = df["ref_year_event"]
-    df = df.drop(columns=["ref_year_event"])
-    df["event_id"] = df["FIPS"].astype(str) + "_" + df["ref_year"].astype(str)
-    df["group"] = np.where(
-        df.groupby("event_id")["Treat_year"].transform(lambda x: x.notna().any()),
-        "treat",
-        np.where(
-            df.groupby("event_id")["Control_year"].transform(lambda x: x.notna().any()),
-            "control",
-            None,
-        ),
-    )
-    df = df[df["group"].notna()]
-    ever_treated = df[df["Treat_year"].notna()]["FIPS"].unique()
-    df = df[
-        (df["group"] == "treat")
-        | ((df["group"] == "control") & (~df["FIPS"].isin(ever_treated)))
-    ].copy()
-    df["x_axis"] = (df["sample_year"] - df["ref_year"]).map(
-        {-5: -3, -4: -2, -3: -1, -2: 0, -1: 1, 0: 2, 1: 3, 2: 4, 3: 5}
-    )
-    df["Treat"] = (df["group"] == "treat").astype(int)
-    return df
 
 
 def _run_ols_no_interact(df_ev, chemical):
+    """Fit a two-way FE PanelOLS event study without interaction terms.
+
+    Used for all robustness specifications where only the main treatment effect
+    is estimated. Returns fitted results with entity-clustered standard errors.
+    """
     panel = df_ev.set_index(["FIPS", "sample_year"]).copy()
+    # t=0 is the omitted reference period; indicators are created for all other periods
     for t in _time_points:
         panel[f"Treat_t{t}"] = ((panel["Treat"] == 1) & (panel["x_axis"] == t)).astype(
             int
         )
+
+    # IHS transform handles zeros better than log while approximating log for large values
     panel[f"{chemical}_ihs"] = np.log(
         panel[chemical] + np.sqrt(panel[chemical] ** 2 + 1)
     )
+
     exog_cols = [f"Treat_t{t}" for t in _time_points] + features
-    model = PanelOLS(
+
+    model = PanelOLS( # run panel regression
         dependent=panel[f"{chemical}_ihs"],
         exog=panel[exog_cols],
         entity_effects=True,
         time_effects=True,
     )
+
     return model.fit(cov_type="clustered", cluster_entity=True)
 
 
 def _get_coefs_and_ci(results):
+    """Extract event-study coefficients and 95% CI half-widths from fitted results.
+
+    Returns two numpy arrays (coefs, errors), each length 9 with a zero spliced
+    at position 3 for the omitted t=0 reference period.
+    """
     coefs = [results.params[f"Treat_t{t}"] for t in _time_points]
     errors = [results.std_errors[f"Treat_t{t}"] * 1.96 for t in _time_points]
     return (
@@ -171,12 +159,22 @@ def _get_coefs_and_ci(results):
 
 
 def _make_placebo_df(df_final, seed_state):
+    """Randomly reassign treatment to a placebo group of the same size.
+
+    Restores a saved numpy random state before drawing so that placebo draws
+    are reproducible across GW and SW calls when seeded identically.
+    Returns a copy of df_final with the Treat column replaced by the placebo indicator.
+    """
     np.random.set_state(seed_state)
     all_ids = df_final["event_id"].unique()
+
+    # Draw the same number of placebo events as real treated events
     n_treat = df_final[df_final["group"] == "treat"]["event_id"].nunique()
     placebo_ids = set(np.random.choice(all_ids, size=n_treat, replace=False))
+
     df_p = df_final.copy()
-    df_p["Treat"] = df_p["event_id"].isin(placebo_ids).astype(int)
+    df_p["Treat"] = df_p["event_id"].isin(placebo_ids).astype(int) # reassign treatment
+    
     return df_p
 
 
@@ -221,6 +219,18 @@ def _add_ref_lines(fig):
 
 
 def Run_All_Robustness():
+    """Run all robustness-check regressions and return results in a dictionary.
+
+    Specifications included:
+      - Baseline (from pre-built final datasets)
+      - Strict threshold: treat <= -4, ctrl in [-2, 2]
+      - Strong control: treat <= -3, ctrl in [-1, 1]
+      - Prolonged drought: treat <= -3 for 3 consecutive years, ctrl in [-2, 2]
+      - Strict + strong control: treat <= -4, ctrl in [-1, 1]
+      - Placebo: random treatment assignment (seed 3202026)
+
+    Returns a dict keyed by e.g. "baseline_gw", "strict_sw", "placebo_gw", etc.
+    """
     # ── Load data ─────────────────────────────────────────────────────────────────
     df_gw_final = pd.read_csv("data/final-gw-data.csv")
     df_sw_final = pd.read_csv("data/final-sw-data.csv")
@@ -255,11 +265,11 @@ def Run_All_Robustness():
 
     print("Prolonged drought (treat ≤ -3 for 3 consecutive yrs, ctrl ∈ [-2, 2])...")
     prolonged_gw = {
-        c: _run_ols_no_interact(_build_event_df_prolonged(df_raw_gw, -3, -2, 2), c)
+        c: _run_ols_no_interact(_build_event_df(df_raw_gw, -3, -2, 2, n_drought_years=3), c)
         for c in focus_analytes
     }
     prolonged_sw = {
-        c: _run_ols_no_interact(_build_event_df_prolonged(df_raw_sw, -3, -2, 2), c)
+        c: _run_ols_no_interact(_build_event_df(df_raw_sw, -3, -2, 2, n_drought_years=3), c)
         for c in focus_analytes
     }
 
@@ -274,6 +284,7 @@ def Run_All_Robustness():
     }
 
     print("Placebo...")
+    # Reset the seed before each draw so GW and SW placebo groups are drawn identically
     np.random.seed(3202026)
     _seed_gw = np.random.get_state()
     placebo_gw = {
@@ -305,7 +316,13 @@ def Run_All_Robustness():
     }
 
 def show_all_robustness_results(results=None):
+    """Plot all robustness checks as a 5×2 matplotlib grid for each chemical.
 
+    Each row is one robustness specification; columns are GW and SW.
+    Baseline coefficients are shown in blue; the alternative spec is overlaid
+    with a distinct color and marker. Calls Run_All_Robustness() if results
+    are not provided.
+    """
     if results is None:
         results = Run_All_Robustness()
 
@@ -368,10 +385,12 @@ def show_all_robustness_results(results=None):
         },
     ]
 
+    # loop through chemicals
     for chem in focus_analytes:
         fig, axes = plt.subplots(5, 2, figsize=(12, 18))
         fig.suptitle(chem_labels[chem], fontsize=18, fontweight="bold", y=1.01)
 
+        # loop through robustness checks and GW/SW
         for row, chk in enumerate(_checks):
             for col, (water_label, base_dict, alt_dict) in enumerate(
                 [
@@ -462,15 +481,22 @@ def show_all_robustness_results(results=None):
         plt.show()
 
 def Generate_Placebo_Figures(results, save_dir=None):
+    """Generate and optionally save placebo vs. baseline event study figures.
 
+    Produces one Plotly figure per chemical per water source (GW/SW), overlaying
+    the baseline treatment effect against the placebo (random assignment) estimate.
+    If save_dir is provided, figures are saved as PNGs under save_dir/<chemical>/.
+    """
     if results is None:
         results = Run_All_Robustness()
 
+    # Extract relevant results
     baseline_gw = results["baseline_gw"]
     baseline_sw = results["baseline_sw"]
     placebo_gw = results["placebo_gw"]
     placebo_sw = results["placebo_sw"]
 
+    # Establish figure settings
     BASELINE_COLOR = "#4E79A7"
     PLACEBO_COLOR = "#7f7f7f"
     OFFSET = 0.1
@@ -485,7 +511,9 @@ def Generate_Placebo_Figures(results, save_dir=None):
         legend=_LEGEND_H,
     )
 
+    
     for chem in focus_analytes:
+        # Establish save directory for each chemical
         chem_name = chem_labels[chem]
         chem_file = chem.replace("_winsorized", "")
         full_save_dir = f"{save_dir}/{chem_file}"
@@ -499,6 +527,7 @@ def Generate_Placebo_Figures(results, save_dir=None):
             base_c, base_e = _get_coefs_and_ci(base_res)
             alt_c, alt_e = _get_coefs_and_ci(alt_res)
 
+            # Construct figure with Plotly
             fig = go.Figure()
             fig.add_trace(
                 go.Scatter(
@@ -529,6 +558,7 @@ def Generate_Placebo_Figures(results, save_dir=None):
                 yaxis=dict(title="Coefficient", range=[-0.15, 0.15]), **_LAYOUT
             )
             
+            # Save figure
             if save_dir is not None:
                 save_path = f"{full_save_dir}/placebo_robust_{chem_file}_{gw_or_sw}.png"
                 fig.write_image(save_path, scale=3)
@@ -536,11 +566,19 @@ def Generate_Placebo_Figures(results, save_dir=None):
             print(f"Placebo: {chem_name} — {water_label}")
             fig.show()
 
-def Generate_StrictStrong_Figures(results, save_dir=None):
 
+def Generate_StrictStrong_Figures(results, save_dir=None):
+    """Generate and optionally save strict-threshold and strong-control figures.
+
+    Produces one Plotly figure per chemical per water source (GW/SW), overlaying
+    three series: baseline, strict treatment threshold (PDSI <= -4), and strong
+    control window (PDSI in [-1, 1]). If save_dir is provided, figures are saved
+    as PNGs under save_dir/<chemical>/.
+    """
     if results is None:
         results = Run_All_Robustness()
 
+    # Extract relevant results
     baseline_gw = results["baseline_gw"]
     baseline_sw = results["baseline_sw"]
     strict_gw = results["strict_gw"]
@@ -548,6 +586,7 @@ def Generate_StrictStrong_Figures(results, save_dir=None):
     strong_gw = results["strong_gw"]
     strong_sw = results["strong_sw"]
 
+    # Figure Settings
     BASELINE_COLOR = "#4E79A7"
     STRICT_COLOR = "#d62728"
     STRONG_COLOR = "#2ca02c"
@@ -564,6 +603,7 @@ def Generate_StrictStrong_Figures(results, save_dir=None):
     )
 
     for chem in focus_analytes:
+        # Establish save directory for each chemical
         chem_name = chem_labels[chem]
         chem_file = chem.replace("_winsorized", "")
         full_save_dir = f"{save_dir}/{chem_file}"
@@ -579,6 +619,7 @@ def Generate_StrictStrong_Figures(results, save_dir=None):
             strict_c, strict_e = _get_coefs_and_ci(strict_res)
             strong_c, strong_e = _get_coefs_and_ci(strong_res)
 
+            # Construct figure with Plotly
             fig = go.Figure()
             fig.add_trace(
                 go.Scatter(
@@ -625,6 +666,7 @@ def Generate_StrictStrong_Figures(results, save_dir=None):
                 **_LAYOUT,
             )
             
+            # Save figure
             if save_dir is not None:
                 save_path = f"{full_save_dir}/strict_strong_combined_{chem_file}_{gw_sw}.png"
                 fig.write_image(save_path, scale=3)
